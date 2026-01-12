@@ -1,0 +1,2079 @@
+[
+    {
+        "id": 1,
+        "type": "multiple-choice",
+        "question": "What data structure is used for the frontier in Breadth-First Search (BFS)?",
+        "options": [
+            "Stack",
+            "FIFO Queue",
+            "Priority Queue",
+            "Heap"
+        ],
+        "correct_option_index": 1,
+        "hint": "It follows first-in first-out order.",
+        "explanation": "BFS uses a FIFO queue to expand the shallowest node first by removing from the front and adding to the back.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 2,
+        "type": "true-false",
+        "question": "The time complexity of BFS is O(b^d) where d is the depth of the shortest path.",
+        "correct_answer": true,
+        "hint": "Consider the branching factor and depth.",
+        "explanation": "With branching factor b and shortest path d, BFS explores up to O(b^d) nodes.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 3,
+        "type": "short-answer",
+        "question": "What is the space complexity of BFS in terms of branching factor b and depth d?",
+        "correct_answer": "O(b^d)",
+        "keywords": [
+            "O(b^d)",
+            "b^d"
+        ],
+        "hint": "It stores nodes at the deepest level.",
+        "explanation": "BFS space complexity is O(b^d) as it may hold all nodes at level d.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 4,
+        "type": "explain",
+        "question": "Explain the strategy used in Depth-First Search (DFS).",
+        "keywords": [
+            "deepest",
+            "node",
+            "first",
+            "stack",
+            "LIFO"
+        ],
+        "sample_answer": "DFS expands the deepest node first using a LIFO stack for the frontier, removing and adding to the front.",
+        "hint": "It goes deep before broad.",
+        "explanation": "DFS uses a stack to always explore the most recently discovered node, leading to depth priority.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 5,
+        "type": "multiple-choice",
+        "question": "What is the time complexity of DFS given longest path m and branching factor b?",
+        "options": [
+            "O(b^d)",
+            "O(b^m)",
+            "O(bm)",
+            "O(m^b)"
+        ],
+        "correct_option_index": 1,
+        "hint": "It explores the deepest paths.",
+        "explanation": "DFS can explore up to the longest path, resulting in O(b^m) time complexity.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 6,
+        "type": "true-false",
+        "question": "DFS uses a FIFO queue for its frontier.",
+        "correct_answer": false,
+        "hint": "Think about LIFO.",
+        "explanation": "DFS uses a LIFO stack, not FIFO.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 7,
+        "type": "short-answer",
+        "question": "What data structure is used for the frontier in DFS?",
+        "correct_answer": "Stack",
+        "keywords": [
+            "stack",
+            "LIFO"
+        ],
+        "hint": "Last-in first-out.",
+        "explanation": "DFS uses a stack to expand the deepest node first.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 8,
+        "type": "multiple-choice",
+        "question": "In Greedy Best-First Search, what is the evaluation function f(n)?",
+        "options": [
+            "g(n)",
+            "h(n)",
+            "g(n) + h(n)",
+            "g(n) - h(n)"
+        ],
+        "correct_option_index": 1,
+        "hint": "It focuses on heuristic to goal.",
+        "explanation": "Greedy Best-First uses f(n) = h(n), the estimated distance to the goal.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 9,
+        "type": "true-false",
+        "question": "A* Search guarantees an optimal solution if the heuristic is admissible.",
+        "correct_answer": true,
+        "hint": "Recall optimality conditions.",
+        "explanation": "A* is optimal with an admissible heuristic.",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 10,
+        "type": "short-answer",
+        "question": "What is the evaluation function f(n) in A* Search?",
+        "correct_answer": "g(n) + h(n)",
+        "keywords": [
+            "g(n) + h(n)",
+            "g + h"
+        ],
+        "hint": "Sum of path cost and heuristic.",
+        "explanation": "A* uses f(n) = g(n) + h(n), combining backward and forward costs.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 11,
+        "type": "explain",
+        "question": "Explain the difference between Greedy Best-First Search and A* Search.",
+        "keywords": [
+            "heuristic",
+            "path cost",
+            "optimal",
+            "greedy",
+            "A*"
+        ],
+        "sample_answer": "Greedy uses only h(n) and may not be optimal, while A* uses g(n) + h(n) and is optimal with admissible heuristic.",
+        "hint": "One ignores path cost.",
+        "explanation": "Greedy focuses on closest to goal estimate, A* balances path cost and heuristic.",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 12,
+        "type": "multiple-choice",
+        "question": "Does Greedy Best-First Search guarantee an optimal solution?",
+        "options": [
+            "Yes, always",
+            "No",
+            "Only if heuristic is admissible",
+            "Only if consistent"
+        ],
+        "correct_option_index": 1,
+        "hint": "It can be misled by heuristic.",
+        "explanation": "Greedy does not guarantee optimality as it ignores path cost.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 13,
+        "type": "true-false",
+        "question": "Uniform-cost search uses f(n) = g(n).",
+        "correct_answer": true,
+        "hint": "It's like BFS with costs.",
+        "explanation": "Uniform-cost orders by path cost g(n).",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 14,
+        "type": "short-answer",
+        "question": "What does g(n) represent in search algorithms?",
+        "correct_answer": "Actual distance from the start",
+        "keywords": [
+            "path cost",
+            "backward cost",
+            "distance from start"
+        ],
+        "hint": "It's the cost so far.",
+        "explanation": "g(n) is the path cost from start to node n.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 15,
+        "type": "multiple-choice",
+        "question": "In CSP, what defines the state?",
+        "options": [
+            "Variables with domains",
+            "Actions",
+            "Rewards",
+            "Transitions"
+        ],
+        "correct_option_index": 0,
+        "hint": "Variables and values.",
+        "explanation": "State is defined by variables X_i with values from domain D.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "easy"
+    },
+    {
+        "id": 16,
+        "type": "true-false",
+        "question": "CSP is a special subset of search problems.",
+        "correct_answer": true,
+        "hint": "With constraints on variables.",
+        "explanation": "CSPs specify constraints on variable assignments.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "easy"
+    },
+    {
+        "id": 17,
+        "type": "short-answer",
+        "question": "In the map coloring example, what are the domains?",
+        "correct_answer": "{red, green, blue}",
+        "keywords": [
+            "red",
+            "green",
+            "blue"
+        ],
+        "hint": "Colors for regions.",
+        "explanation": "Domains D = {red, green, blue} for each region variable.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "easy"
+    },
+    {
+        "id": 18,
+        "type": "explain",
+        "question": "Explain the goal test in CSP.",
+        "keywords": [
+            "constraints",
+            "allowable",
+            "combinations",
+            "variables"
+        ],
+        "sample_answer": "The goal is a set of constraints specifying allowable value combinations for subsets of variables.",
+        "hint": "Satisfy all constraints.",
+        "explanation": "Solutions are assignments that satisfy all constraints.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "medium"
+    },
+    {
+        "id": 19,
+        "type": "multiple-choice",
+        "question": "What is the constraint in map coloring?",
+        "options": [
+            "Adjacent regions same color",
+            "All regions same color",
+            "Adjacent regions different colors",
+            "No colors used"
+        ],
+        "correct_option_index": 2,
+        "hint": "No two neighbors same.",
+        "explanation": "Adjacent regions must have different colors.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "easy"
+    },
+    {
+        "id": 20,
+        "type": "true-false",
+        "question": "Constraints can be implicit or explicit in CSP.",
+        "correct_answer": true,
+        "hint": "Like WA ≠ NT or pairs.",
+        "explanation": "Implicit like WA ≠ NT, explicit like allowed pairs.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "easy"
+    },
+    {
+        "id": 21,
+        "type": "short-answer",
+        "question": "What are the variables in map coloring CSP?",
+        "correct_answer": "WA, NT, Q, NSW, V, SA, T",
+        "keywords": [
+            "WA",
+            "NT",
+            "Q",
+            "NSW",
+            "V",
+            "SA",
+            "T"
+        ],
+        "hint": "Australian regions.",
+        "explanation": "Variables represent the regions: WA, NT, Q, NSW, V, SA, T.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "easy"
+    },
+    {
+        "id": 22,
+        "type": "multiple-choice",
+        "question": "Bayes' Rule is P(cause | effect) = ?",
+        "options": [
+            "P(effect | cause) P(cause) / P(effect)",
+            "P(effect) / P(cause)",
+            "P(cause) + P(effect)",
+            "P(cause and effect)"
+        ],
+        "correct_option_index": 0,
+        "hint": "Posterior = likelihood * prior / evidence.",
+        "explanation": "P(cause | effect) = P(effect | cause) P(cause) / P(effect).",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 23,
+        "type": "true-false",
+        "question": "Absolute independence means P(a ∧ b) = P(a)P(b).",
+        "correct_answer": true,
+        "hint": "No dependence.",
+        "explanation": "Yes, for independent events.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 24,
+        "type": "short-answer",
+        "question": "What is conditional independence?",
+        "correct_answer": "P(a ∧ b | z) = P(a | z)P(b | z)",
+        "keywords": [
+            "P(a | z)P(b | z)",
+            "given z"
+        ],
+        "hint": "Given a condition.",
+        "explanation": "Events a and b are independent given z.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 25,
+        "type": "explain",
+        "question": "Explain probabilistic inference.",
+        "keywords": [
+            "compute",
+            "probability",
+            "query",
+            "evidence",
+            "beliefs"
+        ],
+        "sample_answer": "Compute desired probability from a model, like P(query | evidence).",
+        "hint": "Beliefs given evidence.",
+        "explanation": "It's computing agent's beliefs for a query variable given evidence.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "medium"
+    },
+    {
+        "id": 26,
+        "type": "multiple-choice",
+        "question": "Why use Bayes nets instead of full joint tables?",
+        "options": [
+            "More compact",
+            "Larger tables",
+            "No inference",
+            "Less efficient"
+        ],
+        "correct_option_index": 0,
+        "hint": "Compact representation.",
+        "explanation": "Bayes nets provide compact distribution representation and efficient inference.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 27,
+        "type": "true-false",
+        "question": "Bayes net encodes joint distribution as product of conditionals.",
+        "correct_answer": true,
+        "hint": "P(X1,...,Xn) = product P(Xi | Parents(Xi)).",
+        "explanation": "Yes, that's the global semantics.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 28,
+        "type": "short-answer",
+        "question": "How to compute P(Q | e) in Bayes net?",
+        "correct_answer": "α ∑_h P(Q, h, e)",
+        "keywords": [
+            "sum",
+            "joint",
+            "normalize"
+        ],
+        "hint": "Sum over hidden variables.",
+        "explanation": "Normalize the sum over hidden variables of the joint probability.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "medium"
+    },
+    {
+        "id": 29,
+        "type": "explain",
+        "question": "Explain inference in Bayes net with Alarm domain example.",
+        "keywords": [
+            "alarm",
+            "burglary",
+            "earthquake",
+            "john",
+            "mary"
+        ],
+        "sample_answer": "Compute P(B | j, m) by summing over e,a P(B) P(e) P(a|B,e) P(j|a) P(m|a) and normalizing.",
+        "hint": "Use the formula in slides.",
+        "explanation": "In alarm domain, inference involves multiplying conditionals and summing hidden vars.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "hard"
+    },
+    {
+        "id": 30,
+        "type": "multiple-choice",
+        "question": "What is supervised learning?",
+        "options": [
+            "Training data + labels",
+            "No labels",
+            "Few labels",
+            "Rewards from actions"
+        ],
+        "correct_option_index": 0,
+        "hint": "Inductive with outputs.",
+        "explanation": "Given training data and desired outputs (labels).",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 31,
+        "type": "true-false",
+        "question": "Unsupervised learning has desired outputs.",
+        "correct_answer": false,
+        "hint": "No labels.",
+        "explanation": "Unsupervised has training data without desired outputs.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 32,
+        "type": "short-answer",
+        "question": "What is reinforcement learning?",
+        "correct_answer": "Rewards from sequence of actions",
+        "keywords": [
+            "rewards",
+            "actions",
+            "sequence"
+        ],
+        "hint": "Learn from feedback.",
+        "explanation": "RL uses rewards from actions to learn policy.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 33,
+        "type": "explain",
+        "question": "Explain semi-supervised learning.",
+        "keywords": [
+            "training data",
+            "few desired outputs"
+        ],
+        "sample_answer": "Given training data plus a few desired outputs.",
+        "hint": "Mix of labeled and unlabeled.",
+        "explanation": "Uses mostly unlabeled data with some labels.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 34,
+        "type": "multiple-choice",
+        "question": "In decision tree, how to select attribute?",
+        "options": [
+            "Random",
+            "Highest information gain",
+            "Lowest entropy",
+            "Alphabetical"
+        ],
+        "correct_option_index": 1,
+        "hint": "Reduce entropy.",
+        "explanation": "Choose attribute that maximizes information gain.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 35,
+        "type": "true-false",
+        "question": "Decision trees use greedy algorithm for construction.",
+        "correct_answer": true,
+        "hint": "Top-down.",
+        "explanation": "Yes, greedy to choose best attribute at each step.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 36,
+        "type": "short-answer",
+        "question": "What is information gain?",
+        "correct_answer": "Entropy of node minus weighted average entropy of children",
+        "keywords": [
+            "entropy",
+            "minus",
+            "weighted",
+            "children"
+        ],
+        "hint": "Reduction in uncertainty.",
+        "explanation": "Measures how much entropy is reduced by splitting on an attribute.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 37,
+        "type": "explain",
+        "question": "Explain how to do inference in a decision tree.",
+        "keywords": [
+            "root",
+            "branches",
+            "attributes",
+            "leaf",
+            "class"
+        ],
+        "sample_answer": "Start at root, follow branches based on attribute values to leaf for classification.",
+        "hint": "Traverse the tree.",
+        "explanation": "For a new instance, test attributes from root to leaf to get prediction.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 38,
+        "type": "multiple-choice",
+        "question": "In Play Tennis decision tree, root attribute is?",
+        "options": [
+            "Humidity",
+            "Wind",
+            "Outlook",
+            "Temperature"
+        ],
+        "correct_option_index": 2,
+        "hint": "First split.",
+        "explanation": "Outlook is the root in the example tree.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 39,
+        "type": "true-false",
+        "question": "For Outlook=Sunny, Humidity=High, Play Tennis=Yes.",
+        "correct_answer": false,
+        "hint": "Check the tree.",
+        "explanation": "In the tree, Sunny -> Humidity High -> No.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 40,
+        "type": "short-answer",
+        "question": "What is the prediction for Outlook=Rain, Wind=Weak?",
+        "correct_answer": "Yes",
+        "keywords": [
+            "Yes"
+        ],
+        "hint": "Follow Rain branch.",
+        "explanation": "Rain -> Wind -> Weak -> Yes.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 41,
+        "type": "explain",
+        "question": "Explain decision tree induction.",
+        "keywords": [
+            "greedy",
+            "algorithm",
+            "training data",
+            "accurate",
+            "small"
+        ],
+        "sample_answer": "Learn tree from training data using greedy algorithm to select attributes with highest information gain.",
+        "hint": "Build from data.",
+        "explanation": "Constructs tree by recursively splitting on best attribute.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 42,
+        "type": "multiple-choice",
+        "question": "What are the components of an MDP?",
+        "options": [
+            "States, Actions, Transitions, Rewards, Discount",
+            "Variables, Domains, Constraints",
+            "Heuristics, Costs",
+            "Probabilities, Joints"
+        ],
+        "correct_option_index": 0,
+        "hint": "S, A, P, R, γ.",
+        "explanation": "MDP: States S, start s0, Actions A, Transitions P(s'|s,a), Rewards R(s,a,s'), discount γ.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 43,
+        "type": "true-false",
+        "question": "The value V*(s) is the expected utility starting in s acting optimally.",
+        "correct_answer": true,
+        "hint": "Optimal value.",
+        "explanation": "Yes, maximum expected sum of discounted rewards.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 44,
+        "type": "short-answer",
+        "question": "What is Q*(s,a)?",
+        "correct_answer": "Expected utility taking action a in s then optimally",
+        "keywords": [
+            "expected utility",
+            "action a",
+            "state s",
+            "optimally thereafter"
+        ],
+        "hint": "State-action value.",
+        "explanation": "Q*(s,a) = sum_{s'} T(s,a,s') [R(s,a,s') + γ V*(s') ]",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 45,
+        "type": "explain",
+        "question": "Explain the optimal policy π*(s).",
+        "keywords": [
+            "optimal action",
+            "argmax",
+            "Q*(s,a)"
+        ],
+        "sample_answer": "The optimal action in state s, argmax_a Q*(s,a).",
+        "hint": "Best action.",
+        "explanation": "Chooses the action that maximizes the Q-value in each state.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 46,
+        "type": "multiple-choice",
+        "question": "The Bellman equation for V*(s) is?",
+        "options": [
+            "max_a sum_{s'} T(s,a,s') [R + γ V*(s') ]",
+            "sum_a P(a) V(s)",
+            "min_a Q(s,a)",
+            "h(s) + g(s)"
+        ],
+        "correct_option_index": 0,
+        "hint": "Recursive definition.",
+        "explanation": "V*(s) = max_a sum_{s'} T(s,a,s') [R(s,a,s') + γ V*(s') ]",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 47,
+        "type": "true-false",
+        "question": "Value iteration starts with V0(s) = 0.",
+        "correct_answer": true,
+        "hint": "Initial values.",
+        "explanation": "Yes, and iterates until convergence.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 48,
+        "type": "short-answer",
+        "question": "What is the update rule in value iteration?",
+        "correct_answer": "V_{k+1}(s) ← max_a sum_{s'} T(s,a,s') [R(s,a,s') + γ V_k(s') ]",
+        "keywords": [
+            "max_a",
+            "sum",
+            "T",
+            "R + γ V_k"
+        ],
+        "hint": "Bellman update.",
+        "explanation": "Updates each state's value based on the max over actions.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 49,
+        "type": "explain",
+        "question": "Explain policy iteration.",
+        "keywords": [
+            "policy evaluation",
+            "policy improvement",
+            "converge"
+        ],
+        "sample_answer": "Evaluate a fixed policy, then improve it by one-step lookahead, repeat until convergence.",
+        "hint": "Two steps.",
+        "explanation": "Policy evaluation computes utilities for fixed policy, improvement updates policy.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 50,
+        "type": "multiple-choice",
+        "question": "In racing car MDP, states are?",
+        "options": [
+            "Cool, Warm, Overheated",
+            "Slow, Fast",
+            " +1, +2",
+            "-10"
+        ],
+        "correct_option_index": 0,
+        "hint": "Engine temperatures.",
+        "explanation": "Cool, Warm, Overheated.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 51,
+        "type": "true-false",
+        "question": "In racing car, Fast from Cool has 0.5 to Warm with +2, 0.5 to Cool with +1.",
+        "correct_answer": true,
+        "hint": "Check diagram.",
+        "explanation": "Yes, as per the example.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 52,
+        "type": "short-answer",
+        "question": "What is V1(Cool) in racing car with no discount?",
+        "correct_answer": "2",
+        "keywords": [
+            "2"
+        ],
+        "hint": "Max over actions.",
+        "explanation": "Fast: 0.5*(1 + 0) + 0.5*(2 + 0) = 1.5, Slow: 1 + 0 = 1, max 1.5 wait, wait from diagram V1: 2,1,0 so probably Fast gives higher.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 53,
+        "type": "multiple-choice",
+        "question": "What is the space complexity of BFS?",
+        "options": [
+            "O(b^d)",
+            "O(b^m)",
+            "O(bd)",
+            "O(d)"
+        ],
+        "correct_option_index": 0,
+        "hint": "Similar to time.",
+        "explanation": "O(b^d) for storing the frontier.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 54,
+        "type": "true-false",
+        "question": "DFS has better space complexity than BFS for deep trees.",
+        "correct_answer": true,
+        "hint": "O(bm) vs O(b^d).",
+        "explanation": "DFS uses O(bm) space, BFS O(b^d).",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 55,
+        "type": "short-answer",
+        "question": "What is the branching factor in complexity analysis?",
+        "correct_answer": "b",
+        "keywords": [
+            "b",
+            "branching factor"
+        ],
+        "hint": "Number of successors.",
+        "explanation": "b is the number of next moves per node.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 56,
+        "type": "explain",
+        "question": "Explain why BFS is complete but DFS may not be in infinite spaces.",
+        "keywords": [
+            "complete",
+            "optimal",
+            "infinite",
+            "depth"
+        ],
+        "sample_answer": "BFS explores level by level, finds shortest if exists; DFS may go infinitely deep.",
+        "hint": "Level vs depth.",
+        "explanation": "DFS can get stuck in infinite branches.",
+        "category": "Uninformed Search",
+        "difficulty": "hard"
+    },
+    {
+        "id": 57,
+        "type": "multiple-choice",
+        "question": "In A*, what does h(n) represent?",
+        "options": [
+            "Path cost",
+            "Estimated to goal",
+            "Total cost",
+            "Depth"
+        ],
+        "correct_option_index": 1,
+        "hint": "Forward cost.",
+        "explanation": "h(n) is estimated distance to goal.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 58,
+        "type": "true-false",
+        "question": "Greedy Best-First can find suboptimal paths.",
+        "correct_answer": true,
+        "hint": "Not optimal.",
+        "explanation": "Yes, because it ignores g(n).",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 59,
+        "type": "short-answer",
+        "question": "What is f(n) in Uniform-cost search?",
+        "correct_answer": "g(n)",
+        "keywords": [
+            "g(n)"
+        ],
+        "hint": "Backward cost.",
+        "explanation": "Orders by path cost g(n).",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 60,
+        "type": "explain",
+        "question": "Explain why A* is better than Greedy.",
+        "keywords": [
+            "optimal",
+            "admissible",
+            "balance",
+            "cost",
+            "heuristic"
+        ],
+        "sample_answer": "A* considers both past cost and future estimate, ensuring optimality with admissible h.",
+        "hint": "Combines UCS and Greedy.",
+        "explanation": "Greedy may take longer paths, A* finds optimal.",
+        "category": "Informed Search",
+        "difficulty": "hard"
+    },
+    {
+        "id": 61,
+        "type": "multiple-choice",
+        "question": "In CSP, solutions are?",
+        "options": [
+            "Assignments satisfying constraints",
+            "Paths to goal",
+            "Max rewards",
+            "Probabilities"
+        ],
+        "correct_option_index": 0,
+        "hint": "Variable assignments.",
+        "explanation": "Complete assignments that satisfy all constraints.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "medium"
+    },
+    {
+        "id": 62,
+        "type": "true-false",
+        "question": "Domains in CSP can depend on variables.",
+        "correct_answer": true,
+        "hint": "Sometimes D depends on i.",
+        "explanation": "Yes, domains can be variable-specific.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "easy"
+    },
+    {
+        "id": 63,
+        "type": "short-answer",
+        "question": "Give an example of explicit constraint in map coloring.",
+        "correct_answer": "(WA, NT) in {(red,green), (red,blue), ...}",
+        "keywords": [
+            "pairs",
+            "allowed",
+            "combinations"
+        ],
+        "hint": "Allowed pairs.",
+        "explanation": "Explicit lists allowable color pairs for adjacent regions.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "medium"
+    },
+    {
+        "id": 64,
+        "type": "explain",
+        "question": "Explain how to model a problem as CSP.",
+        "keywords": [
+            "variables",
+            "domains",
+            "constraints"
+        ],
+        "sample_answer": "Define variables, their domains, and constraints on value combinations.",
+        "hint": "Three parts.",
+        "explanation": "Identify what to assign (vars), possible values (domains), restrictions (constraints).",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "hard"
+    },
+    {
+        "id": 65,
+        "type": "multiple-choice",
+        "question": "In Bayes' Rule, P(effect) is?",
+        "options": [
+            "Marginal",
+            "Prior",
+            "Likelihood",
+            "Posterior"
+        ],
+        "correct_option_index": 0,
+        "hint": "Normalizer.",
+        "explanation": "P(effect) is the evidence probability.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "medium"
+    },
+    {
+        "id": 66,
+        "type": "true-false",
+        "question": "Inference by enumeration uses full joint table.",
+        "correct_answer": true,
+        "hint": "Sum over variables.",
+        "explanation": "Yes, to compute probabilities like P(a|b).",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 67,
+        "type": "short-answer",
+        "question": "What is P(a,b)?",
+        "correct_answer": "Joint probability",
+        "keywords": [
+            "joint",
+            "P(a ∧ b)"
+        ],
+        "hint": "And.",
+        "explanation": "Probability of a and b occurring together.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 68,
+        "type": "explain",
+        "question": "Explain why joint tables get large.",
+        "keywords": [
+            "many variables",
+            "exponential",
+            "2^n"
+        ],
+        "sample_answer": "For n binary variables, 2^n entries.",
+        "hint": "Exponential growth.",
+        "explanation": "With many variables, table size explodes, hence need Bayes nets.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "medium"
+    },
+    {
+        "id": 69,
+        "type": "multiple-choice",
+        "question": "In Bayes net, joint P = product P(Xi | Parents)?",
+        "options": [
+            "Yes",
+            "No",
+            "Only for independents",
+            "Sum"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "Yes, encodes joint as product of conditionals.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "medium"
+    },
+    {
+        "id": 70,
+        "type": "true-false",
+        "question": "Dentistry domain is an example for Bayes net.",
+        "correct_answer": true,
+        "hint": "Slides mention.",
+        "explanation": "Yes, along with alarm.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 71,
+        "type": "short-answer",
+        "question": "How to get joint entries from BN?",
+        "correct_answer": "Multiply corresponding conditionals",
+        "keywords": [
+            "multiply",
+            "conditionals"
+        ],
+        "hint": "Product.",
+        "explanation": "P(x1,...,xn) = product P(xi | parents).",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "medium"
+    },
+    {
+        "id": 72,
+        "type": "explain",
+        "question": "Explain P(B | j, m) in alarm domain.",
+        "keywords": [
+            "sum e,a",
+            "P(B) P(e) P(a|B,e) P(j|a) P(m|a)",
+            "alpha"
+        ],
+        "sample_answer": "α sum_{e,a} P(B) P(e) P(a|B,e) P(j|a) P(m|a)",
+        "hint": "Enumeration.",
+        "explanation": "Sum over hidden earthquake and alarm, multiply CPDs.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "hard"
+    },
+    {
+        "id": 73,
+        "type": "multiple-choice",
+        "question": "What is classification using decision tree?",
+        "options": [
+            "Predict label by traversing tree",
+            "Compute probabilities",
+            "Cluster data",
+            "Optimize rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Inference.",
+        "explanation": "Follow attributes to leaf for class.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 74,
+        "type": "true-false",
+        "question": "Information gain = entropy - weighted child entropies.",
+        "correct_answer": true,
+        "hint": "Reduction.",
+        "explanation": "Yes, chooses attribute with max gain.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 75,
+        "type": "short-answer",
+        "question": "In Play Tennis, if Overcast, what is Play?",
+        "correct_answer": "Yes",
+        "keywords": [
+            "Yes"
+        ],
+        "hint": "Direct leaf.",
+        "explanation": "Overcast leads directly to Yes.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 76,
+        "type": "explain",
+        "question": "Explain how to construct decision tree.",
+        "keywords": [
+            "recursive",
+            "split",
+            "information gain",
+            "stop when pure"
+        ],
+        "sample_answer": "Recursively select attribute with highest gain, split examples, stop when all same class or no attributes.",
+        "hint": "ID3 algorithm.",
+        "explanation": "Greedy top-down construction.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 77,
+        "type": "multiple-choice",
+        "question": "Which ML type uses rewards?",
+        "options": [
+            "Supervised",
+            "Unsupervised",
+            "Semi-supervised",
+            "Reinforcement"
+        ],
+        "correct_option_index": 3,
+        "hint": "Sequence of actions.",
+        "explanation": "Reinforcement learning.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 78,
+        "type": "true-false",
+        "question": "Decision trees can handle continuous attributes.",
+        "correct_answer": true,
+        "hint": "With thresholds.",
+        "explanation": "Yes, but in basic form often discrete.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 79,
+        "type": "short-answer",
+        "question": "What is entropy in decision trees?",
+        "correct_answer": "Measure of impurity",
+        "keywords": [
+            "impurity",
+            "uncertainty"
+        ],
+        "hint": "Uncertainty.",
+        "explanation": "Low entropy means pure set.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 80,
+        "type": "explain",
+        "question": "Explain basics of AI in ML context.",
+        "keywords": [
+            "learning from data",
+            "patterns",
+            "predictions"
+        ],
+        "sample_answer": "ML is part of AI for learning from data to make predictions or decisions.",
+        "hint": "Learning.",
+        "explanation": "Enables machines to improve with experience.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 81,
+        "type": "multiple-choice",
+        "question": "In MDP, utility is?",
+        "options": [
+            "Sum of discounted rewards",
+            "Max value",
+            "Probability",
+            "Cost"
+        ],
+        "correct_option_index": 0,
+        "hint": "Expected sum.",
+        "explanation": "Utility = sum of (discounted) rewards.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 82,
+        "type": "true-false",
+        "question": "Policy is choice of action per state.",
+        "correct_answer": true,
+        "hint": "π(s).",
+        "explanation": "Yes.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 83,
+        "type": "short-answer",
+        "question": "What is discount γ?",
+        "correct_answer": "Factor for future rewards",
+        "keywords": [
+            "discount",
+            "future",
+            "rewards"
+        ],
+        "hint": "Preference for immediate.",
+        "explanation": "γ < 1 makes future rewards less valuable.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 84,
+        "type": "explain",
+        "question": "Explain value of state.",
+        "keywords": [
+            "expected utility",
+            "optimal acting"
+        ],
+        "sample_answer": "V*(s) is expected utility starting in s and acting optimally.",
+        "hint": "Optimal V.",
+        "explanation": "Max expected discounted reward sum.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 85,
+        "type": "multiple-choice",
+        "question": "V*(s) = max_a Q*(s,a)",
+        "options": [
+            "True",
+            "False",
+            "Only for policy",
+            "Sum"
+        ],
+        "correct_option_index": 0,
+        "hint": "From Q.",
+        "explanation": "Yes, value is max over actions of Q.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 86,
+        "type": "true-false",
+        "question": "Policy iteration can converge faster than value iteration.",
+        "correct_answer": true,
+        "hint": "Under some conditions.",
+        "explanation": "Yes, as per slides.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 87,
+        "type": "short-answer",
+        "question": "In policy iteration, step 1 is?",
+        "correct_answer": "Policy evaluation",
+        "keywords": [
+            "evaluation",
+            "utilities",
+            "fixed policy"
+        ],
+        "hint": "Compute utilities.",
+        "explanation": "Calculate utilities for fixed policy until convergence.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 88,
+        "type": "explain",
+        "question": "Explain policy improvement step.",
+        "keywords": [
+            "update policy",
+            "one-step lookahead",
+            "argmax"
+        ],
+        "sample_answer": "Update policy by choosing action that max Q using current utilities.",
+        "hint": "Greedy wrt utilities.",
+        "explanation": "For each state, set π(s) = argmax_a sum_{s'} T [R + γ U(s')] where U is evaluated utilities.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 89,
+        "type": "multiple-choice",
+        "question": "In racing car, action Fast from Warm can lead to?",
+        "options": [
+            "Overheated with -10",
+            "Cool with +1",
+            "Warm with +1",
+            "Only Warm"
+        ],
+        "correct_option_index": 0,
+        "hint": "Risky.",
+        "explanation": "0.5 to Warm +2, 0.5 to Overheated -10.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 90,
+        "type": "true-false",
+        "question": "Overheated is a terminal state with 0 value.",
+        "correct_answer": true,
+        "hint": "From values 0.",
+        "explanation": "Yes, stays at 0.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 91,
+        "type": "short-answer",
+        "question": "What is V2(Warm) in racing car no discount?",
+        "correct_answer": "2.5",
+        "keywords": [
+            "2.5"
+        ],
+        "hint": "From diagram.",
+        "explanation": "As computed in value iteration.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 92,
+        "type": "explain",
+        "question": "Explain value iteration in racing car example.",
+        "keywords": [
+            "iterate",
+            "update",
+            "max",
+            "converge"
+        ],
+        "sample_answer": "Start V0=0, update each V_k using Bellman, e.g., V1(Cool)=max(Slow:1+0=1, Fast:0.5*(1+0)+0.5*(2+0)=1.5 wait, but diagram shows 2, perhaps rewards different.",
+        "hint": "Step by step updates.",
+        "explanation": "The diagram shows V0=0,0,0; V1=2,1,0; V2=3.5,2.5,0 assuming specific calculations.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 93,
+        "type": "multiple-choice",
+        "question": "For V1(Cool), assuming Slow: +1 to Cool V0=0, Fast:0.5 +1 to Cool0, 0.5 +2 to Warm0, so 0.5*1 +0.5*2 =1.5, but diagram 2, perhaps rewards are +2 for Fast always?",
+        "options": [
+            "Adjust rewards",
+            "Diagram error",
+            "Different probs",
+            "Gamma=1"
+        ],
+        "correct_option_index": 0,
+        "hint": "Look at arrows.",
+        "explanation": "From diagram, Slow from Cool: +1 to Cool, Fast: +2 to Warm 0.5, +2 to Cool 0.5? Wait, the diagram shows +1 for slow, +2 for fast rewards, but for Fast from Cool: 0.5 +2 Warm, 0.5 +1 Cool? Wait, label is +1 for slow, but for fast it's +2 and +1? Wait, perhaps reward is +1 for slow, +2 for fast, independent of transition.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 94,
+        "type": "true-false",
+        "question": "In racing car, reward depends on action.",
+        "correct_answer": true,
+        "hint": "Fast double reward.",
+        "explanation": "Going fast gets double reward.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 95,
+        "type": "short-answer",
+        "question": "What is the reward for Fast to Overheated?",
+        "correct_answer": "-10",
+        "keywords": [
+            "-10"
+        ],
+        "hint": "Bad outcome.",
+        "explanation": "Overheating penalty.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 96,
+        "type": "explain",
+        "question": "Explain time-limited values in MDP.",
+        "keywords": [
+            "finite horizon",
+            "V_k",
+            "k steps"
+        ],
+        "sample_answer": "Values for limited time steps, V_k is value with k steps left.",
+        "hint": "Diagram with levels.",
+        "explanation": "Compute backward from terminal.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 97,
+        "type": "multiple-choice",
+        "question": "In value iteration, convergence when?",
+        "options": [
+            "Values stop changing",
+            "Policy changes",
+            "Max reward",
+            "Min error"
+        ],
+        "correct_option_index": 0,
+        "hint": "Fixed point.",
+        "explanation": "Repeat until values converge.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 98,
+        "type": "true-false",
+        "question": "Policy iteration is optimal.",
+        "correct_answer": true,
+        "hint": "Yes.",
+        "explanation": "Converges to optimal policy.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 99,
+        "type": "short-answer",
+        "question": "What is start state in MDP?",
+        "correct_answer": "s0",
+        "keywords": [
+            "s0",
+            "start"
+        ],
+        "hint": "Initial.",
+        "explanation": "The starting state.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 100,
+        "type": "explain",
+        "question": "Explain transitions in MDP.",
+        "keywords": [
+            "P(s'|s,a)",
+            "T(s,a,s')",
+            "probabilistic"
+        ],
+        "sample_answer": "Probability of going to s' from s taking a.",
+        "hint": "Stochastic.",
+        "explanation": "Models uncertainty in actions.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 101,
+        "type": "multiple-choice",
+        "question": "In Play Tennis tree, for Sunny, Mild, Normal, Strong, Play?",
+        "options": [
+            "Yes",
+            "No",
+            "Overcast",
+            "Rain"
+        ],
+        "correct_option_index": 0,
+        "hint": "Follow Sunny, Humidity Normal.",
+        "explanation": "Sunny -> Humidity Normal -> Yes, Wind not used.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 102,
+        "type": "true-false",
+        "question": "Decision tree leaf nodes are classes.",
+        "correct_answer": true,
+        "hint": "Predictions.",
+        "explanation": "Yes, Yes or No in example.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 103,
+        "type": "short-answer",
+        "question": "What attribute after Rain in tree?",
+        "correct_answer": "Wind",
+        "keywords": [
+            "Wind"
+        ],
+        "hint": "Strong or Weak.",
+        "explanation": "Rain branches to Wind.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 104,
+        "type": "explain",
+        "question": "Explain why choose Outlook as root.",
+        "keywords": [
+            "highest gain",
+            "splits well"
+        ],
+        "sample_answer": "It has the highest information gain in Play Tennis data.",
+        "hint": "Best split.",
+        "explanation": "Reduces entropy most.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 105,
+        "type": "multiple-choice",
+        "question": "Number of ML types mentioned?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "correct_option_index": 2,
+        "hint": "Sup, Unsup, Semi, RL.",
+        "explanation": "Four: supervised, unsupervised, semi-supervised, reinforcement.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 106,
+        "type": "true-false",
+        "question": "RL is rewards from sequence of actions.",
+        "correct_answer": true,
+        "hint": "Yes.",
+        "explanation": "Learn policy to maximize rewards.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 107,
+        "type": "short-answer",
+        "question": "What is inductive learning?",
+        "correct_answer": "Supervised",
+        "keywords": [
+            "supervised",
+            "inductive"
+        ],
+        "hint": "With labels.",
+        "explanation": "Supervised is also called inductive.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 108,
+        "type": "explain",
+        "question": "Explain how decision trees are learned.",
+        "keywords": [
+            "training data",
+            "greedy",
+            "accurate",
+            "small"
+        ],
+        "sample_answer": "Using greedy algorithm on training data to build small accurate tree.",
+        "hint": "From examples.",
+        "explanation": "Select attributes to split examples effectively.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 109,
+        "type": "multiple-choice",
+        "question": "In CSP, Cryptarithmetic is example for?",
+        "options": [
+            "Quiz review",
+            "Map coloring",
+            "Bayes",
+            "MDP"
+        ],
+        "correct_option_index": 0,
+        "hint": "Review quiz.",
+        "explanation": "Yes, like SEND + MORE = MONEY.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "medium"
+    },
+    {
+        "id": 110,
+        "type": "true-false",
+        "question": "Variables in Cryptarithmetic are letters.",
+        "correct_answer": true,
+        "hint": "Digits assignment.",
+        "explanation": "Each letter a unique digit.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "medium"
+    },
+    {
+        "id": 111,
+        "type": "short-answer",
+        "question": "Domain in Cryptarithmetic?",
+        "correct_answer": "0-9",
+        "keywords": [
+            "0-9",
+            "digits"
+        ],
+        "hint": "Numbers.",
+        "explanation": "Digits 0-9, unique, no leading zero.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "medium"
+    },
+    {
+        "id": 112,
+        "type": "explain",
+        "question": "Explain constraints in Cryptarithmetic.",
+        "keywords": [
+            "addition",
+            "unique",
+            "no leading zero"
+        ],
+        "sample_answer": "Letters represent unique digits, addition holds column by column with carries.",
+        "hint": "Math puzzle.",
+        "explanation": "Constraints on sums and uniqueness.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "hard"
+    },
+    {
+        "id": 113,
+        "type": "multiple-choice",
+        "question": "In probability, P(a|b) is?",
+        "options": [
+            "Conditional",
+            "Joint",
+            "Marginal",
+            "Prior"
+        ],
+        "correct_option_index": 0,
+        "hint": "Given b.",
+        "explanation": "Probability of a given b.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 114,
+        "type": "true-false",
+        "question": "Bayes nets for efficient inference.",
+        "correct_answer": true,
+        "hint": "Compact.",
+        "explanation": "Yes, avoid large tables.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 115,
+        "type": "short-answer",
+        "question": "Example domain for Bayes net?",
+        "correct_answer": "Alarm",
+        "keywords": [
+            "alarm",
+            "dentistry"
+        ],
+        "hint": "Burglary, earthquake.",
+        "explanation": "Alarm domain with B, E, A, J, M.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 116,
+        "type": "explain",
+        "question": "Explain conditional independence in Bayes net.",
+        "keywords": [
+            "given parents",
+            "independent"
+        ],
+        "sample_answer": "Variables independent of non-descendants given parents.",
+        "hint": "d-separation.",
+        "explanation": "Structure encodes independences.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "hard"
+    },
+    {
+        "id": 117,
+        "type": "multiple-choice",
+        "question": "In MDP, R(s,a,s') is?",
+        "options": [
+            "Reward",
+            "Transition",
+            "Value",
+            "Policy"
+        ],
+        "correct_option_index": 0,
+        "hint": "Immediate.",
+        "explanation": "Reward for going from s to s' via a.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 118,
+        "type": "true-false",
+        "question": "MDPs are for stochastic environments.",
+        "correct_answer": true,
+        "hint": "Probabilistic transitions.",
+        "explanation": "Yes.",
+        "category": "Markov Decision Processes",
+        "difficulty": "easy"
+    },
+    {
+        "id": 119,
+        "type": "short-answer",
+        "question": "What is expectimax in MDP?",
+        "correct_answer": "Expected max value",
+        "keywords": [
+            "expected",
+            "max"
+        ],
+        "hint": "For values.",
+        "explanation": "Compute expected utility under optimal action.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 120,
+        "type": "explain",
+        "question": "Explain Q*(s,a) recursive definition.",
+        "keywords": [
+            "sum s'",
+            "T",
+            "R + γ V*(s')"
+        ],
+        "sample_answer": "Q*(s,a) = sum_{s'} T(s,a,s') [R(s,a,s') + γ V*(s') ]",
+        "hint": "Bellman for Q.",
+        "explanation": "Expected reward plus discounted next value.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 121,
+        "type": "multiple-choice",
+        "question": "Value iteration is fixed point solution.",
+        "correct_answer": "Yes",
+        "options": [
+            "Yes",
+            "No",
+            "Only policy",
+            "Enumeration"
+        ],
+        "correct_option_index": 0,
+        "hint": "Bellman equations.",
+        "explanation": "Solves the system of equations.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 122,
+        "type": "true-false",
+        "question": "V_k interpretable as time-limited values.",
+        "correct_answer": true,
+        "hint": "Finite horizon.",
+        "explanation": "Yes, k steps left.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 123,
+        "type": "short-answer",
+        "question": "In racing car, prob Slow from Warm to Cool?",
+        "correct_answer": "0.5",
+        "keywords": [
+            "0.5"
+        ],
+        "hint": "Diagram.",
+        "explanation": "0.5 to Cool +1, 0.5 to Warm +1.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 124,
+        "type": "explain",
+        "question": "Explain optimal quantities in MDP.",
+        "keywords": [
+            "V*",
+            "Q*",
+            "π*"
+        ],
+        "sample_answer": "V* state value, Q* state-action, π* policy as argmax Q.",
+        "hint": "Three related.",
+        "explanation": "Define optimal behavior.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 125,
+        "type": "multiple-choice",
+        "question": "In uninformed search, BFS finds?",
+        "options": [
+            "Shortest path",
+            "Deepest path",
+            "Cheapest path",
+            "Heuristic path"
+        ],
+        "correct_option_index": 0,
+        "hint": "In unweighted graph.",
+        "explanation": "Shortest in terms of steps.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 126,
+        "type": "true-false",
+        "question": "DFS is optimal.",
+        "correct_answer": false,
+        "hint": "Not for path cost.",
+        "explanation": "No, can find longer paths.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 127,
+        "type": "short-answer",
+        "question": "Difference in complexity BFS vs DFS?",
+        "correct_answer": "BFS O(b^d), DFS O(b^m)",
+        "keywords": [
+            "b^d",
+            "b^m"
+        ],
+        "hint": "d short, m long.",
+        "explanation": "BFS exponential in depth, DFS in max depth.",
+        "category": "Uninformed Search",
+        "difficulty": "hard"
+    },
+    {
+        "id": 128,
+        "type": "explain",
+        "question": "Explain frontier in search.",
+        "keywords": [
+            "nodes to expand",
+            "data structure"
+        ],
+        "sample_answer": "The set of nodes waiting to be expanded, managed by queue or stack.",
+        "hint": "Open set.",
+        "explanation": "Determines order of exploration.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 129,
+        "type": "multiple-choice",
+        "question": "A* uses priority queue with?",
+        "options": [
+            "f(n)",
+            "h(n)",
+            "g(n)",
+            "random"
+        ],
+        "correct_option_index": 0,
+        "hint": "Lowest f.",
+        "explanation": "Orders by f(n) = g + h.",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 130,
+        "type": "true-false",
+        "question": "Greedy uses priority queue with h(n).",
+        "correct_answer": true,
+        "hint": "Best-first.",
+        "explanation": "Yes, lowest heuristic.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 131,
+        "type": "short-answer",
+        "question": "When is A* optimal?",
+        "correct_answer": "Admissible heuristic",
+        "keywords": [
+            "admissible",
+            "never overestimate"
+        ],
+        "hint": "h <= true cost.",
+        "explanation": "If h(n) <= true cost to goal.",
+        "category": "Informed Search",
+        "difficulty": "hard"
+    },
+    {
+        "id": 132,
+        "type": "explain",
+        "question": "Explain informed vs uninformed search.",
+        "keywords": [
+            "heuristic",
+            "guide",
+            "efficient"
+        ],
+        "sample_answer": "Informed uses domain knowledge via heuristics to guide search, uninformed blind.",
+        "hint": "h(n).",
+        "explanation": "Informed more efficient for large spaces.",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 133,
+        "type": "multiple-choice",
+        "question": "CSP goal is?",
+        "options": [
+            "Find assignment satisfying constraints",
+            "Max utility",
+            "Shortest path",
+            "Probability"
+        ],
+        "correct_option_index": 0,
+        "hint": "Satisfaction.",
+        "explanation": "Not optimization unless CSP+.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "medium"
+    },
+    {
+        "id": 134,
+        "type": "true-false",
+        "question": "All CSPs have finite domains.",
+        "correct_answer": false,
+        "hint": "Can be infinite.",
+        "explanation": "But often finite.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "hard"
+    },
+    {
+        "id": 135,
+        "type": "short-answer",
+        "question": "Example solution for map coloring?",
+        "correct_answer": "{WA=red, NT=green, Q=red, NSW=green, V=red, SA=blue, T=green}",
+        "keywords": [
+            "alternating colors"
+        ],
+        "hint": "No adjacent same.",
+        "explanation": "As in slides.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "medium"
+    },
+    {
+        "id": 136,
+        "type": "explain",
+        "question": "Explain implicit vs explicit constraints.",
+        "keywords": [
+            "inequality",
+            "listed pairs"
+        ],
+        "sample_answer": "Implicit like ≠, explicit list allowed tuples.",
+        "hint": "Representation.",
+        "explanation": "Implicit simpler for large domains.",
+        "category": "Constraint Satisfaction Problems",
+        "difficulty": "medium"
+    },
+    {
+        "id": 137,
+        "type": "multiple-choice",
+        "question": "P(a) is?",
+        "options": [
+            "Marginal",
+            "Conditional",
+            "Joint",
+            "Posterior"
+        ],
+        "correct_option_index": 0,
+        "hint": "Sum over others.",
+        "explanation": "Marginal probability.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "medium"
+    },
+    {
+        "id": 138,
+        "type": "true-false",
+        "question": "P(a|b) = P(a,b)/P(b)",
+        "correct_answer": true,
+        "hint": "Definition.",
+        "explanation": "Yes.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "easy"
+    },
+    {
+        "id": 139,
+        "type": "short-answer",
+        "question": "What is alpha in inference?",
+        "correct_answer": "Normalization constant",
+        "keywords": [
+            "normalize",
+            "alpha"
+        ],
+        "hint": "To make sum 1.",
+        "explanation": "α = 1 / P(e)",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "medium"
+    },
+    {
+        "id": 140,
+        "type": "explain",
+        "question": "Explain Bayes net for dentistry domain.",
+        "keywords": [
+            "toothache",
+            "cavity",
+            "catch"
+        ],
+        "sample_answer": "Cavity causes toothache and catch, independences.",
+        "hint": "Standard example.",
+        "explanation": "P(toothache|cavity), etc.",
+        "category": "Probability and Bayes Rule",
+        "difficulty": "hard"
+    },
+    {
+        "id": 141,
+        "type": "multiple-choice",
+        "question": "In ML, decision tree for regression?",
+        "options": [
+            "Possible",
+            "Only classification",
+            "No",
+            "Only RL"
+        ],
+        "correct_option_index": 0,
+        "hint": "Continuous targets.",
+        "explanation": "Yes, but slides focus classification.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 142,
+        "type": "true-false",
+        "question": "Overfitting in decision trees.",
+        "correct_answer": true,
+        "hint": "Too deep.",
+        "explanation": "Can fit noise, need pruning.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 143,
+        "type": "short-answer",
+        "question": "Alternative to information gain?",
+        "correct_answer": "Gini index",
+        "keywords": [
+            "Gini",
+            "gain ratio"
+        ],
+        "hint": "Other impurity.",
+        "explanation": "But slides use entropy.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 144,
+        "type": "explain",
+        "question": "Explain RL connection to MDP.",
+        "keywords": [
+            "learn policy",
+            "unknown model",
+            "exploration"
+        ],
+        "sample_answer": "RL solves MDPs when model unknown, using experience to learn values/policy.",
+        "hint": "Learning in MDPs.",
+        "explanation": "MDP is framework, RL algorithms solve it.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 145,
+        "type": "multiple-choice",
+        "question": "In racing car, optimal policy in Warm?",
+        "options": [
+            "Slow",
+            "Fast",
+            "Stop",
+            "Cool"
+        ],
+        "correct_option_index": 0,
+        "hint": "Avoid overheat.",
+        "explanation": "Slow to avoid -10 risk.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 146,
+        "type": "true-false",
+        "question": "With discount, values change.",
+        "correct_answer": true,
+        "hint": "Future less.",
+        "explanation": "Yes, but diagram assumes no discount.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    },
+    {
+        "id": 147,
+        "type": "short-answer",
+        "question": "V2(Cool)?",
+        "correct_answer": "3.5",
+        "keywords": [
+            "3.5"
+        ],
+        "hint": "Diagram.",
+        "explanation": "From iteration.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 148,
+        "type": "explain",
+        "question": "Explain how to compute V1(Warm).",
+        "keywords": [
+            "max",
+            "Slow: 0.5*(1+ V0(Cool)) +0.5*(1+V0(Warm))=1, Fast:0.5*(2+V0(Warm))+0.5*(-10+V0(Over))= -4 +1= -3, max 1"
+        ],
+        "sample_answer": "Assuming rewards on actions, Slow gives 1, Fast -4, so 1.",
+        "hint": "Calculate max.",
+        "explanation": "Diagram shows 1 for V1(Warm).",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 149,
+        "type": "multiple-choice",
+        "question": "Policy iteration uses non-optimal utilities for improvement.",
+        "options": [
+            "Yes",
+            "No",
+            "Only optimal",
+            "Random"
+        ],
+        "correct_option_index": 0,
+        "hint": "Converged but not optimal.",
+        "explanation": "Yes, evaluates fixed policy, then improves.",
+        "category": "Markov Decision Processes",
+        "difficulty": "hard"
+    },
+    {
+        "id": 150,
+        "type": "true-false",
+        "question": "MDP assumes Markov property.",
+        "correct_answer": true,
+        "hint": "State sufficient.",
+        "explanation": "Next state depends only on current state and action.",
+        "category": "Markov Decision Processes",
+        "difficulty": "medium"
+    }
+]

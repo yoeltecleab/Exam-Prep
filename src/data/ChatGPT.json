@@ -1,0 +1,2174 @@
+[
+    {
+        "type": "multiple-choice",
+        "question": "Policy iteration alternates between:",
+        "options": [
+            "Evaluation and improvement",
+            "Random search",
+            "Gradient updates",
+            "Heuristic tuning"
+        ],
+        "correct_option_index": 0,
+        "hint": "Two steps.",
+        "explanation": "It alternates policy evaluation and policy improvement.",
+        "category": "Module 9: MDP",
+        "difficulty": "medium",
+        "id": 1
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 2
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 3
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Policy iteration alternates between:",
+        "options": [
+            "Evaluation and improvement",
+            "Random search",
+            "Gradient updates",
+            "Heuristic tuning"
+        ],
+        "correct_option_index": 0,
+        "hint": "Two steps.",
+        "explanation": "It alternates policy evaluation and policy improvement.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 4
+    },
+    {
+        "type": "multiple-choice",
+        "question": "The Q-value Q*(s,a) represents:",
+        "options": [
+            "Expected utility taking a then acting optimally",
+            "Immediate reward only",
+            "Heuristic estimate",
+            "Transition probability"
+        ],
+        "correct_option_index": 0,
+        "hint": "Include future returns.",
+        "explanation": "Q*(s,a) is expected return after taking action a from s then acting optimally.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 5
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "medium",
+        "id": 6
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A* search is guaranteed to find an optimal solution if the heuristic h(n) is:",
+        "options": [
+            "Admissible",
+            "Consistent only",
+            "Optimistic",
+            "Both admissible and consistent"
+        ],
+        "correct_option_index": 0,
+        "hint": "Admissible means never overestimates.",
+        "explanation": "Admissible heuristics never overestimate true cost; with admissibility A* is optimal.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 7
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which property is desirable in a heuristic used by A*?",
+        "options": [
+            "Admissible and informative",
+            "Random",
+            "Zero everywhere",
+            "Unbounded"
+        ],
+        "correct_option_index": 0,
+        "hint": "Shouldn't overestimate.",
+        "explanation": "An admissible and informative heuristic helps A* find optimal solutions efficiently.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "medium",
+        "id": 8
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "medium",
+        "id": 9
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Information gain is computed as:",
+        "options": [
+            "Entropy(parent)-weighted entropy(children)",
+            "Entropy(children)-Entropy(parent)",
+            "Sum of entropies",
+            "Gini index"
+        ],
+        "correct_option_index": 0,
+        "hint": "Gain reduces uncertainty.",
+        "explanation": "Information gain = parent entropy - weighted child entropy.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "medium",
+        "id": 10
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes' Rule computes P(A|B) as:",
+        "options": [
+            "P(B|A)P(A)/P(B)",
+            "P(A)P(B)",
+            "P(A and B)",
+            "P(B)/P(A)"
+        ],
+        "correct_option_index": 0,
+        "hint": "Classic formula.",
+        "explanation": "P(A|B)=P(B|A)P(A)/P(B).",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "medium",
+        "id": 11
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which search expands the shallowest node first?",
+        "options": [
+            "BFS",
+            "DFS",
+            "Greedy",
+            "A*"
+        ],
+        "correct_option_index": 0,
+        "hint": "Breadth first.",
+        "explanation": "BFS expands in order of depth (shallowest first).",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "hard",
+        "id": 12
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A CSP is defined by:",
+        "options": [
+            "Variables, domains, constraints",
+            "States and actions",
+            "Heuristics",
+            "Probabilities"
+        ],
+        "correct_option_index": 0,
+        "hint": "See slide.",
+        "explanation": "CSP consists of variables with domains and constraints.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "easy",
+        "id": 13
+    },
+    {
+        "type": "multiple-choice",
+        "question": "What is the space complexity of DFS on a tree with branching factor b and maximum depth m?",
+        "options": [
+            "O(b^m)",
+            "O(bm)",
+            "O(m)",
+            "O(b+d)"
+        ],
+        "correct_option_index": 1,
+        "hint": "DFS uses a stack of depth up to m.",
+        "explanation": "DFS keeps a stack of at most m nodes; space is O(bm) for naive accounting.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "hard",
+        "id": 14
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 15
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which search expands the shallowest node first?",
+        "options": [
+            "BFS",
+            "DFS",
+            "Greedy",
+            "A*"
+        ],
+        "correct_option_index": 0,
+        "hint": "Breadth first.",
+        "explanation": "BFS expands in order of depth (shallowest first).",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 16
+    },
+    {
+        "type": "multiple-choice",
+        "question": "What is the space complexity of DFS on a tree with branching factor b and maximum depth m?",
+        "options": [
+            "O(b^m)",
+            "O(bm)",
+            "O(m)",
+            "O(b+d)"
+        ],
+        "correct_option_index": 1,
+        "hint": "DFS uses a stack of depth up to m.",
+        "explanation": "DFS keeps a stack of at most m nodes; space is O(bm) for naive accounting.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "hard",
+        "id": 17
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which property is desirable in a heuristic used by A*?",
+        "options": [
+            "Admissible and informative",
+            "Random",
+            "Zero everywhere",
+            "Unbounded"
+        ],
+        "correct_option_index": 0,
+        "hint": "Shouldn't overestimate.",
+        "explanation": "An admissible and informative heuristic helps A* find optimal solutions efficiently.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "easy",
+        "id": 18
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes nets are useful because they:",
+        "options": [
+            "Compactly represent joint distributions",
+            "Require full joint table",
+            "Are always tree-structured",
+            "Are deterministic"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "They factorize joint distributions into conditional probabilities.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 19
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Cryptarithmetic puzzles typically require which constraint type?",
+        "options": [
+            "All-different",
+            "Range constraints",
+            "Continuous constraints",
+            "No constraints"
+        ],
+        "correct_option_index": 0,
+        "hint": "Distinct letters represent distinct digits.",
+        "explanation": "Letters map to unique digits: all-different constraint.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "easy",
+        "id": 20
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 21
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which property is desirable in a heuristic used by A*?",
+        "options": [
+            "Admissible and informative",
+            "Random",
+            "Zero everywhere",
+            "Unbounded"
+        ],
+        "correct_option_index": 0,
+        "hint": "Shouldn't overestimate.",
+        "explanation": "An admissible and informative heuristic helps A* find optimal solutions efficiently.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 22
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which expression is the Bellman optimality equation for V(s)?",
+        "options": [
+            "V(s)=max_a \\sum_{s'} T(s,a,s')[R(s,a,s')+\\gamma V(s')]",
+            "V(s)=\\sum_a R(s,a)",
+            "V(s)=min_a \\sum_{s'} T(s,a,s')",
+            "V(s)=\\gamma V(s)"
+        ],
+        "correct_option_index": 0,
+        "hint": "Max over actions.",
+        "explanation": "Bellman optimality backup uses max over actions and expected reward.",
+        "category": "Module 9: MDP",
+        "difficulty": "medium",
+        "id": 23
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Policy iteration alternates between:",
+        "options": [
+            "Evaluation and improvement",
+            "Random search",
+            "Gradient updates",
+            "Heuristic tuning"
+        ],
+        "correct_option_index": 0,
+        "hint": "Two steps.",
+        "explanation": "It alternates policy evaluation and policy improvement.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 24
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes nets are useful because they:",
+        "options": [
+            "Compactly represent joint distributions",
+            "Require full joint table",
+            "Are always tree-structured",
+            "Are deterministic"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "They factorize joint distributions into conditional probabilities.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 25
+    },
+    {
+        "type": "multiple-choice",
+        "question": "In Alarm BN, which are parents of Alarm?",
+        "options": [
+            "Burglary and Earthquake",
+            "JohnCalls and MaryCalls",
+            "Burglary only",
+            "No parents"
+        ],
+        "correct_option_index": 0,
+        "hint": "Alarm is caused by events.",
+        "explanation": "Alarm is caused by Burglary and Earthquake.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 26
+    },
+    {
+        "type": "multiple-choice",
+        "question": "What is the space complexity of DFS on a tree with branching factor b and maximum depth m?",
+        "options": [
+            "O(b^m)",
+            "O(bm)",
+            "O(m)",
+            "O(b+d)"
+        ],
+        "correct_option_index": 1,
+        "hint": "DFS uses a stack of depth up to m.",
+        "explanation": "DFS keeps a stack of at most m nodes; space is O(bm) for naive accounting.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 27
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which function does Greedy Best-First Search use to order nodes?",
+        "options": [
+            "f(n)=g(n)",
+            "f(n)=h(n)",
+            "f(n)=g(n)+h(n)",
+            "f(n)=0"
+        ],
+        "correct_option_index": 1,
+        "hint": "It only considers estimated cost to goal.",
+        "explanation": "Greedy best-first uses f(n)=h(n).",
+        "category": "Module 4: Informed Search",
+        "difficulty": "medium",
+        "id": 28
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A CSP is defined by:",
+        "options": [
+            "Variables, domains, constraints",
+            "States and actions",
+            "Heuristics",
+            "Probabilities"
+        ],
+        "correct_option_index": 0,
+        "hint": "See slide.",
+        "explanation": "CSP consists of variables with domains and constraints.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 29
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which attribute often splits PlayTennis data best in examples?",
+        "options": [
+            "Outlook",
+            "Temperature",
+            "Humidity",
+            "Wind"
+        ],
+        "correct_option_index": 0,
+        "hint": "Outlook partitions well.",
+        "explanation": "Outlook often yields the highest information gain in the classic dataset.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 30
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which property is desirable in a heuristic used by A*?",
+        "options": [
+            "Admissible and informative",
+            "Random",
+            "Zero everywhere",
+            "Unbounded"
+        ],
+        "correct_option_index": 0,
+        "hint": "Shouldn't overestimate.",
+        "explanation": "An admissible and informative heuristic helps A* find optimal solutions efficiently.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "medium",
+        "id": 31
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which function does Greedy Best-First Search use to order nodes?",
+        "options": [
+            "f(n)=g(n)",
+            "f(n)=h(n)",
+            "f(n)=g(n)+h(n)",
+            "f(n)=0"
+        ],
+        "correct_option_index": 1,
+        "hint": "It only considers estimated cost to goal.",
+        "explanation": "Greedy best-first uses f(n)=h(n).",
+        "category": "Module 4: Informed Search",
+        "difficulty": "medium",
+        "id": 32
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which data structure does BFS use to store frontier nodes?",
+        "options": [
+            "Stack (LIFO)",
+            "Queue (FIFO)",
+            "Priority queue",
+            "Set"
+        ],
+        "correct_option_index": 1,
+        "hint": "Think FIFO.",
+        "explanation": "BFS uses a FIFO queue to expand the shallowest nodes first.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 33
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which function does Greedy Best-First Search use to order nodes?",
+        "options": [
+            "f(n)=g(n)",
+            "f(n)=h(n)",
+            "f(n)=g(n)+h(n)",
+            "f(n)=0"
+        ],
+        "correct_option_index": 1,
+        "hint": "It only considers estimated cost to goal.",
+        "explanation": "Greedy best-first uses f(n)=h(n).",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 34
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which search expands the shallowest node first?",
+        "options": [
+            "BFS",
+            "DFS",
+            "Greedy",
+            "A*"
+        ],
+        "correct_option_index": 0,
+        "hint": "Breadth first.",
+        "explanation": "BFS expands in order of depth (shallowest first).",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "hard",
+        "id": 35
+    },
+    {
+        "type": "multiple-choice",
+        "question": "What is the space complexity of DFS on a tree with branching factor b and maximum depth m?",
+        "options": [
+            "O(b^m)",
+            "O(bm)",
+            "O(m)",
+            "O(b+d)"
+        ],
+        "correct_option_index": 1,
+        "hint": "DFS uses a stack of depth up to m.",
+        "explanation": "DFS keeps a stack of at most m nodes; space is O(bm) for naive accounting.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "hard",
+        "id": 36
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Cryptarithmetic puzzles typically require which constraint type?",
+        "options": [
+            "All-different",
+            "Range constraints",
+            "Continuous constraints",
+            "No constraints"
+        ],
+        "correct_option_index": 0,
+        "hint": "Distinct letters represent distinct digits.",
+        "explanation": "Letters map to unique digits: all-different constraint.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 37
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes nets are useful because they:",
+        "options": [
+            "Compactly represent joint distributions",
+            "Require full joint table",
+            "Are always tree-structured",
+            "Are deterministic"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "They factorize joint distributions into conditional probabilities.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 38
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 39
+    },
+    {
+        "type": "multiple-choice",
+        "question": "The Q-value Q*(s,a) represents:",
+        "options": [
+            "Expected utility taking a then acting optimally",
+            "Immediate reward only",
+            "Heuristic estimate",
+            "Transition probability"
+        ],
+        "correct_option_index": 0,
+        "hint": "Include future returns.",
+        "explanation": "Q*(s,a) is expected return after taking action a from s then acting optimally.",
+        "category": "Module 9: MDP",
+        "difficulty": "medium",
+        "id": 40
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 41
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A* search is guaranteed to find an optimal solution if the heuristic h(n) is:",
+        "options": [
+            "Admissible",
+            "Consistent only",
+            "Optimistic",
+            "Both admissible and consistent"
+        ],
+        "correct_option_index": 0,
+        "hint": "Admissible means never overestimates.",
+        "explanation": "Admissible heuristics never overestimate true cost; with admissibility A* is optimal.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 42
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes nets are useful because they:",
+        "options": [
+            "Compactly represent joint distributions",
+            "Require full joint table",
+            "Are always tree-structured",
+            "Are deterministic"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "They factorize joint distributions into conditional probabilities.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 43
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which data structure does BFS use to store frontier nodes?",
+        "options": [
+            "Stack (LIFO)",
+            "Queue (FIFO)",
+            "Priority queue",
+            "Set"
+        ],
+        "correct_option_index": 1,
+        "hint": "Think FIFO.",
+        "explanation": "BFS uses a FIFO queue to expand the shallowest nodes first.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 44
+    },
+    {
+        "type": "multiple-choice",
+        "question": "The Q-value Q*(s,a) represents:",
+        "options": [
+            "Expected utility taking a then acting optimally",
+            "Immediate reward only",
+            "Heuristic estimate",
+            "Transition probability"
+        ],
+        "correct_option_index": 0,
+        "hint": "Include future returns.",
+        "explanation": "Q*(s,a) is expected return after taking action a from s then acting optimally.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 45
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Arc-consistency between two variables X and Y ensures:",
+        "options": [
+            "Same domain for X and Y",
+            "Every value in X has a compatible value in Y",
+            "X's domain is subset of Y",
+            "All pairs are allowed"
+        ],
+        "correct_option_index": 1,
+        "hint": "Pairwise support.",
+        "explanation": "Arc-consistency ensures each value in X's domain has a support in Y's domain.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 46
+    },
+    {
+        "type": "multiple-choice",
+        "question": "In Alarm BN, which are parents of Alarm?",
+        "options": [
+            "Burglary and Earthquake",
+            "JohnCalls and MaryCalls",
+            "Burglary only",
+            "No parents"
+        ],
+        "correct_option_index": 0,
+        "hint": "Alarm is caused by events.",
+        "explanation": "Alarm is caused by Burglary and Earthquake.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "medium",
+        "id": 47
+    },
+    {
+        "type": "multiple-choice",
+        "question": "The Q-value Q*(s,a) represents:",
+        "options": [
+            "Expected utility taking a then acting optimally",
+            "Immediate reward only",
+            "Heuristic estimate",
+            "Transition probability"
+        ],
+        "correct_option_index": 0,
+        "hint": "Include future returns.",
+        "explanation": "Q*(s,a) is expected return after taking action a from s then acting optimally.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 48
+    },
+    {
+        "type": "multiple-choice",
+        "question": "The Q-value Q*(s,a) represents:",
+        "options": [
+            "Expected utility taking a then acting optimally",
+            "Immediate reward only",
+            "Heuristic estimate",
+            "Transition probability"
+        ],
+        "correct_option_index": 0,
+        "hint": "Include future returns.",
+        "explanation": "Q*(s,a) is expected return after taking action a from s then acting optimally.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 49
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which search expands the shallowest node first?",
+        "options": [
+            "BFS",
+            "DFS",
+            "Greedy",
+            "A*"
+        ],
+        "correct_option_index": 0,
+        "hint": "Breadth first.",
+        "explanation": "BFS expands in order of depth (shallowest first).",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 50
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Policy iteration alternates between:",
+        "options": [
+            "Evaluation and improvement",
+            "Random search",
+            "Gradient updates",
+            "Heuristic tuning"
+        ],
+        "correct_option_index": 0,
+        "hint": "Two steps.",
+        "explanation": "It alternates policy evaluation and policy improvement.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 51
+    },
+    {
+        "type": "multiple-choice",
+        "question": "What is the space complexity of DFS on a tree with branching factor b and maximum depth m?",
+        "options": [
+            "O(b^m)",
+            "O(bm)",
+            "O(m)",
+            "O(b+d)"
+        ],
+        "correct_option_index": 1,
+        "hint": "DFS uses a stack of depth up to m.",
+        "explanation": "DFS keeps a stack of at most m nodes; space is O(bm) for naive accounting.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "hard",
+        "id": 52
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which function does Greedy Best-First Search use to order nodes?",
+        "options": [
+            "f(n)=g(n)",
+            "f(n)=h(n)",
+            "f(n)=g(n)+h(n)",
+            "f(n)=0"
+        ],
+        "correct_option_index": 1,
+        "hint": "It only considers estimated cost to goal.",
+        "explanation": "Greedy best-first uses f(n)=h(n).",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 53
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "easy",
+        "id": 54
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A* search is guaranteed to find an optimal solution if the heuristic h(n) is:",
+        "options": [
+            "Admissible",
+            "Consistent only",
+            "Optimistic",
+            "Both admissible and consistent"
+        ],
+        "correct_option_index": 0,
+        "hint": "Admissible means never overestimates.",
+        "explanation": "Admissible heuristics never overestimate true cost; with admissibility A* is optimal.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 55
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A* search is guaranteed to find an optimal solution if the heuristic h(n) is:",
+        "options": [
+            "Admissible",
+            "Consistent only",
+            "Optimistic",
+            "Both admissible and consistent"
+        ],
+        "correct_option_index": 0,
+        "hint": "Admissible means never overestimates.",
+        "explanation": "Admissible heuristics never overestimate true cost; with admissibility A* is optimal.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "easy",
+        "id": 56
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes nets are useful because they:",
+        "options": [
+            "Compactly represent joint distributions",
+            "Require full joint table",
+            "Are always tree-structured",
+            "Are deterministic"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "They factorize joint distributions into conditional probabilities.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "easy",
+        "id": 57
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which search expands the shallowest node first?",
+        "options": [
+            "BFS",
+            "DFS",
+            "Greedy",
+            "A*"
+        ],
+        "correct_option_index": 0,
+        "hint": "Breadth first.",
+        "explanation": "BFS expands in order of depth (shallowest first).",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 58
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "medium",
+        "id": 59
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which data structure does BFS use to store frontier nodes?",
+        "options": [
+            "Stack (LIFO)",
+            "Queue (FIFO)",
+            "Priority queue",
+            "Set"
+        ],
+        "correct_option_index": 1,
+        "hint": "Think FIFO.",
+        "explanation": "BFS uses a FIFO queue to expand the shallowest nodes first.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 60
+    },
+    {
+        "type": "multiple-choice",
+        "question": "What is the space complexity of DFS on a tree with branching factor b and maximum depth m?",
+        "options": [
+            "O(b^m)",
+            "O(bm)",
+            "O(m)",
+            "O(b+d)"
+        ],
+        "correct_option_index": 1,
+        "hint": "DFS uses a stack of depth up to m.",
+        "explanation": "DFS keeps a stack of at most m nodes; space is O(bm) for naive accounting.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 61
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A* search is guaranteed to find an optimal solution if the heuristic h(n) is:",
+        "options": [
+            "Admissible",
+            "Consistent only",
+            "Optimistic",
+            "Both admissible and consistent"
+        ],
+        "correct_option_index": 0,
+        "hint": "Admissible means never overestimates.",
+        "explanation": "Admissible heuristics never overestimate true cost; with admissibility A* is optimal.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "medium",
+        "id": 62
+    },
+    {
+        "type": "multiple-choice",
+        "question": "In Alarm BN, which are parents of Alarm?",
+        "options": [
+            "Burglary and Earthquake",
+            "JohnCalls and MaryCalls",
+            "Burglary only",
+            "No parents"
+        ],
+        "correct_option_index": 0,
+        "hint": "Alarm is caused by events.",
+        "explanation": "Alarm is caused by Burglary and Earthquake.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "easy",
+        "id": 63
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A* search is guaranteed to find an optimal solution if the heuristic h(n) is:",
+        "options": [
+            "Admissible",
+            "Consistent only",
+            "Optimistic",
+            "Both admissible and consistent"
+        ],
+        "correct_option_index": 0,
+        "hint": "Admissible means never overestimates.",
+        "explanation": "Admissible heuristics never overestimate true cost; with admissibility A* is optimal.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 64
+    },
+    {
+        "type": "multiple-choice",
+        "question": "What is the space complexity of DFS on a tree with branching factor b and maximum depth m?",
+        "options": [
+            "O(b^m)",
+            "O(bm)",
+            "O(m)",
+            "O(b+d)"
+        ],
+        "correct_option_index": 1,
+        "hint": "DFS uses a stack of depth up to m.",
+        "explanation": "DFS keeps a stack of at most m nodes; space is O(bm) for naive accounting.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 65
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes' Rule computes P(A|B) as:",
+        "options": [
+            "P(B|A)P(A)/P(B)",
+            "P(A)P(B)",
+            "P(A and B)",
+            "P(B)/P(A)"
+        ],
+        "correct_option_index": 0,
+        "hint": "Classic formula.",
+        "explanation": "P(A|B)=P(B|A)P(A)/P(B).",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 66
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes nets are useful because they:",
+        "options": [
+            "Compactly represent joint distributions",
+            "Require full joint table",
+            "Are always tree-structured",
+            "Are deterministic"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "They factorize joint distributions into conditional probabilities.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "medium",
+        "id": 67
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes nets are useful because they:",
+        "options": [
+            "Compactly represent joint distributions",
+            "Require full joint table",
+            "Are always tree-structured",
+            "Are deterministic"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "They factorize joint distributions into conditional probabilities.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 68
+    },
+    {
+        "type": "multiple-choice",
+        "question": "In Alarm BN, which are parents of Alarm?",
+        "options": [
+            "Burglary and Earthquake",
+            "JohnCalls and MaryCalls",
+            "Burglary only",
+            "No parents"
+        ],
+        "correct_option_index": 0,
+        "hint": "Alarm is caused by events.",
+        "explanation": "Alarm is caused by Burglary and Earthquake.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 69
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which function does Greedy Best-First Search use to order nodes?",
+        "options": [
+            "f(n)=g(n)",
+            "f(n)=h(n)",
+            "f(n)=g(n)+h(n)",
+            "f(n)=0"
+        ],
+        "correct_option_index": 1,
+        "hint": "It only considers estimated cost to goal.",
+        "explanation": "Greedy best-first uses f(n)=h(n).",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 70
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A CSP is defined by:",
+        "options": [
+            "Variables, domains, constraints",
+            "States and actions",
+            "Heuristics",
+            "Probabilities"
+        ],
+        "correct_option_index": 0,
+        "hint": "See slide.",
+        "explanation": "CSP consists of variables with domains and constraints.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "easy",
+        "id": 71
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which data structure does BFS use to store frontier nodes?",
+        "options": [
+            "Stack (LIFO)",
+            "Queue (FIFO)",
+            "Priority queue",
+            "Set"
+        ],
+        "correct_option_index": 1,
+        "hint": "Think FIFO.",
+        "explanation": "BFS uses a FIFO queue to expand the shallowest nodes first.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "hard",
+        "id": 72
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Policy iteration alternates between:",
+        "options": [
+            "Evaluation and improvement",
+            "Random search",
+            "Gradient updates",
+            "Heuristic tuning"
+        ],
+        "correct_option_index": 0,
+        "hint": "Two steps.",
+        "explanation": "It alternates policy evaluation and policy improvement.",
+        "category": "Module 9: MDP",
+        "difficulty": "easy",
+        "id": 73
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which data structure does BFS use to store frontier nodes?",
+        "options": [
+            "Stack (LIFO)",
+            "Queue (FIFO)",
+            "Priority queue",
+            "Set"
+        ],
+        "correct_option_index": 1,
+        "hint": "Think FIFO.",
+        "explanation": "BFS uses a FIFO queue to expand the shallowest nodes first.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 74
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "easy",
+        "id": 75
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which attribute often splits PlayTennis data best in examples?",
+        "options": [
+            "Outlook",
+            "Temperature",
+            "Humidity",
+            "Wind"
+        ],
+        "correct_option_index": 0,
+        "hint": "Outlook partitions well.",
+        "explanation": "Outlook often yields the highest information gain in the classic dataset.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 76
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which function does Greedy Best-First Search use to order nodes?",
+        "options": [
+            "f(n)=g(n)",
+            "f(n)=h(n)",
+            "f(n)=g(n)+h(n)",
+            "f(n)=0"
+        ],
+        "correct_option_index": 1,
+        "hint": "It only considers estimated cost to goal.",
+        "explanation": "Greedy best-first uses f(n)=h(n).",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 77
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "medium",
+        "id": 78
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which function does Greedy Best-First Search use to order nodes?",
+        "options": [
+            "f(n)=g(n)",
+            "f(n)=h(n)",
+            "f(n)=g(n)+h(n)",
+            "f(n)=0"
+        ],
+        "correct_option_index": 1,
+        "hint": "It only considers estimated cost to goal.",
+        "explanation": "Greedy best-first uses f(n)=h(n).",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 79
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 80
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which expression is the Bellman optimality equation for V(s)?",
+        "options": [
+            "V(s)=max_a \\sum_{s'} T(s,a,s')[R(s,a,s')+\\gamma V(s')]",
+            "V(s)=\\sum_a R(s,a)",
+            "V(s)=min_a \\sum_{s'} T(s,a,s')",
+            "V(s)=\\gamma V(s)"
+        ],
+        "correct_option_index": 0,
+        "hint": "Max over actions.",
+        "explanation": "Bellman optimality backup uses max over actions and expected reward.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 81
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes' Rule computes P(A|B) as:",
+        "options": [
+            "P(B|A)P(A)/P(B)",
+            "P(A)P(B)",
+            "P(A and B)",
+            "P(B)/P(A)"
+        ],
+        "correct_option_index": 0,
+        "hint": "Classic formula.",
+        "explanation": "P(A|B)=P(B|A)P(A)/P(B).",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 82
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Supervised learning requires:",
+        "options": [
+            "Labeled examples",
+            "No labels",
+            "Only features",
+            "Only rewards"
+        ],
+        "correct_option_index": 0,
+        "hint": "Labels.",
+        "explanation": "Supervised learning uses labeled training data.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 83
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which attribute often splits PlayTennis data best in examples?",
+        "options": [
+            "Outlook",
+            "Temperature",
+            "Humidity",
+            "Wind"
+        ],
+        "correct_option_index": 0,
+        "hint": "Outlook partitions well.",
+        "explanation": "Outlook often yields the highest information gain in the classic dataset.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 84
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Which data structure does BFS use to store frontier nodes?",
+        "options": [
+            "Stack (LIFO)",
+            "Queue (FIFO)",
+            "Priority queue",
+            "Set"
+        ],
+        "correct_option_index": 1,
+        "hint": "Think FIFO.",
+        "explanation": "BFS uses a FIFO queue to expand the shallowest nodes first.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "hard",
+        "id": 85
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes nets are useful because they:",
+        "options": [
+            "Compactly represent joint distributions",
+            "Require full joint table",
+            "Are always tree-structured",
+            "Are deterministic"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "They factorize joint distributions into conditional probabilities.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 86
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A CSP is defined by:",
+        "options": [
+            "Variables, domains, constraints",
+            "States and actions",
+            "Heuristics",
+            "Probabilities"
+        ],
+        "correct_option_index": 0,
+        "hint": "See slide.",
+        "explanation": "CSP consists of variables with domains and constraints.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 87
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Policy iteration alternates between:",
+        "options": [
+            "Evaluation and improvement",
+            "Random search",
+            "Gradient updates",
+            "Heuristic tuning"
+        ],
+        "correct_option_index": 0,
+        "hint": "Two steps.",
+        "explanation": "It alternates policy evaluation and policy improvement.",
+        "category": "Module 9: MDP",
+        "difficulty": "easy",
+        "id": 88
+    },
+    {
+        "type": "multiple-choice",
+        "question": "A* search is guaranteed to find an optimal solution if the heuristic h(n) is:",
+        "options": [
+            "Admissible",
+            "Consistent only",
+            "Optimistic",
+            "Both admissible and consistent"
+        ],
+        "correct_option_index": 0,
+        "hint": "Admissible means never overestimates.",
+        "explanation": "Admissible heuristics never overestimate true cost; with admissibility A* is optimal.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 89
+    },
+    {
+        "type": "multiple-choice",
+        "question": "Bayes nets are useful because they:",
+        "options": [
+            "Compactly represent joint distributions",
+            "Require full joint table",
+            "Are always tree-structured",
+            "Are deterministic"
+        ],
+        "correct_option_index": 0,
+        "hint": "Factorization.",
+        "explanation": "They factorize joint distributions into conditional probabilities.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 90
+    },
+    {
+        "type": "true-false",
+        "question": "Policy iteration will converge to an optimal policy under standard assumptions.",
+        "correct_answer": true,
+        "hint": "Finite MDP or discounting.",
+        "explanation": "Under standard MDP assumptions, policy iteration converges to optimal policy.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 91
+    },
+    {
+        "type": "true-false",
+        "question": "Bayes nets represent joint distributions compactly via factorization.",
+        "correct_answer": true,
+        "hint": "Product of conditionals.",
+        "explanation": "BNs encode P(X1..Xn)=\\prod_i P(Xi|Parents(Xi)).",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 92
+    },
+    {
+        "type": "true-false",
+        "question": "BFS finds shortest paths in unweighted graphs.",
+        "correct_answer": true,
+        "hint": "Shortest by edges.",
+        "explanation": "BFS expands level by level, finding shortest path by number of edges.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 93
+    },
+    {
+        "type": "true-false",
+        "question": "Bayes nets represent joint distributions compactly via factorization.",
+        "correct_answer": true,
+        "hint": "Product of conditionals.",
+        "explanation": "BNs encode P(X1..Xn)=\\prod_i P(Xi|Parents(Xi)).",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "medium",
+        "id": 94
+    },
+    {
+        "type": "true-false",
+        "question": "BFS finds shortest paths in unweighted graphs.",
+        "correct_answer": true,
+        "hint": "Shortest by edges.",
+        "explanation": "BFS expands level by level, finding shortest path by number of edges.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 95
+    },
+    {
+        "type": "true-false",
+        "question": "Information gain is based on entropy reduction.",
+        "correct_answer": true,
+        "hint": "Entropy.",
+        "explanation": "Information gain = reduction in entropy after split.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 96
+    },
+    {
+        "type": "true-false",
+        "question": "An admissible heuristic can overestimate the true cost.",
+        "correct_answer": false,
+        "hint": "Definition of admissible.",
+        "explanation": "Admissible heuristics never overestimate.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 97
+    },
+    {
+        "type": "true-false",
+        "question": "BFS finds shortest paths in unweighted graphs.",
+        "correct_answer": true,
+        "hint": "Shortest by edges.",
+        "explanation": "BFS expands level by level, finding shortest path by number of edges.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 98
+    },
+    {
+        "type": "true-false",
+        "question": "Arc-consistency guarantees existence of a solution.",
+        "correct_answer": false,
+        "hint": "Local vs global.",
+        "explanation": "Arc-consistency is local and does not ensure global solution existence.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 99
+    },
+    {
+        "type": "true-false",
+        "question": "An admissible heuristic can overestimate the true cost.",
+        "correct_answer": false,
+        "hint": "Definition of admissible.",
+        "explanation": "Admissible heuristics never overestimate.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "easy",
+        "id": 100
+    },
+    {
+        "type": "true-false",
+        "question": "Information gain is based on entropy reduction.",
+        "correct_answer": true,
+        "hint": "Entropy.",
+        "explanation": "Information gain = reduction in entropy after split.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 101
+    },
+    {
+        "type": "true-false",
+        "question": "Information gain is based on entropy reduction.",
+        "correct_answer": true,
+        "hint": "Entropy.",
+        "explanation": "Information gain = reduction in entropy after split.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "easy",
+        "id": 102
+    },
+    {
+        "type": "true-false",
+        "question": "BFS finds shortest paths in unweighted graphs.",
+        "correct_answer": true,
+        "hint": "Shortest by edges.",
+        "explanation": "BFS expands level by level, finding shortest path by number of edges.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 103
+    },
+    {
+        "type": "true-false",
+        "question": "Policy iteration will converge to an optimal policy under standard assumptions.",
+        "correct_answer": true,
+        "hint": "Finite MDP or discounting.",
+        "explanation": "Under standard MDP assumptions, policy iteration converges to optimal policy.",
+        "category": "Module 9: MDP",
+        "difficulty": "medium",
+        "id": 104
+    },
+    {
+        "type": "true-false",
+        "question": "An admissible heuristic can overestimate the true cost.",
+        "correct_answer": false,
+        "hint": "Definition of admissible.",
+        "explanation": "Admissible heuristics never overestimate.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 105
+    },
+    {
+        "type": "true-false",
+        "question": "BFS finds shortest paths in unweighted graphs.",
+        "correct_answer": true,
+        "hint": "Shortest by edges.",
+        "explanation": "BFS expands level by level, finding shortest path by number of edges.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 106
+    },
+    {
+        "type": "true-false",
+        "question": "Policy iteration will converge to an optimal policy under standard assumptions.",
+        "correct_answer": true,
+        "hint": "Finite MDP or discounting.",
+        "explanation": "Under standard MDP assumptions, policy iteration converges to optimal policy.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 107
+    },
+    {
+        "type": "true-false",
+        "question": "An admissible heuristic can overestimate the true cost.",
+        "correct_answer": false,
+        "hint": "Definition of admissible.",
+        "explanation": "Admissible heuristics never overestimate.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "easy",
+        "id": 108
+    },
+    {
+        "type": "true-false",
+        "question": "Arc-consistency guarantees existence of a solution.",
+        "correct_answer": false,
+        "hint": "Local vs global.",
+        "explanation": "Arc-consistency is local and does not ensure global solution existence.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 109
+    },
+    {
+        "type": "true-false",
+        "question": "An admissible heuristic can overestimate the true cost.",
+        "correct_answer": false,
+        "hint": "Definition of admissible.",
+        "explanation": "Admissible heuristics never overestimate.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "medium",
+        "id": 110
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define CSP basics.",
+        "correct_answer": "CSP basics definition per slides.",
+        "keywords": [
+            "csp basics"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "CSP basics described in slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 111
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define Policy Iteration.",
+        "correct_answer": "Policy Iteration definition per slides.",
+        "keywords": [
+            "policy iteration"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "Policy Iteration described in slides.",
+        "category": "Module 9: MDP",
+        "difficulty": "medium",
+        "id": 112
+    },
+    {
+        "type": "short-answer",
+        "question": "Write the formula for information gain Gain(S,A) using entropy.",
+        "correct_answer": "Gain(S,A)=Entropy(S)-\\sum_{v} (|S_v|/|S|)Entropy(S_v)",
+        "keywords": [
+            "Entropy",
+            "Gain"
+        ],
+        "hint": "Parent minus weighted children.",
+        "explanation": "Information gain measures entropy reduction.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "easy",
+        "id": 113
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define CSP basics.",
+        "correct_answer": "CSP basics definition per slides.",
+        "keywords": [
+            "csp basics"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "CSP basics described in slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "medium",
+        "id": 114
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define DFS Complexity.",
+        "correct_answer": "DFS Complexity definition per slides.",
+        "keywords": [
+            "dfs complexity"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "DFS Complexity described in slides.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 115
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define CSP basics.",
+        "correct_answer": "CSP basics definition per slides.",
+        "keywords": [
+            "csp basics"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "CSP basics described in slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "easy",
+        "id": 116
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define BFS Complexity.",
+        "correct_answer": "BFS Complexity definition per slides.",
+        "keywords": [
+            "bfs complexity"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "BFS Complexity described in slides.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "hard",
+        "id": 117
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define Heuristics.",
+        "correct_answer": "Heuristics definition per slides.",
+        "keywords": [
+            "heuristics"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "Heuristics described in slides.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "hard",
+        "id": 118
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define CSP basics.",
+        "correct_answer": "CSP basics definition per slides.",
+        "keywords": [
+            "csp basics"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "CSP basics described in slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "easy",
+        "id": 119
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define Optimal Quantities.",
+        "correct_answer": "Optimal Quantities definition per slides.",
+        "keywords": [
+            "optimal quantities"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "Optimal Quantities described in slides.",
+        "category": "Module 9: MDP",
+        "difficulty": "easy",
+        "id": 120
+    },
+    {
+        "type": "short-answer",
+        "question": "Write the formula for information gain Gain(S,A) using entropy.",
+        "correct_answer": "Gain(S,A)=Entropy(S)-\\sum_{v} (|S_v|/|S|)Entropy(S_v)",
+        "keywords": [
+            "Entropy",
+            "Gain"
+        ],
+        "hint": "Parent minus weighted children.",
+        "explanation": "Information gain measures entropy reduction.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 121
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define Supervised Learning.",
+        "correct_answer": "Supervised Learning definition per slides.",
+        "keywords": [
+            "supervised learning"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "Supervised Learning described in slides.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "medium",
+        "id": 122
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define Breadth-First Search.",
+        "correct_answer": "Breadth-First Search definition per slides.",
+        "keywords": [
+            "breadth-first search"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "Breadth-First Search described in slides.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 123
+    },
+    {
+        "type": "short-answer",
+        "question": "Write the Bellman optimality equation for V^*(s) (double-escaped).",
+        "correct_answer": "V^*(s)=\\max_a \\sum_{s'} T(s,a,s')[R(s,a,s')+\\gamma V^*(s')]",
+        "keywords": [
+            "Bellman",
+            "max",
+            "sum"
+        ],
+        "hint": "Max over a and sum over s'.",
+        "explanation": "Bellman optimality equation.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 124
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define Supervised Learning.",
+        "correct_answer": "Supervised Learning definition per slides.",
+        "keywords": [
+            "supervised learning"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "Supervised Learning described in slides.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "easy",
+        "id": 125
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define Cryptarithmetic.",
+        "correct_answer": "Cryptarithmetic definition per slides.",
+        "keywords": [
+            "cryptarithmetic"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "Cryptarithmetic described in slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 126
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define Unsupervised Learning.",
+        "correct_answer": "Unsupervised Learning definition per slides.",
+        "keywords": [
+            "unsupervised learning"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "Unsupervised Learning described in slides.",
+        "category": "Module 8: Machine Learning",
+        "difficulty": "hard",
+        "id": 127
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define Probabilistic Inference.",
+        "correct_answer": "Probabilistic Inference definition per slides.",
+        "keywords": [
+            "probabilistic inference"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "Probabilistic Inference described in slides.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "easy",
+        "id": 128
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define BFS Complexity.",
+        "correct_answer": "BFS Complexity definition per slides.",
+        "keywords": [
+            "bfs complexity"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "BFS Complexity described in slides.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 129
+    },
+    {
+        "type": "short-answer",
+        "question": "Briefly define CSP basics.",
+        "correct_answer": "CSP basics definition per slides.",
+        "keywords": [
+            "csp basics"
+        ],
+        "hint": "One-sentence.",
+        "explanation": "CSP basics described in slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 130
+    },
+    {
+        "type": "explain",
+        "question": "Explain CSP basics in depth.",
+        "keywords": [
+            "csp basics"
+        ],
+        "sample_answer": "Detailed explanation of CSP basics per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of CSP basics per slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "medium",
+        "id": 131
+    },
+    {
+        "type": "explain",
+        "question": "Explain Value Iteration in depth.",
+        "keywords": [
+            "value iteration"
+        ],
+        "sample_answer": "Detailed explanation of Value Iteration per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Value Iteration per slides.",
+        "category": "Module 9: MDP",
+        "difficulty": "hard",
+        "id": 132
+    },
+    {
+        "type": "explain",
+        "question": "Explain MDP Definition in depth.",
+        "keywords": [
+            "mdp definition"
+        ],
+        "sample_answer": "Detailed explanation of MDP Definition per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of MDP Definition per slides.",
+        "category": "Module 9: MDP",
+        "difficulty": "medium",
+        "id": 133
+    },
+    {
+        "type": "explain",
+        "question": "Explain Cryptarithmetic in depth.",
+        "keywords": [
+            "cryptarithmetic"
+        ],
+        "sample_answer": "Detailed explanation of Cryptarithmetic per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Cryptarithmetic per slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 134
+    },
+    {
+        "type": "explain",
+        "question": "Explain Probabilistic Inference in depth.",
+        "keywords": [
+            "probabilistic inference"
+        ],
+        "sample_answer": "Detailed explanation of Probabilistic Inference per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Probabilistic Inference per slides.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 135
+    },
+    {
+        "type": "explain",
+        "question": "Explain Greedy Best-First Search in depth.",
+        "keywords": [
+            "greedy best-first search"
+        ],
+        "sample_answer": "Detailed explanation of Greedy Best-First Search per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Greedy Best-First Search per slides.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "medium",
+        "id": 136
+    },
+    {
+        "type": "explain",
+        "question": "Explain why A* is optimal with an admissible heuristic and discuss effect of inconsistency.",
+        "keywords": [
+            "admissible",
+            "consistent",
+            "optimal",
+            "re-expansion"
+        ],
+        "sample_answer": "A* is optimal with admissible heuristics because f(n)=g(n)+h(n) never overestimates the true cost through n; inconsistency can cause nodes to be re-expanded since f-values may decrease.",
+        "hint": "Consider f(n) lower bounds.",
+        "explanation": "A* is optimal with admissible heuristics because f(n)=g(n)+h(n) never overestimates the true cost through n; inconsistency can cause nodes to be re-expanded since f-values may decrease.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "medium",
+        "id": 137
+    },
+    {
+        "type": "explain",
+        "question": "Explain Depth-First Search in depth.",
+        "keywords": [
+            "depth-first search"
+        ],
+        "sample_answer": "Detailed explanation of Depth-First Search per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Depth-First Search per slides.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "easy",
+        "id": 138
+    },
+    {
+        "type": "explain",
+        "question": "Explain policy iteration algorithm and why it converges.",
+        "keywords": [
+            "policy evaluation",
+            "policy improvement",
+            "convergence"
+        ],
+        "sample_answer": "Policy iteration alternates evaluation (compute V^pi) and improvement (greedy w.r.t V^pi). Each improvement step yields a policy at least as good, converging to optimal in finite MDPs.",
+        "hint": "Two-step process.",
+        "explanation": "Policy iteration alternates evaluation (compute V^pi) and improvement (greedy w.r.t V^pi). Each improvement step yields a policy at least as good, converging to optimal in finite MDPs.",
+        "category": "Module 9: MDP",
+        "difficulty": "easy",
+        "id": 139
+    },
+    {
+        "type": "explain",
+        "question": "Explain Probabilistic Inference in depth.",
+        "keywords": [
+            "probabilistic inference"
+        ],
+        "sample_answer": "Detailed explanation of Probabilistic Inference per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Probabilistic Inference per slides.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "easy",
+        "id": 140
+    },
+    {
+        "type": "explain",
+        "question": "Explain CSP basics in depth.",
+        "keywords": [
+            "csp basics"
+        ],
+        "sample_answer": "Detailed explanation of CSP basics per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of CSP basics per slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "hard",
+        "id": 141
+    },
+    {
+        "type": "explain",
+        "question": "Explain MDP Definition in depth.",
+        "keywords": [
+            "mdp definition"
+        ],
+        "sample_answer": "Detailed explanation of MDP Definition per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of MDP Definition per slides.",
+        "category": "Module 9: MDP",
+        "difficulty": "easy",
+        "id": 142
+    },
+    {
+        "type": "explain",
+        "question": "Explain Bayes Rule in depth.",
+        "keywords": [
+            "bayes rule"
+        ],
+        "sample_answer": "Detailed explanation of Bayes Rule per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Bayes Rule per slides.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "hard",
+        "id": 143
+    },
+    {
+        "type": "explain",
+        "question": "Explain Probabilistic Inference in depth.",
+        "keywords": [
+            "probabilistic inference"
+        ],
+        "sample_answer": "Detailed explanation of Probabilistic Inference per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Probabilistic Inference per slides.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "easy",
+        "id": 144
+    },
+    {
+        "type": "explain",
+        "question": "Explain why A* is optimal with an admissible heuristic and discuss effect of inconsistency.",
+        "keywords": [
+            "admissible",
+            "consistent",
+            "optimal",
+            "re-expansion"
+        ],
+        "sample_answer": "A* is optimal with admissible heuristics because f(n)=g(n)+h(n) never overestimates the true cost through n; inconsistency can cause nodes to be re-expanded since f-values may decrease.",
+        "hint": "Consider f(n) lower bounds.",
+        "explanation": "A* is optimal with admissible heuristics because f(n)=g(n)+h(n) never overestimates the true cost through n; inconsistency can cause nodes to be re-expanded since f-values may decrease.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "easy",
+        "id": 145
+    },
+    {
+        "type": "explain",
+        "question": "Explain Map Coloring in depth.",
+        "keywords": [
+            "map coloring"
+        ],
+        "sample_answer": "Detailed explanation of Map Coloring per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Map Coloring per slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "medium",
+        "id": 146
+    },
+    {
+        "type": "explain",
+        "question": "Explain Greedy Best-First Search in depth.",
+        "keywords": [
+            "greedy best-first search"
+        ],
+        "sample_answer": "Detailed explanation of Greedy Best-First Search per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Greedy Best-First Search per slides.",
+        "category": "Module 4: Informed Search",
+        "difficulty": "medium",
+        "id": 147
+    },
+    {
+        "type": "explain",
+        "question": "Explain Depth-First Search in depth.",
+        "keywords": [
+            "depth-first search"
+        ],
+        "sample_answer": "Detailed explanation of Depth-First Search per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Depth-First Search per slides.",
+        "category": "Module 3: Uninformed Search",
+        "difficulty": "medium",
+        "id": 148
+    },
+    {
+        "type": "explain",
+        "question": "Explain Bayes Nets in depth.",
+        "keywords": [
+            "bayes nets"
+        ],
+        "sample_answer": "Detailed explanation of Bayes Nets per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of Bayes Nets per slides.",
+        "category": "Module 7: Probability and Bayes Rule",
+        "difficulty": "easy",
+        "id": 149
+    },
+    {
+        "type": "explain",
+        "question": "Explain CSP basics in depth.",
+        "keywords": [
+            "csp basics"
+        ],
+        "sample_answer": "Detailed explanation of CSP basics per slides.",
+        "hint": "Structured write-up.",
+        "explanation": "Detailed explanation of CSP basics per slides.",
+        "category": "Module 6: Constraint Satisfaction Problems",
+        "difficulty": "easy",
+        "id": 150
+    }
+]

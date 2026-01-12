@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="115" fill="url(#grad)"/>
+  <g fill="white">
+    <!-- Book icon -->
+    <path d="M150 120 L150 392 Q150 400 158 400 L380 400 Q388 400 388 392 L388 120 Q388 112 380 112 L158 112 Q150 112 150 120 Z" fill="none" stroke="white" stroke-width="20"/>
+    <line x1="190" y1="180" x2="348" y2="180" stroke="white" stroke-width="16" stroke-linecap="round"/>
+    <line x1="190" y1="230" x2="348" y2="230" stroke="white" stroke-width="16" stroke-linecap="round"/>
+    <line x1="190" y1="280" x2="300" y2="280" stroke="white" stroke-width="16" stroke-linecap="round"/>
+    <!-- Checkmark -->
+    <circle cx="380" cy="380" r="70" fill="#10b981"/>
+    <path d="M350 380 L370 400 L410 360" fill="none" stroke="white" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
+

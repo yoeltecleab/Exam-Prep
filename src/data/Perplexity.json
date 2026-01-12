@@ -1,0 +1,1898 @@
+[
+    {
+        "id": 1,
+        "type": "multiple-choice",
+        "question": "In the context of ITCS 3153, which learning paradigm best describes training a decision tree classifier on labeled examples such as the Play Tennis dataset?",
+        "options": [
+            "Supervised learning",
+            "Unsupervised learning",
+            "Reinforcement learning",
+            "Semi-supervised learning"
+        ],
+        "correct_option_index": 0,
+        "hint": "The training data includes both input features and desired output labels.",
+        "explanation": "Training a decision tree on labeled data is an example of supervised learning, because the algorithm uses input-output pairs to learn a mapping from features to class labels. ",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 2,
+        "type": "multiple-choice",
+        "question": "Which of the following is a primary goal when inducing a decision tree from training data?",
+        "options": [
+            "Maximize the tree depth",
+            "Minimize entropy in the child nodes",
+            "Maximize the number of attributes used",
+            "Ensure every path has the same length"
+        ],
+        "correct_option_index": 1,
+        "hint": "Think about information gain and how it is computed.",
+        "explanation": "Decision tree induction uses attributes that produce splits with low entropy in the child nodes, which corresponds to high information gain and yields purer subsets of examples. ",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 3,
+        "type": "multiple-choice",
+        "question": "In the decision tree example \"Play Tennis\", what does each internal node typically represent?",
+        "options": [
+            "A numerical class label",
+            "A logical rule combining all attributes",
+            "A test on a single attribute",
+            "A leaf that predicts a probability distribution"
+        ],
+        "correct_option_index": 2,
+        "hint": "Think about how paths from root to leaf are constructed.",
+        "explanation": "In a decision tree, each internal node represents a test on a single attribute, and the outcome of this test determines which branch to follow toward a leaf prediction. ",
+
+    "category"
+    :
+    "Machine Learning",
+    "difficulty"
+    :
+    "easy"
+    }
+    ,
+    {
+    "id": 4,
+    "type": "multiple-choice",
+    "question": "Which quantity does information gain compare when choosing an attribute to split on in a decision tree?",
+    "options": ["Training accuracy before and after pruning", "Entropy of the parent node and weighted entropy of child nodes", "Depth of the tree before and after the split", "Number of attributes before and after feature selection"
+    ],
+    "correct_option_index": 1,
+    "hint": "It involves entropy at a node and its children.",
+    "explanation": "Information gain is computed as the entropy of the parent node minus the weighted average entropy of the child nodes produced by the split, capturing how much uncertainty is reduced. ", 
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 5,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following best describes unsupervised learning?",
+    "options": ["Learning a policy from reward signals only", "Learning from training data with desired output labels", "Learning from unlabeled data to discover structure", "Learning from both labeled and unlabeled data"
+    ],
+    "correct_option_index": 2,
+    "hint": "Think about whether the outputs are provided.",
+    "explanation": "Unsupervised learning uses unlabeled training data and aims to discover underlying structures or patterns without explicit output labels. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 6,
+    "type": "multiple-choice",
+    "question": "Which type of learning is most closely associated with Markov Decision Processes (MDPs) and reward signals?",
+    "options": ["Supervised learning", "Unsupervised learning", "Reinforcement learning", "Semi-supervised learning"
+    ],
+    "correct_option_index": 2,
+    "hint": "Think of learning by trial and error with rewards.",
+    "explanation": "Reinforcement learning involves learning to act in an environment modeled by an MDP using reward feedback from sequences of actions rather than labeled input-output pairs. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 7,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 MDP module, which of the following is NOT part of the standard definition of a Markov Decision Process?",
+    "options": ["Set of states S", "Start state s0", "Set of actions A", "Set of labeled training examples"
+    ],
+    "correct_option_index": 3,
+    "hint": "Think about what belongs to supervised learning instead.",
+    "explanation": "An MDP consists of a set of states, a start state, a set of actions, transition probabilities, rewards, and a discount factor, while labeled training examples are a supervised learning concept. ",
+    "category": "MDP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 8,
+    "type": "multiple-choice",
+    "question": "What does the transition model Ts,a,s' (or Pss',a) in an MDP represent?",
+    "options": ["Immediate reward received after taking action a in state s", "Probability of moving from state s to state s' when taking action a", "Discount factor applied to future rewards", "Utility of state s under the optimal policy"
+    ],
+    "correct_option_index": 1,
+    "hint": "It is a probabilistic description of the environment dynamics.",
+    "explanation": "The transition model Ts,a,s' or Pss',a gives the probability that the agent moves from state s to state s' when action a is taken, capturing the stochastic dynamics of the MDP. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 9,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 notes, what does the value Vs of a state s represent in an MDP?",
+    "options": ["Immediate reward in state s", "Expected reward of taking a single action in s", "Expected utility starting in s and acting optimally thereafter", "Discount factor applied at state s"
+    ],
+    "correct_option_index": 2,
+    "hint": "Think about long-term, not just immediate, outcomes.",
+    "explanation": "The value Vs is defined as the expected utility obtained by starting in state s and following an optimal policy, integrating all future discounted rewards. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 10,
+    "type": "multiple-choice",
+    "question": "What does the Q-value Qs,a represent in the ITCS 3153 MDP module?",
+    "options": ["Immediate reward for taking action a in state s", "Expected utility starting in s, taking action a, then acting optimally", "Probability of choosing action a in state s", "Discount factor applied to action a in state s"
+    ],
+    "correct_option_index": 1,
+    "hint": "It combines the first action with future optimal behavior.",
+    "explanation": "Qs,a is the expected utility of starting in state s, taking action a once, and then following the optimal policy thereafter, making it a state-action value. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 11,
+    "type": "multiple-choice",
+    "question": "Which equation characterizes the relationship between optimal values and optimal policies in value iteration for MDPs?",
+    "options": [
+    "Vs equals immediate reward only",
+    "Vs equals the maximum over actions of expected discounted future utility",
+    "Vs equals the minimum over actions of reward variance",
+    "Vs equals the sum of transition probabilities from s"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think about the expectimax-style Bellman optimality equation.",
+    "explanation": "In value iteration, the Bellman optimality equation states that Vs equals the maximum over actions of the expected discounted sum of immediate reward plus the value of successor states, capturing optimal choices. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 12,
+    "type": "multiple-choice",
+    "question": "In value iteration as described in ITCS 3153, what does each update from Vk to Vk+1 conceptually correspond to?",
+    "options": ["One step of supervised training", "One additional time step of planning horizon", "Reducing the branching factor by one", "Randomly pruning low-value states"
+    ],
+    "correct_option_index": 1,
+    "hint": "The notes mention time-limited values Vk.",
+    "explanation": "The sequence Vk can be interpreted as time-limited values, where each update from Vk to Vk+1 corresponds to planning with one more step of look-ahead in the horizon. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 13,
+    "type": "multiple-choice",
+    "question": "In the racing car example from the MDP module, which of the following best illustrates the trade-off captured by the optimal policy?",
+    "options": [
+    "Always choosing the action with the highest immediate reward",
+    "Balancing higher speed rewards against the risk of overheating",
+    "Choosing actions that minimize transition uncertainty",
+    "Avoiding states with negative rewards regardless of long-term gain"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think about the Cool, Warm, and Overheated states.",
+    "explanation": "The racing car example shows that the optimal policy balances the higher immediate rewards of going fast against the increased risk of transitioning to the Overheated state with large negative reward. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 14,
+    "type": "multiple-choice",
+    "question": "Which algorithm iteratively evaluates a fixed policy and then improves it, as discussed in the policy iteration section of ITCS 3153?",
+    "options": ["Value iteration", "Policy iteration", "Greedy best-first search", "Uniform-cost search"
+    ],
+    "correct_option_index": 1,
+    "hint": "It alternates between policy evaluation and policy improvement.",
+    "explanation": "Policy iteration repeatedly performs policy evaluation to compute utilities for a fixed policy and then policy improvement to update the policy, converging to an optimal policy under certain conditions. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 15,
+    "type": "multiple-choice",
+    "question": "In reinforcement learning as presented in ITCS 3153, which signal guides the agent to improve its behavior over time?",
+    "options": ["Entropy of the hypothesis space", "Reward signal from the environment", "Labeled outputs provided by a teacher", "Unlabeled clusters discovered from data"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think about trial-and-error and feedback.",
+    "explanation": "Reinforcement learning uses a reward signal from the environment, obtained after executing actions, to evaluate and improve the agent's behavior through trial-and-error. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 16,
+    "type": "multiple-choice",
+    "question": "Which of the following best distinguishes reinforcement learning from supervised learning in the ITCS 3153 framework?",
+    "options": [
+    "Reinforcement learning uses unlabeled data only",
+    "Supervised learning optimizes rewards instead of prediction error",
+    "Reinforcement learning receives scalar rewards after sequences of actions rather than explicit target labels for each state",
+    "Supervised learning cannot be applied to classification tasks"
+    ],
+    "correct_option_index": 2,
+    "hint": "Think about how feedback is provided.",
+    "explanation": "In reinforcement learning, the agent receives scalar rewards after executing sequences of actions and must infer good behavior, whereas supervised learning uses explicit target labels for each input example. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 17,
+    "type": "multiple-choice",
+    "question": "In the context of search algorithms, which structure is used as the frontier in Breadth-First Search (BFS) as described in ITCS 3153?",
+    "options": ["Stack (LIFO)", "Priority queue", "First-in first-out queue", "Hash table"
+    ],
+    "correct_option_index": 2,
+    "hint": "BFS expands the shallowest node first.",
+    "explanation": "Breadth-First Search uses a first-in first-out queue as its frontier so that nodes at smaller depths are expanded before deeper nodes. ",
+    "category": "Search",
+    "difficulty": "easy"
+    },
+    {
+    "id": 18,
+    "type": "multiple-choice",
+    "question": "What is the time complexity of Depth-First Search (DFS) in a state space where each node has branching factor b and the maximum path length is m, according to the ITCS 3153 notes?",
+    "options": ["O(b^d)", "O(b^m)", "O(d)", "O(m)"
+    ],
+    "correct_option_index": 1,
+    "hint": "DFS may explore paths up to the maximum depth.",
+    "explanation": "In the worst case, DFS explores along paths up to length m, and at each depth the branching factor is b, resulting in time complexity O(b^m). ",
+    "category": "Search",
+    "difficulty": "medium"
+    },
+    {
+    "id": 19,
+    "type": "multiple-choice",
+    "question": "Which search strategy uses a heuristic function h(n) to always expand the node estimated to be closest to the goal, as described in ITCS 3153?",
+    "options": ["Uniform-cost search", "Greedy best-first search", "Depth-first search", "Breadth-first search"
+    ],
+    "correct_option_index": 1,
+    "hint": "It chooses the node with the lowest heuristic value h(n).",
+    "explanation": "Greedy best-first search selects the node with the lowest heuristic estimate h(n) of the distance to the goal, focusing purely on estimated goal proximity. ",
+    "category": "Search",
+    "difficulty": "easy"
+    },
+    {
+    "id": 20,
+    "type": "multiple-choice",
+    "question": "Which evaluation function does A\\* search use according to the ITCS 3153 slides?",
+    "options": ["f(n) = g(n)", "f(n) = h(n)", "f(n) = g(n) + h(n)", "f(n) = g(n) \\times h(n)"
+    ],
+    "correct_option_index": 2,
+    "hint": "It combines actual path cost and heuristic estimate.",
+    "explanation": "A\\* search uses f(n) = g(n) + h(n), combining the actual path cost from the start g(n) and the heuristic estimate h(n) of the remaining cost to the goal. ",
+    "category": "Search",
+    "difficulty": "medium"
+    },
+    {
+    "id": 21,
+    "type": "multiple-choice",
+    "question": "In a Constraint Satisfaction Problem (CSP) as described in ITCS 3153, what does a constraint specify?",
+    "options": [
+    "The order in which variables must be assigned",
+    "Allowable combinations of values for subsets of variables",
+    "The cost of each assignment",
+    "The size of each variable domain"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think about relationships among variables.",
+    "explanation": "In a CSP, constraints specify allowable combinations of values for subsets of variables, and a solution must satisfy all such constraints simultaneously. ",
+    "category": "CSP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 22,
+    "type": "multiple-choice",
+    "question": "In the map-coloring CSP example, what is the role of the constraint that \"adjacent regions must have different colors\"?",
+    "options": [
+    "It defines the domain of each variable",
+    "It defines a unary constraint on single variables",
+    "It defines binary constraints between neighboring variables",
+    "It specifies the objective function to minimize"
+    ],
+    "correct_option_index": 2,
+    "hint": "It involves pairs of neighboring regions.",
+    "explanation": "The condition that adjacent regions must have different colors is a binary constraint relating each pair of neighboring region variables, restricting their joint assignments. ",
+    "category": "CSP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 23,
+    "type": "multiple-choice",
+    "question": "In the probability and Bayes Rule module, what is the main motivation for using Bayes networks instead of full joint distributions?",
+    "options": [
+    "They avoid the need for probabilities",
+    "They guarantee independence among all variables",
+    "They provide a more compact representation and more efficient inference",
+    "They restrict the domain to binary variables only"
+    ],
+    "correct_option_index": 2,
+    "hint": "Think about scalability with many variables.",
+    "explanation": "Bayes networks encode joint distributions as products of local conditional probabilities, which can be much more compact and enable more efficient inference than storing a full joint table for many variables. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 24,
+    "type": "multiple-choice",
+    "question": "Which of the following best describes the global semantics of a Bayes network in ITCS 3153?",
+    "options": [
+    "Each variable is independent of all others",
+    "The joint distribution factors into a product of conditional distributions for each variable given its parents",
+    "Probabilities are assigned only to root nodes",
+    "Every variable depends on all other variables in the network"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think in terms of products over nodes and parents.",
+    "explanation": "The global semantics of a Bayes network state that the joint probability P(X1, ..., Xn) equals the product over all variables Xi of P(Xi | Parents(Xi)), factoring the distribution according to the graph structure.",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 25,
+    "type": "true-false",
+    "question": "In ITCS 3153, supervised learning is defined as learning from data that does not contain any desired output labels.",
+    "correct_answer": false,
+    "hint": "Check the definition of supervised versus unsupervised learning.",
+    "explanation": "Supervised learning uses training data with desired outputs or labels, whereas unsupervised learning uses data without such labels. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 26,
+    "type": "true-false",
+    "question": "According to the ITCS 3153 slides, reinforcement learning can be viewed as receiving rewards from a sequence of actions taken by an agent.",
+    "correct_answer": true,
+    "hint": "Think about how feedback is provided over time.",
+    "explanation": "The slides describe reinforcement learning as obtaining rewards from a sequence of actions, where the agent uses these rewards to learn a good policy. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 27,
+    "type": "true-false",
+    "question": "In the decision tree module, information gain is maximized when the entropy of the child nodes is as high as possible.",
+    "correct_answer": false,
+    "hint": "Consider whether high or low entropy indicates purer splits.",
+    "explanation": "Information gain is maximized when the weighted average entropy of the child nodes is low, meaning the splits produce purer groups of examples. ",
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 28,
+    "type": "true-false",
+    "question": "The ITCS 3153 MDP module defines utility as the sum of discounted rewards collected by the agent.",
+    "correct_answer": true,
+    "hint": "Look at the definition of utility in the MDP quantities.",
+    "explanation": "In the MDP notes, utility is defined as the sum of discounted rewards that the agent accumulates over time while following a policy. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 29,
+    "type": "true-false",
+    "question": "In value iteration, the initial values V0(s) are set to zero for all states, corresponding to having no time steps left.",
+    "correct_answer": true,
+    "hint": "Check how the notes initialize the value function.",
+    "explanation": "The ITCS 3153 slides state that value iteration starts with V0(s) = 0, interpreted as zero expected reward when no time steps are available. ",
+    "category": "MDP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 30,
+    "type": "true-false",
+    "question": "Policy iteration guarantees finding an optimal policy under the assumptions in the ITCS 3153 notes.",
+    "correct_answer": true,
+    "hint": "Look at the remark that \"It’s still optimal\".",
+    "explanation": "The slides state that policy iteration converges to an optimal policy, and note that the method remains optimal even though intermediate utilities are not optimal. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 31,
+    "type": "true-false",
+    "question": "Breadth-First Search (BFS) expands the deepest node first using a LIFO stack as the frontier.",
+    "correct_answer": false,
+    "hint": "Compare BFS to DFS in the notes.",
+    "explanation": "BFS expands the shallowest node first using a FIFO queue, while DFS expands the deepest node first using a LIFO stack. ",
+    "category": "Search",
+    "difficulty": "easy"
+    },
+    {
+    "id": 32,
+    "type": "true-false",
+    "question": "A\\* search reduces to uniform-cost search when the heuristic h(n) is identically zero.",
+    "correct_answer": true,
+    "hint": "Think about the evaluation function f(n) = g(n) + h(n).",
+    "explanation": "If h(n) = 0 for all nodes, A\\* uses f(n) = g(n), which is exactly the evaluation function used by uniform-cost search. ",
+    "category": "Search",
+    "difficulty": "medium"
+    },
+    {
+    "id": 33,
+    "type": "true-false",
+    "question": "In a CSP, a solution is any assignment of values to some of the variables that satisfies at least one constraint.",
+    "correct_answer": false,
+    "hint": "Check the requirement for assignments to be considered solutions.",
+    "explanation": "A CSP solution is a complete assignment of values to all variables that satisfies all constraints, not just some of them. ",
+    "category": "CSP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 34,
+    "type": "true-false",
+    "question": "Bayes Rule allows computing posterior probabilities by relating conditional and marginal probabilities in the ITCS 3153 module.",
+    "correct_answer": true,
+    "hint": "Think about how evidence and prior information are combined.",
+    "explanation": "The Bayes Rule slides explain that Bayes Rule relates prior probabilities, likelihoods, and evidence to compute posterior probabilities given observed evidence. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 35,
+    "type": "true-false",
+    "question": "In Bayes net inference, any desired probability can in principle be computed by summing entries from the joint distribution implied by the network.",
+    "correct_answer": true,
+    "hint": "Check the Bayes net inference slide.",
+    "explanation": "The ITCS 3153 notes state that any probability of interest can be computed by summing appropriate entries from the joint distribution that the Bayes network encodes. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 36,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what type of learning uses both labeled and unlabeled data during training?",
+    "correct_answer": "Semi-supervised learning",
+    "keywords": ["semi-supervised learning", "semi supervised"
+    ],
+    "hint": "It is between supervised and unsupervised learning.",
+    "explanation": "Semi-supervised learning uses a mix of labeled and unlabeled examples, leveraging the structure of unlabeled data while still guided by some labeled instances. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 37,
+    "type": "short-answer",
+    "question": "In decision tree induction, which quantity is reduced when a split produces purer subsets of examples?",
+    "correct_answer": "Entropy",
+    "keywords": ["entropy", "information entropy"
+    ],
+    "hint": "Information gain is defined using this quantity.",
+    "explanation": "Information gain measures the reduction in entropy; a split that yields purer subsets has lower entropy in the children compared to the parent node. ",
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 38,
+    "type": "short-answer",
+    "question": "In the ITCS 3153 MDP module, what symbol is typically used to denote the set of states?",
+    "correct_answer": "S",
+    "keywords": ["S", "states S"
+    ],
+    "hint": "It is a single capital letter commonly used in MDP notation.",
+    "explanation": "The notes define an MDP using a set of states denoted by S, together with actions, transitions, rewards, and a discount factor. ",
+    "category": "MDP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 39,
+    "type": "short-answer",
+    "question": "In value iteration, what name is given to the equation that expresses Vs in terms of successor states and actions?",
+    "correct_answer": "Bellman equation",
+    "keywords": ["Bellman equation", "Bellman", "Bellman optimality"
+    ],
+    "hint": "It is named after a researcher in dynamic programming.",
+    "explanation": "The recursive equation relating Vs to rewards and successor values is known as the Bellman equation, and its optimal version is central to value iteration. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 40,
+    "type": "short-answer",
+    "question": "In ITCS 3153, which term describes a mapping from states to actions in an MDP?",
+    "correct_answer": "Policy",
+    "keywords": ["policy", "optimal policy"
+    ],
+    "hint": "It determines which action is chosen in each state.",
+    "explanation": "A policy specifies which action the agent will take in each state, and the optimal policy maximizes expected utility. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 41,
+    "type": "short-answer",
+    "question": "In reinforcement learning, what is the scalar signal returned by the environment that indicates the quality of an action?",
+    "correct_answer": "Reward",
+    "keywords": ["reward", "reward signal"
+    ],
+    "hint": "It is accumulated over time to define returns.",
+    "explanation": "The reward is the scalar feedback signal from the environment that the agent uses to evaluate and improve its behavior. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 42,
+    "type": "short-answer",
+    "question": "In the ITCS 3153 CSP module, what term describes the set of possible values that a CSP variable can take?",
+    "correct_answer": "Domain",
+    "keywords": ["domain", "variable domain"
+    ],
+    "hint": "Each variable has one of these associated with it.",
+    "explanation": "The domain of a variable is the set of allowed values that may be assigned to that variable in a CSP. ",
+    "category": "CSP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 43,
+    "type": "short-answer",
+    "question": "In the Bayes net global semantics formula from ITCS 3153, what notation is used for the parents of a variable Xi?",
+    "correct_answer": "Parents(Xi)",
+    "keywords": ["Parents(Xi)", "parents of Xi"
+    ],
+    "hint": "It appears inside the conditional probability P(Xi | ...).",
+    "explanation": "The slides write the factorization as P(X1,...,Xn) = \\prod_i P(Xi | Parents(Xi)), where Parents(Xi) denotes the set of parent nodes of Xi in the network.",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 44,
+    "type": "short-answer",
+    "question": "Which uninformed search strategy expands the deepest node first in ITCS 3153?",
+    "correct_answer": "Depth-First Search",
+    "keywords": ["Depth-First Search", "DFS"
+    ],
+    "hint": "Its frontier is a LIFO stack.",
+    "explanation": "Depth-First Search (DFS) expands the deepest node first by using a stack (LIFO) as its frontier data structure. ",
+    "category": "Search",
+    "difficulty": "easy"
+    },
+    {
+    "id": 45,
+    "type": "explain",
+    "question": "Explain how information gain is used to select attributes in decision tree induction in ITCS 3153.",
+    "keywords": ["entropy", "information gain", "decision tree", "attribute selection", "splits"
+    ],
+    "sample_answer": "Information gain is computed by comparing the entropy of the parent node with the weighted average entropy of the child nodes after a split, and the attribute that maximizes this reduction in entropy is chosen for the split.",
+    "hint": "Relate entropy at the parent node to entropy in the child nodes after a split.",
+    "explanation": "The slides describe that for each candidate attribute, decision tree induction evaluates the resulting partitions of the data by computing entropy, then selects the attribute with the highest information gain, meaning the largest reduction in entropy. ",
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 46,
+    "type": "explain",
+    "question": "Explain the difference between supervised, unsupervised, semi-supervised, and reinforcement learning as categorized in ITCS 3153.",
+    "keywords": ["supervised", "unsupervised", "semi-supervised", "reinforcement", "labels", "rewards"
+    ],
+    "sample_answer": "Supervised learning uses labeled examples with desired outputs; unsupervised learning uses unlabeled data to discover structure; semi-supervised learning uses both labeled and unlabeled data; reinforcement learning uses rewards from sequences of actions instead of explicit labels.",
+    "hint": "Contrast the type of feedback or labels available in each setting.",
+    "explanation": "The ITCS 3153 slides explicitly list these four types of learning and characterize them based on whether labeled outputs, unlabeled data, or reward signals are available during training. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 47,
+    "type": "explain",
+    "question": "Explain the definition of a Markov Decision Process (MDP) as given in the ITCS 3153 module.",
+    "keywords": ["states", "actions", "transitions", "rewards", "discount factor", "MDP"
+    ],
+    "sample_answer": "An MDP is defined by a set of states S, a start state s0, a set of actions A, a transition model Pss',a (or Ts,a,s') giving the probability of moving to state s' when taking action a in state s, a reward function Rs,a,s' that specifies the immediate reward, and a discount factor that weights future rewards.",
+    "hint": "List the main components: states, actions, transitions, rewards, and discount.",
+    "explanation": "The MDP slides define Markov decision processes in terms of states, a start state, actions, a transition function, a reward function, and a discount factor, providing the formal framework for optimal decision making. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 48,
+    "type": "explain",
+    "question": "Explain how value iteration computes the optimal state values in an MDP according to the ITCS 3153 slides.",
+    "keywords": ["value iteration", "Bellman", "Vk", "convergence", "expectimax"
+    ],
+    "sample_answer": "Value iteration initializes V0(s) = 0 for all states and repeatedly applies the Bellman optimality update Vk+1(s) = max_a [ R(s,a) + discount * sum_{s'} Pss',a Vk(s') ] for each state, which corresponds to applying expectimax backups until the values converge to the optimal values.",
+    "hint": "Mention initialization, the Bellman update, and repeated application until convergence.",
+    "explanation": "The slides state that value iteration starts from zero values and performs expectimax-style updates using the Bellman equations, iterating until changes become small and the values approximate the optimal utilities. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 49,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 racing car MDP example, which state is associated with a large negative reward?",
+    "options": ["Cool", "Warm", "Overheated", "Start"
+    ],
+    "correct_option_index": 2,
+    "hint": "This state represents failure due to excessive speed.",
+    "explanation": "The Overheated state in the racing car example yields a large negative reward, illustrating the risk of going too fast too often. ",
+    "category": "MDP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 50,
+    "type": "multiple-choice",
+    "question": "According to ITCS 3153, which step is performed first in policy iteration?",
+    "options": ["Policy improvement", "Policy evaluation", "Random policy initialization", "Value iteration"
+    ],
+    "correct_option_index": 1,
+    "hint": "Utilities are computed for a fixed policy before changing it.",
+    "explanation": "Policy iteration begins with policy evaluation, computing utilities for the current policy, and only then performs policy improvement by updating the policy based on those utilities. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 51,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following best characterizes the Markov property in MDPs?",
+    "options": [
+    "Future states depend only on current state and action",
+    "Future states depend on the entire history of states and actions",
+    "Rewards depend only on time and not on states",
+    "Transition probabilities are always deterministic"
+    ],
+    "correct_option_index": 0,
+    "hint": "Think about memorylessness of the process.",
+    "explanation": "The Markov property states that the future is conditionally independent of the past given the present, so transition probabilities depend only on the current state and action. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 52,
+    "type": "multiple-choice",
+    "question": "What is the primary difference between value iteration and policy iteration in the ITCS 3153 MDP module?",
+    "options": [
+    "Value iteration updates values directly, while policy iteration alternates between evaluating and improving a policy",
+    "Value iteration uses rewards, while policy iteration does not",
+    "Policy iteration is approximate, while value iteration is exact",
+    "Policy iteration cannot converge to an optimal policy"
+    ],
+    "correct_option_index": 0,
+    "hint": "Consider whether the algorithm explicitly maintains a policy.",
+    "explanation": "Value iteration updates state values using Bellman backups and derives the policy implicitly, whereas policy iteration alternates between evaluating a fixed policy and updating it using one-step look-ahead. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 53,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 slides, which of the following best describes probabilistic inference?",
+    "options": [
+    "Learning parameters of a model from data",
+    "Computing a desired probability from a probability model",
+    "Searching for the shortest path in a graph",
+    "Optimizing a policy in an MDP"
+    ],
+    "correct_option_index": 1,
+    "hint": "It is defined with respect to a query variable and evidence.",
+    "explanation": "Probabilistic inference is defined as computing a desired probability, often for a query variable given evidence, using a given probabilistic model such as a Bayes net. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "easy"
+    }
+    ,
+    {
+    "id": 54,
+    "type": "multiple-choice",
+    "question": "Which component of a Bayes network structure determines which conditional probabilities must be specified?",
+    "options": [
+    "The ordering of states in an MDP",
+    "The graph of variables and their parent relationships",
+    "The reward function on state-action pairs",
+    "The heuristic function used in A\\* search"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think about Parents(Xi) in the factorization.",
+    "explanation": "A Bayes network’s directed acyclic graph specifies for each variable its parents, which determines which conditional distributions P(Xi | Parents(Xi)) must be provided.",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 55,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 CSP module, which of the following is an example of a CSP variable?",
+    "options": [
+    "The color assigned to a region in a map-coloring problem",
+    "The heuristic function value for a node",
+    "The reward associated with a state-action pair",
+    "The utility of a state in an MDP"
+    ],
+    "correct_option_index": 0,
+    "hint": "Think about the map coloring example.",
+    "explanation": "In the map-coloring CSP example, each region is a variable whose value is the assigned color, subject to constraints about neighboring regions. ",
+    "category": "CSP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 56,
+    "type": "true-false",
+    "question": "In ITCS 3153, value iteration can be seen as a fixed point algorithm for solving the Bellman equations.",
+    "correct_answer": true,
+    "hint": "Check the statement that \"Value iteration is just a fixed point solution method\".",
+    "explanation": "The slides explicitly state that value iteration is a fixed point solution method for the Bellman equations, even though the Vk vectors also have a time-limited interpretation. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 57,
+    "type": "true-false",
+    "question": "According to the ITCS 3153 slides, Greedy Best-First Search can guarantee an optimal solution under the same conditions as A\\* search.",
+    "correct_answer": false,
+    "hint": "Consider whether Greedy uses both g(n) and h(n).",
+    "explanation": "Greedy Best-First Search uses only the heuristic h(n) and does not account for g(n), so it does not share the optimality guarantees of A\\* even when the heuristic is admissible. ",
+    "category": "Search",
+    "difficulty": "hard"
+    },
+    {
+    "id": 58,
+    "type": "true-false",
+    "question": "In the ITCS 3153 decision tree module, decision trees are described as usually very accurate and usually very small when learned greedily.",
+    "correct_answer": true,
+    "hint": "Look at the description after introducing decision tree induction.",
+    "explanation": "The slides mention that a greedy algorithm is used to construct decision trees that are usually very accurate and usually very small, highlighting their practical appeal. ",
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 59,
+    "type": "true-false",
+    "question": "In the probability module, absolute independence and conditional independence are both discussed in relation to Bayes Rule.",
+    "correct_answer": true,
+    "hint": "Check the Bayes Rule slide that mentions these concepts.",
+    "explanation": "The Bayes Rule slide references absolute independence and conditional independence as important concepts for simplifying probability calculations and modeling assumptions. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 60,
+    "type": "true-false",
+    "question": "In a CSP, the goal test is defined by a single constraint on one variable.",
+    "correct_answer": false,
+    "hint": "Consider whether all constraints must be satisfied.",
+    "explanation": "The goal test for a CSP is defined by the set of constraints, and a solution must satisfy all of them, not just a single constraint on one variable. ",
+    "category": "CSP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 61,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the main purpose of using a heuristic function h(n) in informed search?",
+    "correct_answer": "To estimate the cost or distance from node n to a goal",
+    "keywords": ["estimate distance to goal", "estimate cost to goal", "heuristic function"
+    ],
+    "hint": "It guides the search toward the goal.",
+    "explanation": "The heuristic h(n) is used to estimate how close a node is to the goal, allowing informed search algorithms to prioritize nodes that appear more promising. ",
+    "category": "Search",
+    "difficulty": "medium"
+    },
+    {
+    "id": 62,
+    "type": "short-answer",
+    "question": "What data structure is used as the frontier in Depth-First Search (DFS) according to ITCS 3153?",
+    "correct_answer": "Stack",
+    "keywords": ["stack", "LIFO", "LIFO stack"
+    ],
+    "hint": "Nodes are removed and added from the same end.",
+    "explanation": "DFS uses a stack (LIFO queue) as its frontier, so the most recently generated node is expanded next. ",
+    "category": "Search",
+    "difficulty": "easy"
+    },
+    {
+    "id": 63,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the name of the problem domain used as an example for Bayes net inference that involves an alarm?",
+    "correct_answer": "Alarm domain",
+    "keywords": ["alarm domain", "Alarm Domain"
+    ],
+    "hint": "It involves variables like burglary and alarm.",
+    "explanation": "The slides refer to the Alarm Domain as an example Bayes net used to illustrate probabilistic inference. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 64,
+    "type": "short-answer",
+    "question": "In the ITCS 3153 Bayes net module, which operation is needed to obtain entries of the joint distribution from a Bayes network?",
+    "correct_answer": "Multiplying the corresponding conditional probabilities",
+    "keywords": ["multiply conditional probabilities", "product of conditionals"
+    ],
+    "hint": "Think of the product form P(X1,...,Xn) = \\prod_i P(Xi | Parents(Xi)).",
+    "explanation": "The slides state that entries in the joint distribution can be obtained from a Bayes network by multiplying the relevant conditional probabilities for each variable given its parents. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 65,
+    "type": "short-answer",
+    "question": "In ITCS 3153, which search algorithm is described as ordering nodes by path cost g(n) without using a heuristic?",
+    "correct_answer": "Uniform-cost search",
+    "keywords": ["uniform-cost search", "uniform cost"
+    ],
+    "hint": "It is related to A\\* when h(n) = 0.",
+    "explanation": "Uniform-cost search orders the frontier by path cost g(n), which is the actual distance from the start, and does not use a heuristic estimate. ",
+    "category": "Search",
+    "difficulty": "medium"
+    },
+    {
+    "id": 66,
+    "type": "explain",
+    "question": "Explain how policy iteration works to find an optimal policy in an MDP in ITCS 3153.",
+    "keywords": ["policy evaluation", "policy improvement", "convergence", "utilities"
+    ],
+    "sample_answer": "Policy iteration starts with an initial policy, performs policy evaluation to compute the utilities of states under that policy, then performs policy improvement by choosing in each state the action that maximizes expected utility using those utilities, and repeats these two steps until the policy no longer changes, at which point it is optimal.",
+    "hint": "Describe the two main alternating steps and how convergence is detected.",
+    "explanation": "The slides present policy iteration as alternating between evaluating a fixed policy and improving it with one-step look-ahead using the evaluated utilities, which under suitable conditions converges to an optimal policy. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 67,
+    "type": "explain",
+    "question": "Explain the difference between Breadth-First Search and Depth-First Search in terms of strategy and complexity as discussed in ITCS 3153.",
+    "keywords": ["BFS", "DFS", "frontier", "queue", "stack", "time complexity", "space complexity"],
+    "sample_answer": "Breadth-First Search expands the shallowest nodes first using a FIFO queue and has time and space complexity O(b^d) for branching factor b and solution depth d, while Depth-First Search expands the deepest nodes first using a LIFO stack and has time complexity O(b^m) and space complexity O(b^m) for maximum depth m, which can be much lower space than BFS but without the same optimality guarantees.",
+    "hint": "Compare their frontier data structures and how many nodes they store.",
+    "explanation": "The ITCS 3153 notes highlight that BFS uses a FIFO queue to expand shallowest nodes with high space needs, while DFS uses a stack to explore deep paths with lower space but different completeness and optimality properties. ",
+    "category": "Search",
+    "difficulty": "medium"
+    },
+    {
+    "id": 68,
+    "type": "explain",
+    "question": "Explain what a Constraint Satisfaction Problem (CSP) is and give an example based on the ITCS 3153 slides.",
+    "keywords": ["variables", "domains", "constraints", "map coloring", "solutions"
+    ],
+    "sample_answer": "A CSP is a search problem where states are assignments of values to variables from their domains, and the goal is to find an assignment that satisfies all constraints. For example, in a map-coloring CSP, each region is a variable with a domain of colors, and constraints require that adjacent regions have different colors.",
+    "hint": "Mention variables, domains, constraints, and a concrete example.",
+    "explanation": "The slides define CSPs as a special subset of search problems characterized by variables, domains, and constraints, and use map coloring as an example where solutions are assignments satisfying all adjacency constraints. ",
+    "category": "CSP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 69,
+    "type": "explain",
+    "question": "Explain why Bayes nets are useful compared to full joint probability tables, using points from the ITCS 3153 slides.",
+    "keywords": ["compact representation", "efficiency", "joint distribution", "conditional independence"
+    ],
+    "sample_answer": "Bayes nets compactly represent the joint distribution by exploiting conditional independence, factoring it into local conditional probabilities P(Xi | Parents(Xi)) instead of an exponentially large full joint table, which reduces storage and often allows more efficient inference compared to enumerating all entries of the full joint distribution.",
+    "hint": "Focus on representation size and inference efficiency.",
+    "explanation": "The Bayes net module emphasizes that for many variables, full joint tables are huge and inference is expensive, so Bayes nets provide a more compact representation and allow more efficient probabilistic inference. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 70,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which type of search is described as \"uninformed\"?",
+    "options": ["A\\* search", "Greedy Best-First Search", "Breadth-First Search", "Hill-climbing search"
+    ],
+    "correct_option_index": 2,
+    "hint": "It does not use heuristics to guide the search.",
+    "explanation": "Breadth-First Search is an example of an uninformed search strategy because it does not use domain-specific heuristics and relies only on the search tree structure. ",
+    "category": "Search",
+    "difficulty": "easy"
+    },
+    {
+    "id": 71,
+    "type": "multiple-choice",
+    "question": "Which of the following statements about decision trees in ITCS 3153 is TRUE?",
+    "options": [
+    "They require numerical attributes only",
+    "They can represent classification rules by paths from root to leaves",
+    "They cannot handle discrete attributes",
+    "They are always perfectly balanced trees"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think about how a path corresponds to a conjunction of tests.",
+    "explanation": "Decision trees represent classification rules as paths from the root to leaves, where each path corresponds to a conjunction of attribute tests leading to a class prediction. ",
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 72,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 MDP module, which of the following describes a \"q-state\"?",
+    "options": [
+    "A state with zero reward",
+    "A pair consisting of a state and an action",
+    "A state with maximum value",
+    "A terminal state"
+    ],
+    "correct_option_index": 1,
+    "hint": "Look at the notation where a state and an action are combined.",
+    "explanation": "The notes refer to a state-action pair (s, a) as a \"q-state\", reflecting that Q-values are associated with such pairs. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 73,
+    "type": "multiple-choice",
+    "question": "According to ITCS 3153, what does the discount factor in an MDP do?",
+    "options": [
+    "It increases immediate rewards",
+    "It scales transition probabilities",
+    "It reduces the weight of future rewards relative to immediate rewards",
+    "It normalizes state values to sum to one"
+    ],
+    "correct_option_index": 2,
+    "hint": "Think about focusing on near-term vs. long-term outcomes.",
+    "explanation": "The discount factor multiplies future rewards, reducing their contribution to the total utility and reflecting a preference for earlier rewards over later ones. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 74,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 probabilistic inference module, which operation is often required to compute P(Q | E) where Q is a query variable and E is evidence?",
+    "options": ["Maximization over all variables", "Summation (marginalization) over hidden variables", "Differentiation with respect to probabilities", "Sorting probability values"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think about summing over assignments not in Q or E.",
+    "explanation": "Computing P(Q | E) often requires summing (marginalizing) over hidden variables in the joint distribution implied by the Bayes network.",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 75,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 CSP map-coloring example, which of the following is TRUE?",
+    "options": [
+    "The domains of all variables are different colors for each region",
+    "Variables represent constraints and domains represent regions",
+    "Solutions correspond to assignments where adjacent regions share the same color",
+    "Domains consist of possible colors that can be assigned to regions"
+    ],
+    "correct_option_index": 3,
+    "hint": "Consider what values are assigned to each region.",
+    "explanation": "In map-coloring CSPs, each region variable has a domain of possible colors, and a solution assigns colors from these domains while satisfying adjacency constraints. ",
+    "category": "CSP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 76,
+    "type": "true-false",
+    "question": "In ITCS 3153, decision trees can be used for classification tasks such as predicting whether to play tennis.",
+    "correct_answer": true,
+    "hint": "Check the example provided in the machine learning module.",
+    "explanation": "The slides specifically mention classification using a decision tree and use the Play Tennis example to illustrate how the tree predicts a class label. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 77,
+    "type": "true-false",
+    "question": "According to ITCS 3153, reinforcement learning does not involve Markov Decision Processes.",
+    "correct_answer": false,
+    "hint": "Check how reinforcement learning is introduced after MDPs.",
+    "explanation": "Reinforcement learning is presented as learning from rewards in an environment that can be modeled as an MDP, so it fundamentally relies on the MDP framework. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 78,
+    "type": "true-false",
+    "question": "In the ITCS 3153 MDP module, the value of a state-action pair Qs,a is independent of the transition probabilities.",
+    "correct_answer": false,
+    "hint": "Consider how expected utility is computed.",
+    "explanation": "Qs,a depends on the expected utility over successor states, which is determined by the transition probabilities Ts,a,s', so it is not independent of them. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 79,
+    "type": "true-false",
+    "question": "In the ITCS 3153 Bayes net module, the joint probability of all variables can be written as a product over variables of conditional probabilities given their parents.",
+    "correct_answer": true,
+    "hint": "Recall the factorization formula P(X1,...,Xn) = \\prod_i P(Xi | Parents(Xi)).",
+    "explanation": "The slides explicitly state that Bayes nets encode joint distributions as products of conditional distributions for each variable given its parents. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 80,
+    "type": "true-false",
+    "question": "In ITCS 3153, probabilistic inference is limited to exact enumeration and does not include Bayes net-based methods.",
+    "correct_answer": false,
+    "hint": "Check the slides that mention inference by Bayes nets.",
+    "explanation": "The module covers both inference by enumeration using the full joint distribution and inference by Bayes nets, which provide more efficient methods. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 81,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the main objective of an optimal policy in an MDP?",
+    "correct_answer": "To maximize expected utility (sum of discounted rewards)",
+    "keywords": ["maximize expected utility", "maximize sum of discounted rewards", "optimal policy"
+    ],
+    "hint": "Think about what is being optimized over time.",
+    "explanation": "An optimal policy chooses actions in each state to maximize the expected sum of discounted rewards, which is the utility measure used in the MDP framework. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 82,
+    "type": "short-answer",
+    "question": "In the ITCS 3153 racing car example, name two of the three states used to model the car's temperature.",
+    "correct_answer": "Cool and Warm",
+    "keywords": ["Cool", "Warm", "Overheated"
+    ],
+    "hint": "The three states describe different temperature conditions.",
+    "explanation": "The racing car example uses three states: Cool, Warm, and Overheated, representing different temperature conditions and associated rewards. ",
+    "category": "MDP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 83,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the term for the process of computing probabilities such as P(Q | E) from a Bayes network?",
+    "correct_answer": "Probabilistic inference",
+    "keywords": ["probabilistic inference", "inference"
+    ],
+    "hint": "It is the title of the module section on computing probabilities.",
+    "explanation": "The slides refer to computing desired probabilities from probabilistic models as probabilistic inference. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 84,
+    "type": "short-answer",
+    "question": "What is the main difference between BFS and DFS in terms of which nodes they expand first?",
+    "correct_answer": "BFS expands the shallowest nodes first, while DFS expands the deepest nodes first",
+    "keywords": ["shallowest", "deepest", "BFS", "DFS"
+    ],
+    "hint": "Think about the depth of nodes selected next.",
+    "explanation": "The ITCS 3153 notes emphasize that BFS expands the shallowest (smallest depth) nodes first, whereas DFS dives down to expand the deepest nodes first. ",
+    "category": "Search",
+    "difficulty": "easy"
+    },
+    {
+    "id": 85,
+    "type": "short-answer",
+    "question": "In ITCS 3153, which term refers to the sum of discounted rewards obtained from following a policy from a given state?",
+    "correct_answer": "Utility",
+    "keywords": ["utility", "sum of discounted rewards"
+    ],
+    "hint": "It is used interchangeably with value for states.",
+    "explanation": "The slides define utility as the sum of discounted rewards accumulated under a policy, which is also called the value of a state. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 86,
+    "type": "explain",
+    "question": "Explain how the \"racing car\" example illustrates the trade-offs in an MDP as discussed in ITCS 3153.",
+    "keywords": ["racing car", "Cool", "Warm", "Overheated", "trade-off", "risk", "reward"],
+    "sample_answer": "In the racing car example, the agent can choose to drive Slow or Fast in states Cool and Warm. Driving Fast yields higher immediate rewards but increases the probability of transitioning to Overheated with a large negative reward, while driving Slow yields smaller rewards but keeps the car safer. The optimal policy must trade off the short-term gains of driving Fast against the long-term risk of overheating, illustrating how MDPs capture such risk-reward trade-offs.",
+    "hint": "Mention how actions affect both immediate reward and future states.",
+    "explanation": "The example demonstrates that the optimal MDP policy considers not only immediate rewards but also how actions affect future state transitions and long-term utility, balancing speed and overheating risk. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 87,
+    "type": "explain",
+    "question": "Explain the role of conditional independence in simplifying Bayes networks in ITCS 3153.",
+    "keywords": ["conditional independence", "Bayes nets", "simplify", "factorization"
+    ],
+    "sample_answer": "Conditional independence allows Bayes networks to omit certain dependencies between variables when they are independent given their parents. This reduces the number of parameters needed and simplifies the factorization of the joint distribution into local conditional probability tables, making representation and inference more efficient.",
+    "hint": "Discuss how independence reduces required probabilities.",
+    "explanation": "The Bayes net module emphasizes that conditional independence assumptions justify the network structure and allow the joint distribution to be factored into smaller, locally defined conditionals, thereby simplifying inference. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 88,
+    "type": "explain",
+    "question": "Explain why uninformed search methods like BFS and DFS are sometimes insufficient for complex AI problems and how informed search improves on them, as implied in ITCS 3153.",
+    "keywords": ["uninformed search", "informed search", "heuristics", "complexity"
+    ],
+    "sample_answer": "Uninformed search methods such as BFS and DFS do not use domain knowledge and can explore large parts of the search space blindly, leading to high time and space complexity. Informed search methods like Greedy Best-First Search and A\\* incorporate heuristic estimates of distance to the goal, guiding the search toward promising regions of the space and often finding solutions more efficiently.",
+    "hint": "Contrast the use of heuristics vs. no heuristics.",
+    "explanation": "The course separates uninformed and informed search, highlighting that informed methods leverage heuristic functions to reduce search effort compared to purely blind strategies like BFS and DFS. ",
+    "category": "Search",
+    "difficulty": "medium"
+    },
+    {
+    "id": 89,
+    "type": "explain",
+    "question": "Explain how the \"Play Tennis\" decision tree example demonstrates the concept of classification in ITCS 3153.",
+    "keywords": ["Play Tennis", "decision tree", "classification", "attributes"
+    ],
+    "sample_answer": "In the Play Tennis example, each training instance includes attributes such as Outlook, Temperature, Humidity, and Wind, along with a label indicating whether to play tennis. The decision tree learns tests on these attributes that partition the instances so that leaves correspond to decisions like \"Play\" or \"Don't Play\", illustrating how a decision tree can perform classification by mapping feature vectors to class labels.",
+    "hint": "Describe how attribute tests lead to a final class label.",
+    "explanation": "The slides use the Play Tennis dataset to show how decision tree induction results in a tree that classifies new instances based on feature values, demonstrating supervised classification. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 90,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following is a key question when constructing a decision tree?",
+    "options": [
+    "How to estimate transition probabilities in an MDP?",
+    "How to choose which attribute to split on at each node?",
+    "How to design a reward function for reinforcement learning?",
+    "How to define variables and domains in a CSP?"
+    ],
+    "correct_option_index": 1,
+    "hint": "It is directly related to information gain and entropy.",
+    "explanation": "The decision tree module emphasizes the question of how to select attributes at each node, which is answered using measures like entropy and information gain. ",
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 91,
+    "type": "multiple-choice",
+    "question": "According to ITCS 3153, which learning paradigm is most appropriate for learning from reward signals without direct supervision?",
+    "options": ["Supervised learning", "Unsupervised learning", "Reinforcement learning", "Semi-supervised learning"
+    ],
+    "correct_option_index": 2,
+    "hint": "Rewards come from sequences of actions, not labels.",
+    "explanation": "The slides define reinforcement learning as learning from rewards obtained from sequences of actions, making it the appropriate paradigm for this setting. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 92,
+    "type": "multiple-choice",
+    "question": "Which of the following is TRUE about the utilities computed during policy evaluation in policy iteration, according to ITCS 3153?",
+    "options": [
+    "They are optimal utilities for the MDP",
+    "They are utilities for the current policy but not necessarily optimal",
+    "They are random guesses of utilities",
+    "They ignore transition probabilities"
+    ],
+    "correct_option_index": 1,
+    "hint": "The slides mention \"not optimal utilities\".",
+    "explanation": "The notes state that policy evaluation computes utilities for some fixed policy, which are not yet optimal utilities because the policy itself may be suboptimal. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 93,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 Bayes net inference slide, which domain is given as an example along with the alarm domain?",
+    "options": ["Weather domain", "Dentistry domain", "Robot navigation domain", "Stock market domain"
+    ],
+    "correct_option_index": 1,
+    "hint": "It involves teeth and dental health.",
+    "explanation": "The slides mention the dentistry domain as one of the example Bayes net applications, alongside the alarm domain. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 94,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following is a typical query in probabilistic inference?",
+    "options": [
+    "P(a) or P(a, b) or P(a | b)",
+    "Shortest path from start to goal",
+    "Optimal action in each state",
+    "Assignment to all CSP variables"
+    ],
+    "correct_option_index": 0,
+    "hint": "Look at the examples given as P(a), P(a, b), and P(a | b).",
+    "explanation": "The probabilistic inference slides explicitly use examples like P(a), P(a, b), and P(a | b) to illustrate different types of probability queries.",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 95,
+    "type": "true-false",
+    "question": "In ITCS 3153, Breadth-First Search (BFS) is complete and will find a solution if one exists, assuming a finite branching factor and finite solution depth.",
+    "correct_answer": true,
+    "hint": "Consider BFS’s systematic level-by-level exploration.",
+    "explanation": "BFS explores all nodes at increasing depths and, with finite branching factor and solution depth, is guaranteed to eventually reach a goal if one exists. ",
+    "category": "Search",
+    "difficulty": "medium"
+    },
+    {
+    "id": 96,
+    "type": "true-false",
+    "question": "In ITCS 3153, Depth-First Search (DFS) always finds the shortest path to a goal state.",
+    "correct_answer": false,
+    "hint": "DFS does not systematically explore by depth.",
+    "explanation": "DFS explores a single path as deep as possible and may find a longer path to the goal before exploring shallower, shorter paths, so it does not guarantee shortest paths. ",
+    "category": "Search",
+    "difficulty": "easy"
+    },
+    {
+    "id": 97,
+    "type": "true-false",
+    "question": "In the ITCS 3153 CSP module, cryptarithmetic puzzles are mentioned as an example of constraint satisfaction problems.",
+    "correct_answer": true,
+    "hint": "Check the instruction to review the quiz of cryptarithmetic.",
+    "explanation": "The slides mention reviewing the quiz on cryptarithmetic, which is a classic example of a CSP where letters represent digits subject to constraints. ",
+    "category": "CSP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 98,
+    "type": "true-false",
+    "question": "In ITCS 3153, Bayes nets are only useful for binary variables and cannot represent multi-valued variables.",
+    "correct_answer": false,
+    "hint": "Consider whether any such restriction is stated.",
+    "explanation": "The slides do not restrict Bayes nets to binary variables; they can represent multi-valued variables with appropriate conditional probability tables. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 99,
+    "type": "true-false",
+    "question": "In ITCS 3153, semi-supervised learning is defined as using training data with no desired output labels at all.",
+    "correct_answer": false,
+    "hint": "Recall that it mixes labeled and unlabeled data.",
+    "explanation": "Semi-supervised learning uses a small amount of labeled data together with a large amount of unlabeled data, not zero labeled data. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 100,
+    "type": "short-answer",
+    "question": "In ITCS 3153, which module introduces the concept of classification by using a decision tree?",
+    "correct_answer": "Machine Learning (Module 8)",
+    "keywords": ["Module 8", "Machine Learning", "decision tree"
+    ],
+    "hint": "Check which module is titled \"Machine Learning\".",
+    "explanation": "The review slides label Module 8 as Machine Learning and note that it covers classification using a decision tree. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 101,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the main benefit of using decision trees for classification?",
+    "correct_answer": "They produce interpretable models where decisions can be traced along paths of attribute tests",
+    "keywords": ["interpretable", "paths", "attribute tests", "classification"
+    ],
+    "hint": "Think about how a human can read and follow the tree.",
+    "explanation": "Decision trees result in models where classification decisions correspond to following a path of understandable attribute tests, making them interpretable and easy to explain. ",
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 102,
+    "type": "short-answer",
+    "question": "In ITCS 3153, which variable in the MDP definition represents the start state?",
+    "correct_answer": "s0",
+    "keywords": ["s0", "start state"
+    ],
+    "hint": "It is a special state denoted with a subscript 0.",
+    "explanation": "The slides define the start state of an MDP as s0, indicating where episodes or trajectories begin. ",
+    "category": "MDP",
+    "difficulty": "easy"
+    }
+    ,
+    {
+    "id": 103,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the purpose of policy improvement in policy iteration?",
+    "correct_answer": "To update the policy by choosing better actions based on current utility estimates",
+    "keywords": ["policy improvement", "better actions", "utilities"
+    ],
+    "hint": "It changes the policy using a one-step look-ahead.",
+    "explanation": "Policy improvement uses the current utilities from policy evaluation to select, for each state, the action that maximizes expected utility, thereby refining the policy. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 104,
+    "type": "short-answer",
+    "question": "In ITCS 3153 Bayes net inference, what mathematical operation is used to combine conditional probabilities along a path to compute a joint probability term?",
+    "correct_answer": "Multiplication",
+    "keywords": ["multiplication", "product"
+    ],
+    "hint": "Think of the product P(B, E, A, J, M) in the slides.",
+    "explanation": "The inference example in the slides shows that joint probabilities like P(B, E, A, J, M) are computed by multiplying the appropriate conditional probabilities, such as P(B)P(E)P(A|B,E)P(J|A)P(M|A).",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 105,
+    "type": "explain",
+    "question": "Explain the difference between value iteration and policy iteration in terms of their iterative procedures, as described in ITCS 3153.",
+    "keywords": ["value iteration", "policy iteration", "Bellman updates", "policy evaluation", "policy improvement"
+    ],
+    "sample_answer": "Value iteration repeatedly applies Bellman optimality updates directly to state values, combining maximization over actions and expectation over next states, and derives the policy implicitly from the final values. Policy iteration instead alternates between policy evaluation, which computes utilities for a fixed policy, and policy improvement, which updates the policy based on those utilities, until the policy converges.",
+    "hint": "Describe what each method updates in each iteration.",
+    "explanation": "The MDP module explains that value iteration focuses on updating values with optimal backups, while policy iteration maintains an explicit policy and alternates evaluation and improvement steps. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 106,
+    "type": "explain",
+    "question": "Explain how a CSP can be viewed as a search problem, based on the ITCS 3153 description.",
+    "keywords": ["CSP", "search", "states", "assignments", "goal test"
+    ],
+    "sample_answer": "A CSP can be framed as a search problem where each state is a (possibly partial) assignment of values to variables from their domains, and actions extend the assignment by choosing values for additional variables. The goal test checks whether a complete assignment is obtained that satisfies all constraints, so solving the CSP amounts to searching the space of assignments for a goal state.",
+    "hint": "Relate variables and assignments to states and actions.",
+    "explanation": "The CSP module states that CSPs are a special subset of search problems, with states defined by variable assignments and the goal test specified by the constraints. ",
+    "category": "CSP",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 107,
+    "type": "explain",
+    "question": "Explain the purpose of using Bayes nets instead of directly working with the full joint distribution table, as emphasized in ITCS 3153.",
+    "keywords": ["Bayes nets", "full joint", "compact", "efficient", "many variables"
+    ],
+    "sample_answer": "Full joint distribution tables grow exponentially in the number of variables and quickly become intractable to store and manipulate. Bayes nets exploit structure and conditional independence to factor the joint into smaller local conditionals, drastically reducing the number of parameters and allowing more efficient inference for problems with many variables.",
+    "hint": "Mention both representational and computational advantages.",
+    "explanation": "The slides highlight that full joint tables become too large as variables increase, and that Bayes nets address this by providing a compact factorized representation that supports more efficient inference. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 108,
+    "type": "explain",
+    "question": "Explain why reinforcement learning is listed alongside supervised and unsupervised learning in ITCS 3153, and how its feedback differs.",
+    "keywords": ["reinforcement learning", "rewards", "labels", "feedback", "sequence of actions"
+    ],
+    "sample_answer": "Reinforcement learning is listed as a type of machine learning because it involves an agent improving its behavior based on experience. Unlike supervised learning, which uses explicit input-output labels, and unsupervised learning, which has no labels, reinforcement learning uses reward signals obtained from sequences of actions as feedback, and the agent must infer which actions lead to higher long-term rewards.",
+    "hint": "Contrast the type of supervision provided in each learning paradigm.",
+    "explanation": "Module 8 categorizes supervised, unsupervised, semi-supervised, and reinforcement learning, specifying that reinforcement learning is driven by rewards from sequences of actions rather than labeled examples. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 109,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following is a consequence of a higher branching factor b on BFS time complexity?",
+    "options": [
+    "Time complexity remains unchanged",
+    "Time complexity scales linearly with b",
+    "Time complexity grows exponentially with b",
+    "Time complexity becomes constant"
+    ],
+    "correct_option_index": 2,
+    "hint": "Recall the term b^d in the complexity expression.",
+    "explanation": "BFS time complexity is O(b^d) where b is the branching factor and d is the solution depth, so increasing b causes exponential growth in the number of nodes expanded. ",
+    "category": "Search",
+    "difficulty": "hard"
+    },
+    {
+    "id": 110,
+    "type": "multiple-choice",
+    "question": "In the ITCS 3153 MDP module, which of the following best describes the \"expectimax\" view of values of states?",
+    "options": [
+    "Values are determined only by immediate rewards",
+    "Values are the average sum of discounted rewards under optimal action choices",
+    "Values depend only on worst-case outcomes",
+    "Values are random variables unrelated to rewards"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think of expectation over transition outcomes and maximization over actions.",
+    "explanation": "The slides describe values as the expected utility under optimal action, which corresponds to an expectimax computation over transitions and actions. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 111,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following correctly describes a solution to a CSP?",
+    "options": [
+    "Any assignment that satisfies at least one constraint",
+    "Any complete assignment regardless of constraints",
+    "A complete assignment that satisfies all constraints",
+    "A partial assignment that cannot be extended"
+    ],
+    "correct_option_index": 2,
+    "hint": "All constraints must be satisfied.",
+    "explanation": "A CSP solution is defined as an assignment of values to all variables such that all specified constraints are satisfied. ",
+    "category": "CSP",
+    "difficulty": "easy"
+    }
+    ,
+    {
+    "id": 112,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which module explicitly instructs you to \"Get familiar with\" an example of value iteration?",
+    "options": [
+    "Module 7 Probability and Bayes Rule",
+    "Module 8 Machine Learning",
+    "Module 9 MDP",
+    "Module 6 Constraint Satisfaction Problems"
+    ],
+    "correct_option_index": 2,
+    "hint": "It is the module that covers MDPs and value iteration.",
+    "explanation": "The review slides for Module 9 (MDP) mention getting familiar with an example of value iteration, particularly the racing car scenario. ",
+    "category": "MDP",
+    "difficulty": "easy"
+    }
+    ,
+    {
+    "id": 113,
+    "type": "true-false",
+    "question": "In ITCS 3153, value iteration assumes that there is no discount factor and all future rewards are weighted equally.",
+    "correct_answer": false,
+    "hint": "The general definition includes a discount factor.",
+    "explanation": "While some examples may assume no discount for simplicity, the general MDP and value iteration framework includes a discount factor that weights future rewards. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 114,
+    "type": "true-false",
+    "question": "In ITCS 3153, Bayes Rule can be used to compute posterior probabilities by \"flipping\" conditional probabilities and scaling by marginal probabilities.",
+    "correct_answer": true,
+    "hint": "This is the core idea behind Bayes Rule.",
+    "explanation": "Bayes Rule relates P(A | B) to P(B | A) by scaling with priors and evidence, effectively reweighting conditional probabilities to compute posteriors.",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 115,
+    "type": "true-false",
+    "question": "In ITCS 3153, decision trees learned by a greedy algorithm may not be globally optimal in size or accuracy.",
+    "correct_answer": true,
+    "hint": "Greedy methods do not guarantee global optima.",
+    "explanation": "Although the slides state that greedy decision tree induction usually produces accurate and small trees, a greedy approach does not guarantee global optimality. ",
+    "category": "Machine Learning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 116,
+    "type": "true-false",
+    "question": "In the ITCS 3153 CSP module, the map-coloring example uses explicit constraints only and does not involve implicit constraints.",
+    "correct_answer": false,
+    "hint": "The slides mention both implicit and explicit representations.",
+    "explanation": "The slides refer to implicit and explicit ways of representing constraints, and map coloring can be expressed in either form, so it is not limited to explicit constraints only. ",
+    "category": "CSP",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 117,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the main reason that full joint distribution tables become impractical for large numbers of variables?",
+    "correct_answer": "Their size grows exponentially with the number of variables",
+    "keywords": ["exponential", "large", "full joint", "many variables"
+    ],
+    "hint": "Consider how many entries are needed when adding variables.",
+    "explanation": "The slides note that as the number of variables increases, the full joint distribution table becomes huge because the number of entries grows exponentially, making storage and inference expensive. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 118,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is a key requirement for a heuristic used by A\\* search to guarantee optimality?",
+    "correct_answer": "It must be admissible (never overestimate the true cost to the goal)",
+    "keywords": ["admissible", "never overestimate", "A* heuristic"
+    ],
+    "hint": "Think about how h(n) compares to the true remaining cost.",
+    "explanation": "Although the review slide focuses on differences between Greedy and A\\*, A\\*’s optimality guarantee relies on heuristics that are admissible, meaning they do not overestimate the true remaining cost. ",
+    "category": "Search",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 119,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the meaning of \"probabilistic inference\" in the context of the Bayes net module?",
+    "correct_answer": "Computing desired probabilities for query variables given evidence using the Bayes net model",
+    "keywords": ["compute probabilities", "query variables", "evidence", "Bayes net"
+    ],
+    "hint": "It involves a query variable and evidence E.",
+    "explanation": "The slides define probabilistic inference as computing probabilities such as P(query | evidence) based on the joint distribution encoded by the Bayes network.",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    },
+    {
+    "id": 120,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what does the acronym MDP stand for?",
+    "correct_answer": "Markov Decision Process",
+    "keywords": ["Markov Decision Process", "MDP"
+    ],
+    "hint": "It combines ideas from Markov chains and decision making.",
+    "explanation": "The slides explicitly define MDP as Markov Decision Process in the module on decision-theoretic planning. ",
+    "category": "MDP",
+    "difficulty": "easy"
+    },
+    {
+    "id": 121,
+    "type": "explain",
+    "question": "Explain the concept of \"time-limited values\" Vk(s) in value iteration as discussed in ITCS 3153.",
+    "keywords": ["time-limited", "Vk", "value iteration", "horizon"
+    ],
+    "sample_answer": "The vectors Vk can be interpreted as time-limited values where Vk(s) represents the maximum expected sum of rewards achievable from state s with only k time steps remaining. As k increases, Vk(s) incorporates longer horizons, and in the limit, Vk converges to the infinite-horizon optimal values.",
+    "hint": "Relate Vk to a finite planning horizon.",
+    "explanation": "The value iteration slides note that the Vk vectors are interpretable as time-limited values, meaning they correspond to optimal expected rewards over a finite number of remaining steps. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 122,
+    "type": "explain",
+    "question": "Explain how the cryptarithmetic example illustrates a CSP in ITCS 3153.",
+    "keywords": ["cryptarithmetic", "CSP", "letters", "digits", "constraints"
+    ],
+    "sample_answer": "In a cryptarithmetic puzzle, each letter stands for a digit, so letters are variables and digits are their domains. Constraints enforce that the arithmetic equation holds and that different letters represent different digits. Solving the puzzle requires finding an assignment that satisfies all these constraints, which is exactly the definition of solving a CSP.",
+    "hint": "Map letters to variables and digits to domain values.",
+    "explanation": "The slides mention reviewing the cryptarithmetic quiz in the CSP module, where cryptarithmetic puzzles serve as classic examples of constraint satisfaction problems. ",
+    "category": "CSP",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 123,
+    "type": "explain",
+    "question": "Explain how inference by enumeration works using a full joint distribution, as outlined in ITCS 3153.",
+    "keywords": ["enumeration", "full joint", "sum", "marginalization"
+    ],
+    "sample_answer": "Inference by enumeration involves using the full joint distribution table P(X1,...,Xn) to compute a desired probability by summing over all entries consistent with the query and evidence. For example, to compute P(Q | E), one sums the joint entries matching Q and E over the hidden variables and normalizes by P(E), which itself is computed by summing all joint entries consistent with E.",
+    "hint": "Mention summing over hidden variables in the joint.",
+    "explanation": "The probabilistic inference slides describe enumeration as summing appropriate entries from the full joint distribution to compute probabilities such as P(a), P(a, b), or P(a | b).",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 124,
+    "type": "explain",
+    "question": "Explain the relationship between reinforcement learning and MDPs as suggested by the ITCS 3153 modules on machine learning and MDPs.",
+    "keywords": ["reinforcement learning", "MDP", "policy", "rewards"
+    ],
+    "sample_answer": "Reinforcement learning problems are often modeled as Markov Decision Processes, where the environment dynamics, rewards, and discount factor define the setting in which the agent acts. The goal of reinforcement learning is to learn a policy that maximizes the expected sum of discounted rewards, which corresponds to finding or approximating the optimal policy of the underlying MDP.",
+    "hint": "Connect the reward-based learning objective to the MDP optimal policy.",
+    "explanation": "Module 8 introduces reinforcement learning as learning from rewards, and Module 9 defines MDPs and optimal policies, implicitly linking reinforcement learning with solving or approximating MDP solutions. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 125,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following learning paradigms would most naturally be used if an AI agent must experiment with actions to discover which yield higher long-term rewards?",
+    "options": ["Supervised learning", "Unsupervised learning", "Reinforcement learning", "Semi-supervised learning"
+    ],
+    "correct_option_index": 2,
+    "hint": "It focuses on trial-and-error with reward feedback.",
+    "explanation": "This description matches reinforcement learning, which uses reward signals obtained from sequences of actions to guide learning of an effective policy. ",
+    "category": "Reinforcement Learning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 126,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following is a characteristic of semi-supervised learning?",
+    "options": [
+    "Uses only unlabeled data",
+    "Uses a mix of labeled and unlabeled data",
+    "Uses only reward signals",
+    "Uses only labeled data"
+    ],
+    "correct_option_index": 1,
+    "hint": "It combines aspects of supervised and unsupervised learning.",
+    "explanation": "Semi-supervised learning is defined as using training data where only some examples have desired outputs, combining labeled and unlabeled data. ",
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 127,
+    "type": "multiple-choice",
+    "question": "According to ITCS 3153, which of the following is a typical output of a decision tree used for classification?",
+    "options": [
+    "A probability distribution over states",
+    "A sequence of rewards",
+    "A class label such as \"yes\" or \"no\"",
+    "A set of constraints"
+    ],
+    "correct_option_index": 2,
+    "hint": "Think about the Play Tennis example.",
+    "explanation": "Decision trees for classification output class labels such as \"Play\" or \"Don't Play\" in the Play Tennis example. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    }
+    ,
+    {
+    "id": 128,
+    "type": "multiple-choice",
+    "question": "Which of the following best describes the goal test in a CSP as presented in ITCS 3153?",
+    "options": [
+    "Checking whether a goal state is reached in an MDP",
+    "Checking whether a search node has minimum cost",
+    "Checking whether all CSP constraints are satisfied by a complete assignment",
+    "Checking whether the heuristic estimate is zero"
+    ],
+    "correct_option_index": 2,
+    "hint": "Connect it to constraints and variables.",
+    "explanation": "The CSP goal test is defined as the set of constraints, and a state is a solution if the complete assignment satisfies all constraints. ",
+    "category": "CSP",
+    "difficulty": "easy"
+    }
+    ,
+    {
+    "id": 129,
+    "type": "true-false",
+    "question": "In ITCS 3153, probabilistic inference using Bayes nets can be seen as computing sums of products of conditional probabilities.",
+    "correct_answer": true,
+    "hint": "Recall the expression P(Q, E, h) and how it is computed.",
+    "explanation": "The Bayes net inference slide shows that probabilities of interest can be computed by summing over hidden variables of products of conditional probabilities derived from the network. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    },
+    {
+    "id": 130,
+    "type": "true-false",
+    "question": "In ITCS 3153, Breadth-First Search (BFS) uses more memory than Depth-First Search (DFS) in general.",
+    "correct_answer": true,
+    "hint": "Consider their space complexity expressions.",
+    "explanation": "BFS stores all nodes at the current and previous depths, leading to space complexity O(b^d), whereas DFS stores only a single path and its siblings, often resulting in significantly lower memory use. ",
+    "category": "Search",
+    "difficulty": "medium"
+    },
+    {
+    "id": 131,
+    "type": "true-false",
+    "question": "In ITCS 3153, decision trees can only be constructed using exhaustive search over all possible trees.",
+    "correct_answer": false,
+    "hint": "Look at the mention of a greedy algorithm for tree induction.",
+    "explanation": "The slides specify that decision trees can be learned using a greedy algorithm rather than exhaustive search, making induction practical for real datasets. ",
+    "category": "Machine Learning",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 132,
+    "type": "true-false",
+    "question": "In ITCS 3153, the discount factor in an MDP is always set to zero.",
+    "correct_answer": false,
+    "hint": "Consider the role of discounting future rewards.",
+    "explanation": "Setting the discount factor to zero would ignore all future rewards, which is not the general case; the notes include discounting as a key component of MDPs. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 133,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what does the notation Qs,a denote?",
+    "correct_answer": "The value of taking action a in state s and then acting optimally",
+    "keywords": ["Qs,a", "state-action value", "Q-value"
+    ],
+    "hint": "It is a state-action value.",
+    "explanation": "Qs,a is defined as the expected utility starting in state s, taking action a, and then following an optimal policy thereafter. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 134,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what heuristic property is important for Greedy Best-First Search to perform well even though it lacks optimality guarantees?",
+    "correct_answer": "Heuristics that correlate well with true distance to the goal",
+    "keywords": ["correlate", "distance", "heuristic", "Greedy"
+    ],
+    "hint": "Think about how the heuristic guides node selection.",
+    "explanation": "Although Greedy Best-First Search lacks optimality guarantees, it performs well when the heuristic h(n) is informative and correlates with actual distances to the goal, guiding the search efficiently. ",
+    "category": "Search",
+    "difficulty": "hard"
+    },
+    {
+    "id": 135,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what does \"policy evaluation\" compute during policy iteration?",
+    "correct_answer": "The utilities (values) of states under a fixed policy",
+    "keywords": ["policy evaluation", "utilities", "values", "fixed policy"
+    ],
+    "hint": "It does not change the policy, only computes values.",
+    "explanation": "Policy evaluation computes the expected utilities of states assuming the agent follows the current policy, without modifying the policy itself. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 136,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the main role of the frontier in search algorithms like BFS and DFS?",
+    "correct_answer": "To store the set of nodes that have been generated but not yet expanded",
+    "keywords": ["frontier", "generated", "not expanded"
+    ],
+    "hint": "It is the boundary between explored and unexplored nodes.",
+    "explanation": "The frontier represents the collection of nodes that are candidates for expansion, marking the boundary between explored and unexplored parts of the search tree. ",
+    "category": "Search",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 137,
+    "type": "explain",
+    "question": "Explain why information gain is a suitable criterion for attribute selection in decision tree learning in ITCS 3153.",
+    "keywords": ["information gain", "entropy", "attribute selection", "purity"
+    ],
+    "sample_answer": "Information gain measures how much an attribute reduces uncertainty about the class by comparing the entropy before and after splitting on that attribute. Attributes with higher information gain create purer child nodes with more homogeneous class labels, which generally leads to simpler trees and better generalization, making it a natural criterion for attribute selection.",
+    "hint": "Relate entropy reduction to improved classification purity.",
+    "explanation": "The decision tree module defines information gain in terms of entropy reduction and uses it as the guiding metric for choosing splits that best separate the classes. ",
+    "category": "Machine Learning",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 138,
+    "type": "explain",
+    "question": "Explain how probabilistic inference in a Bayes network can answer queries about airport delays in the \"airport on time\" example mentioned in ITCS 3153.",
+    "keywords": ["airport", "on time", "Bayes net", "probabilistic inference"
+    ],
+    "sample_answer": "In the airport example, variables might represent conditions like weather, maintenance, and traffic, and the query variable could be whether a flight is on time. A Bayes network encodes the dependencies among these variables. Probabilistic inference computes P(on time | evidence) by combining the relevant conditional probabilities and summing over hidden variables, yielding the probability that the flight is on time given observed evidence.",
+    "hint": "Connect the query variable to evidence and the network structure.",
+    "explanation": "The probabilistic inference slides mention an example query about airport on-time performance and describe computing such probabilities by summing appropriate entries from the joint distribution encoded by the Bayes net. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 139,
+    "type": "explain",
+    "question": "Explain how the concept of a \"frontier\" differs between BFS and DFS, as described in ITCS 3153.",
+    "keywords": ["frontier", "queue", "stack", "BFS", "DFS"
+    ],
+    "sample_answer": "In BFS, the frontier is implemented as a FIFO queue, so nodes are expanded in the order they were generated, resulting in level-by-level exploration. In DFS, the frontier is a LIFO stack, so the most recently generated nodes are expanded first, causing the search to follow a single path deep into the tree before backtracking.",
+    "hint": "Mention both FIFO and LIFO behavior.",
+    "explanation": "The uninformed search module explicitly describes BFS using a FIFO queue and DFS using a LIFO stack for the frontier, which leads to very different exploration patterns. ",
+    "category": "Search",
+    "difficulty": "easy"
+    },
+    {
+    "id": 140,
+    "type": "explain",
+    "question": "Explain how the Bellman equations characterize optimal values in an MDP, based on ITCS 3153.",
+    "keywords": ["Bellman", "optimal values", "recursion", "max over actions"
+    ],
+    "sample_answer": "The Bellman optimality equations express the value of each state as the maximum, over all actions, of the expected immediate reward plus the discounted value of successor states. This recursive relationship ties the values of states together and, when solved, yields the unique optimal value function that corresponds to the best possible long-term return from each state.",
+    "hint": "Describe how values are defined recursively in terms of successors.",
+    "explanation": "The MDP module states that the Bellman equations characterize the optimal values, and value iteration computes these values by repeatedly applying the Bellman backups. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    },
+    {
+    "id": 141,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following is a reason to prefer policy iteration over value iteration in some cases?",
+    "options": [
+    "Policy iteration never requires solving linear equations",
+    "Policy iteration can converge faster under some conditions",
+    "Value iteration is always more memory efficient",
+    "Policy iteration does not require a discount factor"
+    ],
+    "correct_option_index": 1,
+    "hint": "Check the remark about convergence speed.",
+    "explanation": "The slides mention that policy iteration can converge much faster than value iteration under some conditions, even though both methods are guaranteed to find an optimal policy. ",
+    "category": "MDP",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 142,
+    "type": "multiple-choice",
+    "question": "Which module in ITCS 3153 focuses specifically on basic concepts of machine learning such as decision trees?",
+    "options": [
+    "Module 3 - Uninformed Search",
+    "Module 4 - Informed Search",
+    "Module 8 - Machine Learning",
+    "Module 9 - MDP"
+    ],
+    "correct_option_index": 2,
+    "hint": "Look for the module labeled \"Machine Learning\".",
+    "explanation": "Module 8 is titled Machine Learning and covers basics like classification with decision trees and types of learning paradigms. ",
+    "category": "Machine Learning",
+    "difficulty": "easy"
+    }
+    ,
+    {
+    "id": 143,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following does NOT belong to the definition of a CSP?",
+    "options": [
+    "Variables",
+    "Domains",
+    "Constraints",
+    "Rewards"
+    ],
+    "correct_option_index": 3,
+    "hint": "Think about which item comes from MDPs instead.",
+    "explanation": "Rewards are part of MDPs and reinforcement learning, while CSPs are defined by variables, domains, and constraints. ",
+    "category": "CSP",
+    "difficulty": "easy"
+    }
+    ,
+    {
+    "id": 144,
+    "type": "multiple-choice",
+    "question": "In ITCS 3153, which of the following is an example of a query variable in probabilistic inference?",
+    "options": [
+    "Utility of a state",
+    "Whether an alarm sounds",
+    "Value of an action",
+    "Heuristic estimate of node cost"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think about the alarm domain example.",
+    "explanation": "In the alarm domain Bayes net, variables such as whether the alarm sounds can serve as query variables whose probabilities are computed given evidence. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "easy"
+    },
+    {
+    "id": 145,
+    "type": "true-false",
+    "question": "In ITCS 3153, an optimal policy is defined as a mapping from states to actions that maximizes expected utility.",
+    "correct_answer": true,
+    "hint": "Recall the definition of policy and optimal policy.",
+    "explanation": "The MDP notes define a policy as a choice of action for each state and an optimal policy as one that maximizes the expected sum of discounted rewards. ",
+    "category": "MDP",
+    "difficulty": "medium"
+    },
+    {
+    "id": 146,
+    "type": "true-false",
+    "question": "In ITCS 3153, the main purpose of using heuristics in A\\* search is to increase the branching factor of the search tree.",
+    "correct_answer": false,
+    "hint": "Consider whether heuristics reduce or increase search effort.",
+    "explanation": "Heuristics in A\\* are used to guide search toward promising nodes and reduce the number of nodes expanded, not to increase the branching factor. ",
+    "category": "Search",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 147,
+    "type": "true-false",
+    "question": "In ITCS 3153, Bayes networks are used solely for representing deterministic relationships between variables.",
+    "correct_answer": false,
+    "hint": "Think about probabilistic rather than deterministic modeling.",
+    "explanation": "Bayes networks are probabilistic graphical models that represent uncertain dependencies between variables, not purely deterministic relationships. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 148,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is a key difference between Greedy Best-First Search and A\\* search?",
+    "correct_answer": "Greedy uses only h(n) while A\\* uses g(n) + h(n)",
+    "keywords": ["Greedy", "A*", "h(n)", "g(n) + h(n)"
+    ],
+    "hint": "Compare their evaluation functions.",
+    "explanation": "The informed search slides state that Greedy orders nodes using only the heuristic h(n), while A\\* uses the combined evaluation f(n) = g(n) + h(n). ",
+    "category": "Search",
+    "difficulty": "medium"
+    }
+    ,
+    {
+    "id": 149,
+    "type": "short-answer",
+    "question": "In ITCS 3153, what is the main challenge that leads to the need for more efficient inference methods than enumeration in probabilistic models?",
+    "correct_answer": "The exponential size of full joint distributions for many variables",
+    "keywords": ["exponential", "full joint", "inference", "efficient"
+    ],
+    "hint": "Consider how inference cost scales with the number of variables.",
+    "explanation": "The slides argue that enumeration over a full joint distribution is expensive because the table size grows exponentially with the number of variables, motivating more efficient methods like Bayes net inference. ",
+    "category": "Probabilistic Reasoning",
+    "difficulty": "hard"
+    }
+    ,
+    {
+    "id": 150,
+    "type": "explain",
+    "question": "Explain how machine learning, MDPs, and reinforcement learning fit together conceptually in ITCS 3153’s Introduction to AI.",
+    "keywords": ["machine learning", "MDP", "reinforcement learning", "decision making"
+    ],
+    "sample_answer": "Machine learning provides algorithms for learning from data, including supervised methods like decision trees and unsupervised methods for discovering structure. MDPs formalize sequential decision-making problems under uncertainty with states, actions, transition models, rewards, and discounting, defining what it means for a policy to be optimal. Reinforcement learning combines these ideas by treating interaction with an MDP-like environment as data and using learning algorithms to approximate the optimal policy that maximizes long-term rewards.",
+    "hint": "Connect learning from data, optimal decision-making, and reward-based learning.",
+    "explanation": "ITCS 3153 presents machine learning as a core AI technique, MDPs as a framework for sequential decisions with rewards, and reinforcement learning as learning to act optimally in such MDP environments from reward feedback. ",
+    "category": "Integrated Concepts",
+    "difficulty": "hard"
+    }
+]

@@ -1,0 +1,2197 @@
+[
+    {
+        "id": 1,
+        "type": "multiple-choice",
+        "question": "In the context of Machine Learning types, which of the following best describes Supervised Learning?",
+        "options": [
+            "Given training data without desired outputs",
+            "Given training data plus a few desired outputs",
+            "Given training data plus desired outputs (labels)",
+            "Learning based solely on rewards from a sequence of actions"
+        ],
+        "correct_option_index": 2,
+        "hint": "Think about the presence of 'labels' or 'answers' in the data.",
+        "explanation": "According to the slides, supervised (inductive) learning involves being given training data along with the desired outputs (labels).",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 2,
+        "type": "short-answer",
+        "question": "In a Decision Tree, what mathematical concept is used to measure the impurity or disorder of a group of examples?",
+        "correct_answer": "Entropy",
+        "keywords": [
+            "Entropy",
+            "entropy"
+        ],
+        "hint": "Information Gain relies on reducing this value.",
+        "explanation": "We choose attributes that split examples into groups with the lowest entropy.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 3,
+        "type": "explain",
+        "question": "Explain the formula for Information Gain in the context of constructing a Decision Tree.",
+        "keywords": [
+            "entropy",
+            "node",
+            "weighted average",
+            "children",
+            "minus",
+            "reduction"
+        ],
+        "sample_answer": "The information gain of a node is the entropy of that node minus the weighted average entropy of its children.",
+        "hint": "It involves the difference between the current entropy and the resulting entropy after a split.",
+        "explanation": "Information Gain calculates the reduction in entropy achieved by splitting the data on a specific attribute. It is expressed as: Entropy(parent) - Weighted_Average(Entropy(children)).",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 4,
+        "type": "multiple-choice",
+        "question": "Which algorithm is used to construct a decision tree by selecting the attribute that provides the highest Information Gain?",
+        "options": [
+            "Breadth-First Search",
+            "Value Iteration",
+            "Greedy Algorithm",
+            "A* Search"
+        ],
+        "correct_option_index": 2,
+        "hint": "The algorithm makes the locally optimal choice at each step.",
+        "explanation": "The slides state: 'We will use a greedy algorithm to construct a decision tree which is usually very accurate and usually very small.'",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 5,
+        "type": "true-false",
+        "question": "In Unsupervised Learning, the agent is provided with training data that includes the desired outputs (labels).",
+        "correct_answer": false,
+        "hint": "Review the definition of 'Unsupervised'.",
+        "explanation": "Unsupervised learning is given training data *without* desired outputs.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 6,
+        "type": "multiple-choice",
+        "question": "What are the components that define a Markov Decision Process (MDP)?",
+        "options": [
+            "Variables, Domains, and Constraints",
+            "Set of states S, Start state s0, Set of actions A, Transitions P, Rewards R",
+            "Training data, Labels, and a Decision Tree",
+            "Heuristic function h(n) and Path cost g(n)"
+        ],
+        "correct_option_index": 1,
+        "hint": "MDPs model sequential decision making with transitions and rewards.",
+        "explanation": "An MDP is defined by a set of states (S), a start state (s0), a set of actions (A), transition probabilities (P or T), and a reward function (R).",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 7,
+        "type": "short-answer",
+        "question": "In an MDP, what term describes a choice of action for each state, denoted by $\\pi$?",
+        "correct_answer": "Policy",
+        "keywords": [
+            "Policy",
+            "policy"
+        ],
+        "hint": "It tells the agent what to do in any given state.",
+        "explanation": "A Policy is defined as the choice of action for each state.",
+        "category": "MDP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 8,
+        "type": "explain",
+        "question": "Write the Bellman Equation for the optimal value of a state, $V^*(s)$.",
+        "keywords": [
+            "max",
+            "sum",
+            "transition",
+            "reward",
+            "discount",
+            "gamma",
+            "V*(s')"
+        ],
+        "sample_answer": "V*(s) = max_a sum_{s'} T(s,a,s') [R(s,a,s') + gamma * V*(s')]",
+        "hint": "It involves maximizing over actions and summing over next states.",
+        "explanation": "The equation is $V^*(s) = \\max_{a} \\sum_{s'} T(s,a,s') [R(s,a,s') + \\gamma V^*(s')]$. It represents the expected utility of acting optimally from state s.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 9,
+        "type": "multiple-choice",
+        "question": "In the Racing Car MDP example, what is the reward for the state 'Overheated'?",
+        "options": [
+            "+1",
+            "+2",
+            "-10",
+            "0"
+        ],
+        "correct_option_index": 2,
+        "hint": "This is a negative outcome in the example.",
+        "explanation": "According to the Racing Car example slide, the reward for the Overheated state (or transitioning into it/crashing) is -10.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 10,
+        "type": "true-false",
+        "question": "In Value Iteration, $V_0(s)$ is typically initialized to infinity.",
+        "correct_answer": false,
+        "hint": "Think about the expected reward sum when no time steps are left.",
+        "explanation": "Value Iteration starts with $V_0(s) = 0$, as no time steps left means an expected reward sum of zero.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 11,
+        "type": "explain",
+        "question": "Describe the difference between $V^*(s)$ and $Q^*(s,a)$.",
+        "keywords": [
+            "state",
+            "state-action",
+            "action",
+            "utility",
+            "optimal"
+        ],
+        "sample_answer": "V*(s) is the utility of a state assuming optimal action, while Q*(s,a) is the utility of taking a specific action a from state s and then acting optimally thereafter.",
+        "hint": "One value is for the state itself, the other includes the first action taken.",
+        "explanation": "$V^*(s)$ is the expected utility starting in s and acting optimally. $Q^*(s,a)$ is the expected utility starting out having taken action a from state s and thereafter acting optimally.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 12,
+        "type": "multiple-choice",
+        "question": "Which of the following describes the 'Policy Improvement' step in Policy Iteration?",
+        "options": [
+            "Calculate utilities for a fixed policy until convergence",
+            "Update the policy using one-step look-ahead with converged utilities",
+            "Initialize all V(s) to 0",
+            "Expand the shallowest node first"
+        ],
+        "correct_option_index": 1,
+        "hint": "This step changes the policy to a better one based on current values.",
+        "explanation": "Policy Improvement involves updating the policy using one-step look-ahead with the resulting converged utilities from the policy evaluation step.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 13,
+        "type": "short-answer",
+        "question": "What parameter $\\gamma$ is used in MDPs to handle infinite horizons and prefer immediate rewards?",
+        "correct_answer": "Discount factor",
+        "keywords": [
+            "Discount",
+            "discount factor",
+            "gamma"
+        ],
+        "hint": "It is a value between 0 and 1 applied to future rewards.",
+        "explanation": "The discount factor ($\\gamma$) determines the present value of future rewards.",
+        "category": "MDP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 14,
+        "type": "multiple-choice",
+        "question": "What is the time complexity of Breadth-First Search (BFS) if the branching factor is $b$ and the shortest path is $d$?",
+        "options": [
+            "$O(b^m)$",
+            "$O(bd)$",
+            "$O(b^d)$",
+            "$O(d^b)$"
+        ],
+        "correct_option_index": 2,
+        "hint": "BFS expands essentially all nodes level by level up to depth d.",
+        "explanation": "The time complexity of BFS is $O(b^d)$ because in the worst case, it generates all nodes up to depth d.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 15,
+        "type": "multiple-choice",
+        "question": "What is the space complexity of Depth-First Search (DFS) given branching factor $b$ and maximum depth $m$?",
+        "options": [
+            "$O(b^m)$",
+            "$O(bm)$",
+            "$O(b^d)$",
+            "$O(m^b)$"
+        ],
+        "correct_option_index": 1,
+        "hint": "DFS only stores the current path and siblings on the path.",
+        "explanation": "DFS has a linear space complexity of $O(bm)$ relative to the maximum depth.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 16,
+        "type": "explain",
+        "question": "Why is the space complexity of BFS considered a major disadvantage compared to DFS?",
+        "keywords": [
+            "exponential",
+            "memory",
+            "frontier",
+            "store",
+            "O(b^d)"
+        ],
+        "sample_answer": "BFS has exponential space complexity O(b^d) because it must store all nodes at the current level in the frontier, which grows rapidly.",
+        "hint": "Think about how many nodes are in the queue at the deepest level.",
+        "explanation": "BFS requires storing $O(b^d)$ nodes in memory (the frontier), which becomes unmanageable for large problems, whereas DFS only requires $O(bm)$.",
+        "category": "Uninformed Search",
+        "difficulty": "hard"
+    },
+    {
+        "id": 17,
+        "type": "short-answer",
+        "question": "In A* Search, what is the formula for the evaluation function $f(n)$?",
+        "correct_answer": "g(n) + h(n)",
+        "keywords": [
+            "g(n) + h(n)",
+            "g(n)+h(n)",
+            "h(n) + g(n)"
+        ],
+        "hint": "It combines path cost and heuristic.",
+        "explanation": "$A^*$ search orders nodes by the sum of the actual distance from the start, $g(n)$, and the estimated distance to the goal, $h(n)$.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 18,
+        "type": "true-false",
+        "question": "Greedy Best-First Search is guaranteed to find the optimal solution.",
+        "correct_answer": false,
+        "hint": "Does looking at the 'closest' node always lead to the shortest total path?",
+        "explanation": "Greedy BFS makes decisions based solely on $h(n)$ (heuristic), which can lead to suboptimal paths or getting stuck in loops/dead ends; it is not complete or optimal.",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 19,
+        "type": "multiple-choice",
+        "question": "Which data structure is used for the frontier in Breadth-First Search?",
+        "options": [
+            "LIFO Stack",
+            "FIFO Queue",
+            "Priority Queue",
+            "Tree"
+        ],
+        "correct_option_index": 1,
+        "hint": "First-In, First-Out.",
+        "explanation": "BFS uses a First-In First-Out (FIFO) queue for the frontier, removing from the front and adding to the back.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 20,
+        "type": "explain",
+        "question": "Define the relationship between Greedy Best-First Search and Uniform-Cost Search in terms of their cost functions.",
+        "keywords": [
+            "Greedy",
+            "Uniform-Cost",
+            "h(n)",
+            "g(n)",
+            "heuristic",
+            "path cost"
+        ],
+        "sample_answer": "Greedy Best-First Search minimizes h(n) (estimated distance to goal), while Uniform-Cost Search minimizes g(n) (actual distance from start).",
+        "hint": "One looks forward to the goal, the other looks backward at the cost accumulated.",
+        "explanation": "Greedy orders by goal proximity (forward cost $h(n)$), while Uniform-cost search orders by path cost (backward cost $g(n)$).",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 21,
+        "type": "multiple-choice",
+        "question": "In Constraint Satisfaction Problems (CSP), what is a 'solution' defined as?",
+        "options": [
+            "Finding the shortest path to a goal state",
+            "An assignment satisfying all constraints",
+            "Calculating the maximum probability of a variable",
+            "Minimizing the entropy of variables"
+        ],
+        "correct_option_index": 1,
+        "hint": "It involves assigning values from domains to variables.",
+        "explanation": "A solution in CSP is an assignment of values to variables that satisfies all defined constraints (e.g., adjacent regions must have different colors).",
+        "category": "CSP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 22,
+        "type": "short-answer",
+        "question": "In Bayes' Rule, the formula $P(cause|effect)$ is calculated as $(P(effect|cause) * P(cause))$ divided by what?",
+        "correct_answer": "P(effect)",
+        "keywords": [
+            "P(effect)",
+            "Probability of effect"
+        ],
+        "hint": "The denominator serves as a normalizing constant.",
+        "explanation": "Bayes' Rule states: $P(cause|effect) = \\frac{P(effect|cause) P(cause)}{P(effect)}$.",
+        "category": "Probability",
+        "difficulty": "medium"
+    },
+    {
+        "id": 23,
+        "type": "true-false",
+        "question": "If two variables $a$ and $b$ are absolutely independent, then $P(a \\wedge b) = P(a) + P(b)$.",
+        "correct_answer": false,
+        "hint": "Think about the product rule for independent events.",
+        "explanation": "If $a$ and $b$ are absolutely independent, $P(a \\wedge b) = P(a)P(b)$, not the sum.",
+        "category": "Probability",
+        "difficulty": "medium"
+    },
+    {
+        "id": 24,
+        "type": "explain",
+        "question": "Why are Bayes Nets preferred over full joint distribution tables for large problems?",
+        "keywords": [
+            "compact",
+            "efficient",
+            "size",
+            "expensive",
+            "inference"
+        ],
+        "sample_answer": "Bayes Nets provide a more compact representation of distributions and allow for more efficient inference methods compared to the exponentially large joint distribution tables.",
+        "hint": "Consider the space required to store a table for many variables.",
+        "explanation": "Full joint distribution tables get very large with many variables, making inference expensive. Bayes Nets encode distributions compactly as products of conditional distributions.",
+        "category": "Bayes Nets",
+        "difficulty": "medium"
+    },
+    {
+        "id": 25,
+        "type": "multiple-choice",
+        "question": "What is the global semantic definition of a Joint Distribution $P(X_1, ..., X_n)$ in a Bayes Net?",
+        "options": [
+            "$\\sum_{i} P(X_i)$",
+            "$\\prod_{i} P(X_i | Parents(X_i))$",
+            "$\\prod_{i} P(X_i)$",
+            "$\\sum_{i} P(X_i | Parents(X_i))$"
+        ],
+        "correct_option_index": 1,
+        "hint": "It involves the product of each node conditioned on its parents.",
+        "explanation": "Bayes nets encode joint distributions as the product of conditional distributions for each variable given its parents: $P(X_1,..,X_n) = \\prod_i P(X_i | Parents(X_i))$.",
+        "category": "Bayes Nets",
+        "difficulty": "hard"
+    },
+    {
+        "id": 26,
+        "type": "short-answer",
+        "question": "What search strategy does DFS use regarding the frontier?",
+        "correct_answer": "LIFO",
+        "keywords": [
+            "LIFO",
+            "Last-In First-Out",
+            "Stack"
+        ],
+        "hint": "It behaves like a stack.",
+        "explanation": "DFS uses a last-in first-out (LIFO) queue (a stack) for the frontier.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 27,
+        "type": "explain",
+        "question": "In the context of RL/MDP, explain what a 'q-state' is.",
+        "keywords": [
+            "state",
+            "action",
+            "pair",
+            "s,a"
+        ],
+        "sample_answer": "A q-state is the state of the agent after having selected an action 'a' from state 's', but before the outcome (transition to s') has occurred.",
+        "hint": "It is denoted as (s, a).",
+        "explanation": "A q-state is represented by the pair $(s, a)$, indicating the agent is in state $s$ and has chosen action $a$.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 28,
+        "type": "true-false",
+        "question": "Reinforcement Learning relies on training data that provides the exact desired output for every input.",
+        "correct_answer": false,
+        "hint": "Does the agent get the 'answer' or just a 'score'?",
+        "explanation": "Reinforcement learning learns from rewards (or penalties) resulting from a sequence of actions, not from labeled training data.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 29,
+        "type": "multiple-choice",
+        "question": "In the decision tree example about playing tennis, which of the following is an attribute?",
+        "options": [
+            "Play Tennis?",
+            "Outlook",
+            "Yes",
+            "No"
+        ],
+        "correct_option_index": 1,
+        "hint": "It is a feature used to split the data.",
+        "explanation": "Outlook, Humidity, and Wind are attributes. 'Play Tennis?' is the classification/label. 'Yes' and 'No' are values.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 30,
+        "type": "explain",
+        "question": "How do you calculate the conditional probability $P(a \\wedge b | z)$ if $a$ and $b$ are conditionally independent given $z$?",
+        "keywords": [
+            "product",
+            "multiply",
+            "P(a|z)",
+            "P(b|z)"
+        ],
+        "sample_answer": "P(a \u2227 b | z) = P(a|z) * P(b|z)",
+        "hint": "It looks like the absolute independence rule, but conditioned on z.",
+        "explanation": "Conditional independence allows us to decompose the joint conditional probability into the product of individual conditional probabilities: $P(a \\wedge b|z) = P(a|z) P(b|z)$.",
+        "category": "Probability",
+        "difficulty": "hard"
+    },
+    {
+        "id": 31,
+        "type": "short-answer",
+        "question": "In the Racing Car MDP, what is the reward for the action 'Fast' if the car stays in 'Cool' or 'Warm' (and doesn't crash)?",
+        "correct_answer": "+2",
+        "keywords": [
+            "+2",
+            "2"
+        ],
+        "hint": "Going faster gets double the reward of going slow (+1).",
+        "explanation": "According to the Racing Car example slide, 'Going faster gets double reward', so if Slow is +1, Fast is +2.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 32,
+        "type": "explain",
+        "question": "What is the relationship between the optimal policy $\\pi^*(s)$ and the optimal Q-values $Q^*(s,a)$?",
+        "keywords": [
+            "argmax",
+            "maximum",
+            "action",
+            "maximize"
+        ],
+        "sample_answer": "The optimal policy pi*(s) chooses the action 'a' that maximizes the Q-value Q*(s,a).",
+        "hint": "The policy picks the best action.",
+        "explanation": "$\\pi^*(s) = \\text{argmax}_a Q^*(s,a)$. The optimal policy selects the action that yields the highest expected utility.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 33,
+        "type": "multiple-choice",
+        "question": "Which Machine Learning type is characterized by being given 'training data + a few desired outputs'?",
+        "options": [
+            "Supervised learning",
+            "Unsupervised learning",
+            "Semi-supervised learning",
+            "Reinforcement learning"
+        ],
+        "correct_option_index": 2,
+        "hint": "It's a mix of supervised and unsupervised.",
+        "explanation": "Semi-supervised learning is defined in the slides as being given training data + a few desired outputs.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 34,
+        "type": "true-false",
+        "question": "A* Search uses only the actual distance from the start $g(n)$ to order nodes.",
+        "correct_answer": false,
+        "hint": "That would be Uniform Cost Search.",
+        "explanation": "A* uses $f(n) = g(n) + h(n)$, combining actual distance and estimated distance to goal.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 35,
+        "type": "explain",
+        "question": "In the context of a Decision Tree, what is the purpose of 'Entropy'?",
+        "keywords": [
+            "impurity",
+            "measure",
+            "homogeneity",
+            "randomness"
+        ],
+        "sample_answer": "Entropy is a measure of the impurity or randomness of a set of examples. We aim to minimize entropy to create pure groups.",
+        "hint": "A group with all same labels has low entropy.",
+        "explanation": "Entropy quantifies the uncertainty in the data. The decision tree algorithm seeks to minimize entropy (maximize information gain) to classify examples accurately.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 36,
+        "type": "short-answer",
+        "question": "What is the time complexity of DFS if $m$ is the maximum depth?",
+        "correct_answer": "O(b^m)",
+        "keywords": [
+            "O(b^m)",
+            "O(b^{m})"
+        ],
+        "hint": "It is exponential relative to the maximum depth.",
+        "explanation": "DFS allows going down the longest path $m$, leading to a time complexity of $O(b^m)$.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 37,
+        "type": "multiple-choice",
+        "question": "In MDPs, what does the transition function $T(s,a,s')$ represent?",
+        "options": [
+            "The reward received for action a",
+            "The probability of reaching state s' from state s via action a",
+            "The utility of being in state s",
+            "The discount factor applied to s'"
+        ],
+        "correct_option_index": 1,
+        "hint": "It's about movement between states.",
+        "explanation": "$P(s'|s,a)$ or $T(s,a,s')$ represents the probability of transitioning to state s' given the agent is in state s and takes action a.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 38,
+        "type": "explain",
+        "question": "Explain the concept of 'Value Iteration'.",
+        "keywords": [
+            "recursive",
+            "update",
+            "convergence",
+            "bellman",
+            "fixed point"
+        ],
+        "sample_answer": "Value Iteration is an algorithm that computes the optimal values of states by iteratively applying the Bellman update equation until the values converge.",
+        "hint": "It starts with zero values and loops.",
+        "explanation": "It starts with $V_0(s)=0$ and repeatedly applies the Bellman update: $V_{k+1}(s) \\leftarrow \\max_a \\sum_{s'} T(s,a,s')[R(s,a,s') + \\gamma V_k(s')]$ until convergence.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 39,
+        "type": "true-false",
+        "question": "Policy Iteration is guaranteed to converge to the optimal policy.",
+        "correct_answer": true,
+        "hint": "The slides explicitly state this.",
+        "explanation": "The slides state: 'It's still optimal!' and can converge faster than value iteration under some conditions.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 40,
+        "type": "multiple-choice",
+        "question": "In the Map Coloring CSP example, what constitutes a 'Constraint'?",
+        "options": [
+            "The list of regions (WA, NT, etc.)",
+            "The set of colors {red, green, blue}",
+            "Adjacent regions must have different colors",
+            "Assigning Red to WA"
+        ],
+        "correct_option_index": 2,
+        "hint": "It restricts allowable combinations.",
+        "explanation": "Constraints specify allowable combinations of values. For map coloring, the constraint is that adjacent regions cannot share the same color (e.g., $WA \\neq NT$).",
+        "category": "CSP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 41,
+        "type": "explain",
+        "question": "Write the Bellman Equation for the optimal Q-value, $Q^*(s,a)$.",
+        "keywords": [
+            "sum",
+            "transition",
+            "reward",
+            "discount",
+            "gamma",
+            "V*(s')",
+            "T(s,a,s')"
+        ],
+        "sample_answer": "Q*(s,a) = sum_{s'} T(s,a,s') [R(s,a,s') + gamma * V*(s')]",
+        "hint": "It sums over the possible next states s' derived from taking action a.",
+        "explanation": "The equation is $Q^*(s,a) = \\sum_{s'} T(s,a,s') [R(s,a,s') + \\gamma V^*(s')]$. It represents the expected utility of taking action 'a' in state 's' and acting optimally thereafter.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 42,
+        "type": "multiple-choice",
+        "question": "Which search strategy expands the deepest node in the current frontier first?",
+        "options": [
+            "Breadth-First Search (BFS)",
+            "Depth-First Search (DFS)",
+            "Uniform-Cost Search",
+            "A* Search"
+        ],
+        "correct_option_index": 1,
+        "hint": "Think about diving deep into the tree.",
+        "explanation": "Depth-First Search (DFS) employs a strategy that expands the deepest node in the frontier first.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 43,
+        "type": "short-answer",
+        "question": "In the context of Decision Trees, we select the attribute that splits examples into groups with the lowest ______.",
+        "correct_answer": "entropy",
+        "keywords": [
+            "entropy",
+            "Entropy"
+        ],
+        "hint": "A measure of disorder or impurity.",
+        "explanation": "To construct an efficient decision tree, we choose attributes that result in the lowest entropy (highest purity) in the child groups.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 44,
+        "type": "explain",
+        "question": "Explain the step of 'Policy Evaluation' within the Policy Iteration algorithm.",
+        "keywords": [
+            "calculate",
+            "utilities",
+            "fixed",
+            "policy",
+            "convergence"
+        ],
+        "sample_answer": "Policy evaluation involves calculating the utility values for states based on a specific, fixed policy until those values converge.",
+        "hint": "You are assessing how good the current policy is.",
+        "explanation": "Policy Evaluation calculates utilities for a some fixed policy (not necessarily the optimal one) until convergence.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 45,
+        "type": "multiple-choice",
+        "question": "What is the formula for the evaluation function $f(n)$ in Greedy Best-First Search?",
+        "options": [
+            "$f(n) = g(n)$",
+            "$f(n) = h(n)$",
+            "$f(n) = g(n) + h(n)$",
+            "$f(n) = g(n) * h(n)$"
+        ],
+        "correct_option_index": 1,
+        "hint": "It only cares about the estimated distance to the goal.",
+        "explanation": "Greedy Best-First Search orders nodes strictly by goal proximity, so $f(n) = h(n)$ (the heuristic).",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 46,
+        "type": "true-false",
+        "question": "In a Bayes Net, the global semantics define the joint distribution as the sum of conditional probabilities.",
+        "correct_answer": false,
+        "hint": "Is it a sum or a product?",
+        "explanation": "Bayes nets encode joint distributions as the *product* (not sum) of conditional distributions: $P(X_1,..,X_n) = \\Pi_i P(X_i | Parents(X_i))$.",
+        "category": "Bayes Nets",
+        "difficulty": "medium"
+    },
+    {
+        "id": 47,
+        "type": "short-answer",
+        "question": "What does the notation $P(a \\wedge b)$ represent in probability theory?",
+        "correct_answer": "Joint probability",
+        "keywords": [
+            "Joint",
+            "joint probability",
+            "intersection"
+        ],
+        "hint": "The probability of both A and B happening.",
+        "explanation": "$P(a \\wedge b)$ represents the joint probability of events $a$ and $b$ occurring together.",
+        "category": "Probability",
+        "difficulty": "easy"
+    },
+    {
+        "id": 48,
+        "type": "explain",
+        "question": "Compare the space complexity of BFS and DFS. Which is more memory efficient and why?",
+        "keywords": [
+            "DFS",
+            "BFS",
+            "linear",
+            "exponential",
+            "frontier"
+        ],
+        "sample_answer": "DFS is more memory efficient with a space complexity of O(bm), whereas BFS has an exponential space complexity of O(b^d) because BFS stores all nodes at the current depth.",
+        "hint": "Think about the shape of the frontier: deep vs. wide.",
+        "explanation": "BFS has space complexity $O(b^d)$, which grows exponentially. DFS has space complexity $O(bm)$, which is linear with respect to the maximum depth, making DFS much more memory efficient.",
+        "category": "Uninformed Search",
+        "difficulty": "hard"
+    },
+    {
+        "id": 49,
+        "type": "multiple-choice",
+        "question": "In the Racing Car MDP, what are the available actions?",
+        "options": [
+            "Cool, Warm",
+            "Slow, Fast",
+            "Stop, Go",
+            "Left, Right"
+        ],
+        "correct_option_index": 1,
+        "hint": "One is cautious, the other is risky.",
+        "explanation": "The two actions available to the robot car are 'Slow' and 'Fast'.",
+        "category": "MDP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 50,
+        "type": "true-false",
+        "question": "Uniform-cost search orders nodes by the path cost $g(n)$, which represents the estimated distance to the goal.",
+        "correct_answer": false,
+        "hint": "Check the definition of g(n).",
+        "explanation": "Uniform-cost search orders by $g(n)$, but $g(n)$ is the *actual distance from the start*, not the estimated distance to the goal ($h(n)$).",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 51,
+        "type": "explain",
+        "question": "How is the 'Information Gain' of a node calculated in a Decision Tree?",
+        "keywords": [
+            "entropy",
+            "parent",
+            "children",
+            "weighted average",
+            "minus"
+        ],
+        "sample_answer": "It is the entropy of the parent node minus the weighted average entropy of its child nodes.",
+        "hint": "Start with the node's entropy and subtract the resulting entropy after the split.",
+        "explanation": "Information Gain = Entropy(node) - Weighted_Average(Entropy(children)). It measures the reduction in entropy achieved by splitting.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 52,
+        "type": "multiple-choice",
+        "question": "Which of the following represents the recursive definition of the optimal value $V^*(s)$ in an MDP?",
+        "options": [
+            "$V^*(s) = \\max_a Q^*(s,a)$",
+            "$V^*(s) = \\sum_a Q^*(s,a)$",
+            "$V^*(s) = g(s) + h(s)$",
+            "$V^*(s) = P(s) * U(s)$"
+        ],
+        "correct_option_index": 0,
+        "hint": "The value of a state is the best possible utility you can get from it.",
+        "explanation": "$V^*(s) = \\max_a Q^*(s,a)$. The value of a state is the expected utility under the optimal action.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 53,
+        "type": "short-answer",
+        "question": "In the 'Play Tennis' decision tree example, what are the possible values for the 'Outlook' attribute?",
+        "correct_answer": "Sunny, Overcast, Rain",
+        "keywords": [
+            "Sunny",
+            "Overcast",
+            "Rain"
+        ],
+        "hint": "Three weather conditions mentioned in the slides.",
+        "explanation": "The slides list the branches for Outlook as Sunny, Overcast, and Rain.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 54,
+        "type": "true-false",
+        "question": "Reinforcement Learning involves an agent receiving rewards from a sequence of actions.",
+        "correct_answer": true,
+        "hint": "Does it learn from labels or feedback?",
+        "explanation": "The slides define Reinforcement Learning as receiving 'Rewards from sequence of actions'.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 55,
+        "type": "explain",
+        "question": "Explain the significance of the discount factor $\\gamma$ in the Bellman equation.",
+        "keywords": [
+            "future",
+            "rewards",
+            "present value",
+            "infinite",
+            "converge"
+        ],
+        "sample_answer": "The discount factor determines how much future rewards are valued compared to immediate rewards and helps the sum of rewards converge in infinite horizon problems.",
+        "hint": "What happens if gamma is 0? What if it is 1?",
+        "explanation": "The discount factor $\\gamma$ weights future rewards. It prevents infinite sums in infinite horizon problems and reflects the preference for immediate rewards over distant ones.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 56,
+        "type": "multiple-choice",
+        "question": "What is the Time Complexity of BFS if the shortest path has $d$ steps and the branching factor is $b$?",
+        "options": [
+            "$O(b^d)$",
+            "$O(b^m)$",
+            "$O(d^b)$",
+            "$O(bd)$"
+        ],
+        "correct_option_index": 0,
+        "hint": "Exponential in the depth of the solution.",
+        "explanation": "The time complexity of BFS is $O(b^d)$, where $b$ is the branching factor and $d$ is the depth of the solution.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 57,
+        "type": "short-answer",
+        "question": "In the context of search algorithms, what does the variable '$m$' typically represent in complexity formulas?",
+        "correct_answer": "Maximum depth",
+        "keywords": [
+            "Maximum depth",
+            "max depth",
+            "longest path"
+        ],
+        "hint": "The length of the longest possible path in the state space.",
+        "explanation": "$m$ represents the maximum depth of the state space (or the longest path).",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 58,
+        "type": "explain",
+        "question": "What is the difference between Supervised Learning and Unsupervised Learning regarding the input data?",
+        "keywords": [
+            "labels",
+            "outputs",
+            "training data",
+            "desired"
+        ],
+        "sample_answer": "Supervised learning uses training data that includes desired outputs (labels), while Unsupervised learning uses training data without any desired outputs.",
+        "hint": "Focus on the presence of 'labels'.",
+        "explanation": "Supervised learning is given training data + desired outputs (labels). Unsupervised learning is given training data without desired outputs.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 59,
+        "type": "multiple-choice",
+        "question": "In the Map Coloring CSP, if $WA = red$ and $NT = green$, which constraint is satisfied for these two regions?",
+        "options": [
+            "$WA = NT$",
+            "$WA \\neq NT$",
+            "$WA \\in \\{green\\}$",
+            "$NT \\in \\{red\\}$"
+        ],
+        "correct_option_index": 1,
+        "hint": "Adjacent regions must have different colors.",
+        "explanation": "The constraint is that adjacent regions must have different colors, so $WA \\neq NT$.",
+        "category": "CSP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 60,
+        "type": "true-false",
+        "question": "Value Iteration is a fixed-point solution method that repeats until convergence.",
+        "correct_answer": true,
+        "hint": "Does it iterate to find stable values?",
+        "explanation": "Value Iteration repeats the Bellman update until the values converge (reach a fixed point).",
+        "category": "MDP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 61,
+        "type": "explain",
+        "question": "Why does solving a problem using a full Joint Probability Distribution table become expensive for large numbers of variables?",
+        "keywords": [
+            "size",
+            "exponential",
+            "large",
+            "computation",
+            "entries"
+        ],
+        "sample_answer": "The size of the table grows exponentially with the number of variables, making storage and inference computation very expensive.",
+        "hint": "How many rows does a table with n boolean variables have?",
+        "explanation": "For problems with many variables, joint distribution tables get very large (exponential growth), making inference computationally expensive.",
+        "category": "Probability",
+        "difficulty": "hard"
+    },
+    {
+        "id": 62,
+        "type": "multiple-choice",
+        "question": "What is the update rule for $V_{k+1}(s)$ in Value Iteration?",
+        "options": [
+            "$\\max_a \\sum_{s'} T(s,a,s') [R(s,a,s') + \\gamma V_k(s')]$",
+            "$\\sum_a \\sum_{s'} T(s,a,s') [R(s,a,s')]$",
+            "$R(s) + \\gamma \\max_a V_k(s)$",
+            "$V_k(s) + \\alpha (Reward - V_k(s))$"
+        ],
+        "correct_option_index": 0,
+        "hint": "It involves the Bellman equation using the previous iteration's values.",
+        "explanation": "The update rule is $V_{k+1}(s) \\leftarrow \\max_a \\sum_{s'} T(s,a,s') [R(s,a,s') + \\gamma V_k(s')]$.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 63,
+        "type": "short-answer",
+        "question": "What type of queue does DFS use for its frontier?",
+        "correct_answer": "LIFO",
+        "keywords": [
+            "LIFO",
+            "Last-in First-out",
+            "Stack"
+        ],
+        "hint": "Last-In, First-Out.",
+        "explanation": "DFS uses a Last-In First-Out (LIFO) queue, also known as a stack.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 64,
+        "type": "explain",
+        "question": "Define 'Semi-supervised learning'.",
+        "keywords": [
+            "training data",
+            "few labels",
+            "desired outputs",
+            "mix"
+        ],
+        "sample_answer": "Semi-supervised learning involves training with data that includes a large amount of unlabeled data and a few desired outputs (labels).",
+        "hint": "It is between supervised and unsupervised.",
+        "explanation": "Semi-supervised learning is given 'training data + a few desired outputs'.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 65,
+        "type": "multiple-choice",
+        "question": "In the Racing Car example, which state has a risk of crashing if the 'Fast' action is taken?",
+        "options": [
+            "Cool",
+            "Warm",
+            "Overheated",
+            "Stopped"
+        ],
+        "correct_option_index": 1,
+        "hint": "The state before overheating.",
+        "explanation": "In the 'Warm' state, taking the 'Fast' action carries a risk of transitioning to 'Overheated' (crashing), usually with probability 0.5 in the standard example.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 66,
+        "type": "true-false",
+        "question": "A decision tree is constructed using a greedy algorithm.",
+        "correct_answer": true,
+        "hint": "Does it look ahead or make the best local choice?",
+        "explanation": "The slides state: 'We will use a greedy algorithm to construct a decision tree'.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 67,
+        "type": "short-answer",
+        "question": "In the formula $P(a \\wedge b | z) = P(a|z) P(b|z)$, $a$ and $b$ are said to be ______ independent given $z$.",
+        "correct_answer": "conditionally",
+        "keywords": [
+            "conditionally",
+            "conditional"
+        ],
+        "hint": "The independence relies on the condition z.",
+        "explanation": "This formula defines Conditional Independence: $a$ and $b$ are independent of each other *given* knowledge of $z$.",
+        "category": "Probability",
+        "difficulty": "medium"
+    },
+    {
+        "id": 68,
+        "type": "explain",
+        "question": "What is the 'frontier' in the context of search algorithms?",
+        "keywords": [
+            "nodes",
+            "waiting",
+            "expanded",
+            "queue",
+            "stack"
+        ],
+        "sample_answer": "The frontier is the set of nodes that have been generated but not yet expanded. It acts as a to-do list for the search algorithm.",
+        "hint": "It separates explored nodes from unexplored space.",
+        "explanation": "The frontier (or open list) holds nodes that are candidates for expansion. The data structure used for the frontier (Queue, Stack, Priority Queue) determines the search strategy.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 69,
+        "type": "multiple-choice",
+        "question": "Which component in an MDP model is denoted by $S$?",
+        "options": [
+            "Set of Actions",
+            "Set of States",
+            "Start State",
+            "Reward Function"
+        ],
+        "correct_option_index": 1,
+        "hint": "S stands for...",
+        "explanation": "$S$ denotes the Set of states in an MDP.",
+        "category": "MDP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 70,
+        "type": "true-false",
+        "question": "Bayes' Rule allows us to compute $P(cause|effect)$ using $P(effect|cause)$, $P(cause)$, and $P(effect)$.",
+        "correct_answer": true,
+        "hint": "This is the standard definition.",
+        "explanation": "Bayes' Rule states $P(cause|effect) = \\frac{P(effect|cause)P(cause)}{P(effect)}$.",
+        "category": "Probability",
+        "difficulty": "easy"
+    },
+    {
+        "id": 71,
+        "type": "explain",
+        "question": "Why is the time complexity of DFS $O(b^m)$?",
+        "keywords": [
+            "branching",
+            "depth",
+            "path",
+            "nodes"
+        ],
+        "sample_answer": "In the worst case, DFS explores a path all the way to the maximum depth 'm'. If every node has 'b' successors, the number of nodes generated is proportional to b multiplied by itself m times.",
+        "hint": "Think about a tree where every node splits into b branches down to level m.",
+        "explanation": "DFS may search the entire tree to the maximum depth $m$. With a branching factor $b$, the number of nodes is roughly $b^m$.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 72,
+        "type": "multiple-choice",
+        "question": "Which quantity in MDPs is defined as the 'average sum of (discounted) rewards'?",
+        "options": [
+            "Policy",
+            "Transition",
+            "Utility (Value)",
+            "Action"
+        ],
+        "correct_option_index": 2,
+        "hint": "It measures how good it is to be in a state.",
+        "explanation": "The Value (or Utility) of a state is the expected sum of discounted rewards starting from that state.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 73,
+        "type": "short-answer",
+        "question": "What is the goal of a Constraint Satisfaction Problem (CSP)?",
+        "correct_answer": "Satisfy all constraints",
+        "keywords": [
+            "satisfy constraints",
+            "satisfying constraints",
+            "assignment"
+        ],
+        "hint": "Finding an assignment that breaks no rules.",
+        "explanation": "The goal is to find an assignment of values to variables that satisfies all defined constraints.",
+        "category": "CSP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 74,
+        "type": "explain",
+        "question": "Describe the concept of 'Probabilistic Inference'.",
+        "keywords": [
+            "compute",
+            "probability",
+            "query",
+            "evidence",
+            "belief"
+        ],
+        "sample_answer": "Probabilistic inference is the process of computing a desired probability for a query variable, given some evidence variables, using a probability model.",
+        "hint": "Like calculating P(Rain | Umbrella).",
+        "explanation": "It involves computing a desired probability (e.g., $P(Q|e)$) from a probability model, typically updating beliefs based on evidence.",
+        "category": "Probability",
+        "difficulty": "hard"
+    },
+    {
+        "id": 75,
+        "type": "multiple-choice",
+        "question": "In the context of Machine Learning, what is a Decision Tree used for?",
+        "options": [
+            "Calculating the shortest path",
+            "Classification",
+            "Solving CSPs",
+            "Calculating joint probabilities"
+        ],
+        "correct_option_index": 1,
+        "hint": "Assigning a label to an input.",
+        "explanation": "The slides introduce Decision Trees in the context of classification (e.g., determining whether to 'Play Tennis').",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 76,
+        "type": "true-false",
+        "question": "Policy Iteration calculates utilities for the *optimal* policy during the 'Policy Evaluation' step.",
+        "correct_answer": false,
+        "hint": "Is the policy optimal during evaluation?",
+        "explanation": "Policy evaluation calculates utilities for *some fixed policy*, which is not necessarily the optimal policy yet.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 77,
+        "type": "short-answer",
+        "question": "What does $P(s'|s,a)$ represent in an MDP?",
+        "correct_answer": "Transition probability",
+        "keywords": [
+            "Transition",
+            "Transition model",
+            "Probability of transition"
+        ],
+        "hint": "The chance of moving from s to s' via a.",
+        "explanation": "It is the transition probability (or model): the probability of reaching state $s'$ given state $s$ and action $a$.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 78,
+        "type": "explain",
+        "question": "What is the difference between $f(n)=g(n)$ and $f(n)=h(n)$ in search algorithms?",
+        "keywords": [
+            "Uniform-cost",
+            "Greedy",
+            "backward",
+            "forward",
+            "cost"
+        ],
+        "sample_answer": "f(n)=g(n) is used in Uniform-Cost Search to order nodes by cost from the start (backward cost), while f(n)=h(n) is used in Greedy Search to order nodes by estimated cost to the goal (forward cost).",
+        "hint": "Uniform vs Greedy.",
+        "explanation": "Uniform-cost search uses $g(n)$ (path cost), while Greedy Best-First uses $h(n)$ (heuristic to goal).",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 79,
+        "type": "multiple-choice",
+        "question": "In the Alarm Domain Bayes Net example, what would be a 'query' variable?",
+        "options": [
+            "The conditional probability table",
+            "The variable we want to compute the probability for (e.g., Burglary)",
+            "The known evidence (e.g., JohnCalls)",
+            "The joint distribution"
+        ],
+        "correct_option_index": 1,
+        "hint": "The thing we are asking about.",
+        "explanation": "In probabilistic inference, the query variable is the variable for which we want to calculate the probability distribution, given some evidence.",
+        "category": "Bayes Nets",
+        "difficulty": "medium"
+    },
+    {
+        "id": 80,
+        "type": "true-false",
+        "question": "If the shortest path to a solution is $d$ steps, the space complexity of BFS is $O(d)$.",
+        "correct_answer": false,
+        "hint": "It is exponential.",
+        "explanation": "The space complexity of BFS is $O(b^d)$, not $O(d)$.",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 81,
+        "type": "multiple-choice",
+        "question": "In the context of Decision Trees, which algorithm strategy is used to construct the tree?",
+        "options": [
+            "Dynamic Programming",
+            "Greedy Algorithm",
+            "Backtracking",
+            "Divide and Conquer"
+        ],
+        "correct_option_index": 1,
+        "hint": "It makes the locally optimal choice at each step.",
+        "explanation": "The slides state: 'We will use a greedy algorithm to construct a decision tree which is usually very accurate and usually very small.' [cite: 186]",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 82,
+        "type": "explain",
+        "question": "What is the purpose of the 'Policy Improvement' step in Policy Iteration?",
+        "keywords": [
+            "update",
+            "policy",
+            "look-ahead",
+            "converged",
+            "utilities"
+        ],
+        "sample_answer": "It updates the current policy by performing a one-step look-ahead using the converged utilities calculated in the previous step.",
+        "hint": "It uses the values found in the evaluation step to make the policy better.",
+        "explanation": "Policy Improvement updates the policy using one-step look-ahead with the resulting converged (but not optimal!) utilities from the evaluation step[cite: 211].",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 83,
+        "type": "short-answer",
+        "question": "In an MDP, the set of all possible situations an agent can be in is denoted by which letter?",
+        "correct_answer": "S",
+        "keywords": [
+            "S",
+            "s"
+        ],
+        "hint": "Set of ...",
+        "explanation": "MDPs are defined by a 'Set of states S'[cite: 194].",
+        "category": "MDP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 84,
+        "type": "true-false",
+        "question": "In Supervised Learning, the training data provided to the agent lacks desired outputs (labels).",
+        "correct_answer": false,
+        "hint": "Think about how the agent learns the correct answer.",
+        "explanation": "Supervised (inductive) learning is given 'training data + desired outputs (labels)'[cite: 177].",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 85,
+        "type": "multiple-choice",
+        "question": "Which term in the Bellman equation represents the immediate benefit of taking action 'a' in state 's' and reaching 's''?",
+        "options": [
+            "$T(s,a,s')$",
+            "$V^*(s')$",
+            "$R(s,a,s')$",
+            "$\\gamma$"
+        ],
+        "correct_option_index": 2,
+        "hint": "It is the feedback received for the transition.",
+        "explanation": "$R(s,a,s')$ represents the Reward for the transition[cite: 194].",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 86,
+        "type": "explain",
+        "question": "Describe the data structures used for the frontier in Breadth-First Search (BFS) and Depth-First Search (DFS).",
+        "keywords": [
+            "FIFO",
+            "LIFO",
+            "Queue",
+            "Stack"
+        ],
+        "sample_answer": "BFS uses a FIFO (First-In First-Out) queue, while DFS uses a LIFO (Last-In First-Out) queue or stack.",
+        "hint": "One is first-in-first-out, the other is last-in-first-out.",
+        "explanation": "BFS uses a FIFO queue [cite: 35], and DFS uses a LIFO queue (stack)[cite: 81].",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 87,
+        "type": "multiple-choice",
+        "question": "In the Racing Car MDP example, what happens if the car is in the 'Warm' state and takes the 'Fast' action?",
+        "options": [
+            "It always cools down",
+            "It definitely overheats",
+            "There is a probability of overheating",
+            "It stays warm with 100% certainty"
+        ],
+        "correct_option_index": 2,
+        "hint": "Look at the transition diagram logic.",
+        "explanation": "In the Racing Car example, taking 'Fast' from 'Warm' has a probabilistic transition to 'Overheated' (risk of crashing) or staying 'Warm'[cite: 205, 207].",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 88,
+        "type": "short-answer",
+        "question": "The information gain of a node in a decision tree is the entropy of that node minus the ______ average entropy of its children.",
+        "correct_answer": "weighted",
+        "keywords": [
+            "weighted",
+            "Weighted"
+        ],
+        "hint": "We account for the size of each child group.",
+        "explanation": "Information gain is 'entropy of that node minus the weighted average entropy of its children'[cite: 190].",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 89,
+        "type": "true-false",
+        "question": "Bayes Nets encode joint distributions as the sum of conditional distributions on each variable.",
+        "correct_answer": false,
+        "hint": "Is it sum or product?",
+        "explanation": "Bayes nets encode joint distributions as the *product* of conditional distributions[cite: 169].",
+        "category": "Bayes Nets",
+        "difficulty": "medium"
+    },
+    {
+        "id": 90,
+        "type": "explain",
+        "question": "What defines the 'Optimal Policy' $\\pi^*(s)$ in an MDP?",
+        "keywords": [
+            "action",
+            "state",
+            "maximize",
+            "utility",
+            "argmax"
+        ],
+        "sample_answer": "The optimal policy is the action chosen for each state s that maximizes the expected utility, typically defined as argmax_a Q*(s,a).",
+        "hint": "It is the rule that tells the agent the best thing to do.",
+        "explanation": "The optimal policy $\\pi^*(s)$ is the optimal action from state s, defined as $\\text{argmax}_a Q^*(s,a)$[cite: 196].",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 91,
+        "type": "multiple-choice",
+        "question": "What is the formula for $A^*$ Search?",
+        "options": [
+            "$f(n) = h(n)$",
+            "$f(n) = g(n)$",
+            "$f(n) = g(n) + h(n)$",
+            "$f(n) = g(n) - h(n)$"
+        ],
+        "correct_option_index": 2,
+        "hint": "Combines past cost and future estimate.",
+        "explanation": "$A^*$ Search orders by the sum $f(n)=g(n)+h(n)$[cite: 147].",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 92,
+        "type": "short-answer",
+        "question": "In the Racing Car example, what is the reward value for the 'Overheated' state?",
+        "correct_answer": "-10",
+        "keywords": [
+            "-10",
+            "negative 10"
+        ],
+        "hint": "It's a penalty.",
+        "explanation": "The reward for the Overheated state is -10[cite: 206].",
+        "category": "MDP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 93,
+        "type": "true-false",
+        "question": "In Uninformed Search, BFS is typically more space-efficient than DFS.",
+        "correct_answer": false,
+        "hint": "Consider the size of the frontier.",
+        "explanation": "BFS has exponential space complexity $O(b^d)$, whereas DFS has linear space complexity $O(bm)$[cite: 76, 117].",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 94,
+        "type": "explain",
+        "question": "Define 'Reinforcement Learning' based on the provided slides.",
+        "keywords": [
+            "rewards",
+            "sequence",
+            "actions"
+        ],
+        "sample_answer": "Reinforcement learning is a type of machine learning where the agent learns from rewards received from a sequence of actions.",
+        "hint": "Learning from consequences.",
+        "explanation": "Reinforcement learning: Rewards from sequence of actions[cite: 177].",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 95,
+        "type": "multiple-choice",
+        "question": "Which of the following is NOT a component of a Constraint Satisfaction Problem (CSP)?",
+        "options": [
+            "Variables",
+            "Domains",
+            "Constraints",
+            "Heuristics"
+        ],
+        "correct_option_index": 3,
+        "hint": "The core definition includes three main parts.",
+        "explanation": "A CSP is defined by Variables, Domains, and Constraints[cite: 154]. Heuristics are used to solve them but are not part of the problem definition itself.",
+        "category": "CSP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 96,
+        "type": "short-answer",
+        "question": "In the 'Play Tennis' example, if the Outlook is 'Overcast', what is the decision?",
+        "correct_answer": "Yes",
+        "keywords": [
+            "Yes",
+            "Play"
+        ],
+        "hint": "Check the decision tree branch for Overcast.",
+        "explanation": "In the decision tree example, the 'Overcast' branch leads directly to 'Yes'[cite: 182].",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 97,
+        "type": "true-false",
+        "question": "Value Iteration starts with initial values $V_0(s) = \\infty$.",
+        "correct_answer": false,
+        "hint": "Think about the value when there are 0 steps left.",
+        "explanation": "Value Iteration starts with $V_0(s) = 0$[cite: 202].",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 98,
+        "type": "explain",
+        "question": "What is the relationship between 'Entropy' and 'Information Gain'?",
+        "keywords": [
+            "reduce",
+            "gain",
+            "measure",
+            "impurity"
+        ],
+        "sample_answer": "We choose attributes that reduce entropy the most. Information gain is calculated as the current entropy minus the weighted average entropy after the split.",
+        "hint": "High gain comes from large reductions in entropy.",
+        "explanation": "By reducing entropy in the group of examples, we gain information. Information gain is expressed as entropy of the node minus weighted average entropy of children[cite: 189, 190].",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 99,
+        "type": "multiple-choice",
+        "question": "Which search algorithm uses a Last-In First-Out (LIFO) stack for its frontier?",
+        "options": [
+            "BFS",
+            "DFS",
+            "A*",
+            "Uniform-Cost Search"
+        ],
+        "correct_option_index": 1,
+        "hint": "Deepest first.",
+        "explanation": "DFS uses a last-in first-out (LIFO) queue (stack) for the frontier[cite: 81].",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 100,
+        "type": "short-answer",
+        "question": "In Bayes' Rule, $P(cause|effect)$ is equal to $P(effect|cause)$ times $P(cause)$ divided by ______.",
+        "correct_answer": "P(effect)",
+        "keywords": [
+            "P(effect)",
+            "Probability of effect"
+        ],
+        "hint": "The probability of the evidence.",
+        "explanation": "Bayes' Rule formula: $P(cause|effect) = \\frac{P(effect|cause)P(cause)}{P(effect)}$[cite: 161].",
+        "category": "Probability",
+        "difficulty": "medium"
+    },
+    {
+        "id": 101,
+        "type": "explain",
+        "question": "Describe a 'q-state' in an MDP.",
+        "keywords": [
+            "state",
+            "action",
+            "pair",
+            "taken"
+        ],
+        "sample_answer": "A q-state is a state-action pair (s, a), representing the agent being in state s and having chosen action a, but before the transition to the next state occurs.",
+        "hint": "It involves both s and a.",
+        "explanation": "A q-state is defined as the pair $(s, a)$[cite: 194, 200].",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 102,
+        "type": "multiple-choice",
+        "question": "Which of the following is a characteristic of Unsupervised Learning?",
+        "options": [
+            "Training data includes labels",
+            "Rewards are given for sequences of actions",
+            "Training data is provided without desired outputs",
+            "Uses a heuristic function"
+        ],
+        "correct_option_index": 2,
+        "hint": "No teacher providing answers.",
+        "explanation": "Unsupervised learning: Given training data (without desired outputs)[cite: 177].",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 103,
+        "type": "true-false",
+        "question": "Greedy Best-First Search orders nodes by $g(n)$, the actual distance from the start.",
+        "correct_answer": false,
+        "hint": "That's Uniform Cost Search.",
+        "explanation": "Greedy Best-First Search orders by goal proximity $h(n)$[cite: 141]. Uniform-cost search orders by $g(n)$[cite: 139].",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 104,
+        "type": "short-answer",
+        "question": "What represents the 'Utility' in an MDP context?",
+        "correct_answer": "Sum of discounted rewards",
+        "keywords": [
+            "Sum of rewards",
+            "Discounted rewards",
+            "Sum of discounted rewards"
+        ],
+        "hint": "Total benefit accumulated.",
+        "explanation": "Utility = sum of (discounted) rewards[cite: 194].",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 105,
+        "type": "explain",
+        "question": "Why do we use Bayes Nets instead of full joint probability distribution tables?",
+        "keywords": [
+            "compact",
+            "efficient",
+            "inference",
+            "large"
+        ],
+        "sample_answer": "Full joint distribution tables become exponentially large with many variables, making inference expensive. Bayes Nets provide a more compact representation and allow for more efficient inference.",
+        "hint": "Tables get too big.",
+        "explanation": "For problems with many variables, joint distribution tables get very large. We need a more compact way to represent distributions[cite: 166, 167].",
+        "category": "Bayes Nets",
+        "difficulty": "medium"
+    },
+    {
+        "id": 106,
+        "type": "multiple-choice",
+        "question": "In the Map Coloring problem, constraints specify that:",
+        "options": [
+            "Regions must have the same color",
+            "Adjacent regions must have different colors",
+            "All regions must be red",
+            "Colors must correspond to domain size"
+        ],
+        "correct_option_index": 1,
+        "hint": "The standard rule for map coloring.",
+        "explanation": "Constraints: adjacent regions must have different colors[cite: 156].",
+        "category": "CSP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 107,
+        "type": "true-false",
+        "question": "The time complexity of DFS is $O(b^d)$, where $d$ is the depth of the shortest solution.",
+        "correct_answer": false,
+        "hint": "DFS goes to the max depth m.",
+        "explanation": "The time complexity of DFS is $O(b^m)$, where $m$ is the longest path (max depth), not the shortest solution depth $d$[cite: 117].",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 108,
+        "type": "short-answer",
+        "question": "In the Racing Car MDP, the reward for the 'Slow' action is ______.",
+        "correct_answer": "+1",
+        "keywords": [
+            "+1",
+            "1"
+        ],
+        "hint": "Half the reward of Fast.",
+        "explanation": "Going faster gets double reward (+2), so Slow is +1[cite: 205, 206].",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 109,
+        "type": "explain",
+        "question": "Explain the formula for Conditional Independence: $P(a \\wedge b | z) = P(a|z) P(b|z)$.",
+        "keywords": [
+            "independent",
+            "given",
+            "z",
+            "product"
+        ],
+        "sample_answer": "This formula states that events a and b are independent of each other, provided that the value of z is known.",
+        "hint": "Knowledge of z separates a and b.",
+        "explanation": "Conditional Independence: $P(a \\wedge b | z) = P(a|z) P(b|z)$[cite: 161].",
+        "category": "Probability",
+        "difficulty": "hard"
+    },
+    {
+        "id": 110,
+        "type": "multiple-choice",
+        "question": "Which of the following is NOT a type of Machine Learning mentioned in the slides?",
+        "options": [
+            "Supervised learning",
+            "Unsupervised learning",
+            "Reinforcement learning",
+            "Evolutionary learning"
+        ],
+        "correct_option_index": 3,
+        "hint": "Check the list of types.",
+        "explanation": "The slides list Supervised, Unsupervised, Semi-supervised, and Reinforcement learning. Evolutionary learning is not listed[cite: 177].",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 111,
+        "type": "true-false",
+        "question": "A solution to a CSP is an assignment of values to variables that satisfies all constraints.",
+        "correct_answer": true,
+        "hint": "Definition of CSP solution.",
+        "explanation": "Solutions are assignments satisfying all constraints[cite: 156].",
+        "category": "CSP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 112,
+        "type": "short-answer",
+        "question": "What is the update equation for $V^*(s)$ in terms of $Q^*(s,a)$?",
+        "correct_answer": "max_a Q*(s,a)",
+        "keywords": [
+            "max_a Q*(s,a)",
+            "max Q*(s,a)"
+        ],
+        "hint": "Maximize over actions.",
+        "explanation": "$V^*(s) = \\max_a Q^*(s,a)$[cite: 199].",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 113,
+        "type": "explain",
+        "question": "What are the two steps of Policy Iteration?",
+        "keywords": [
+            "Evaluation",
+            "Improvement",
+            "utilities",
+            "policy"
+        ],
+        "sample_answer": "1. Policy Evaluation: calculate utilities for a fixed policy. 2. Policy Improvement: update the policy using the converged utilities.",
+        "hint": "Evaluate then Improve.",
+        "explanation": "Step 1: Policy evaluation. Step 2: Policy improvement[cite: 211].",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 114,
+        "type": "multiple-choice",
+        "question": "What does the notation $\\pi^*(s)$ represent in an MDP?",
+        "options": [
+            "The value of state s",
+            "The transition probability from s",
+            "The optimal action from state s",
+            "The reward for state s"
+        ],
+        "correct_option_index": 2,
+        "hint": "It's the best choice.",
+        "explanation": "$\\pi^*(s)$ = optimal action from state s[cite: 196].",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 115,
+        "type": "short-answer",
+        "question": "In a Decision Tree, we choose the attribute that splits examples into groups with the lowest ______.",
+        "correct_answer": "entropy",
+        "keywords": [
+            "entropy",
+            "Entropy"
+        ],
+        "hint": "Measure of disorder.",
+        "explanation": "When choosing an attribute, we should choose the one that splits the examples into groups with the lowest entropy[cite: 188].",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 116,
+        "type": "explain",
+        "question": "Explain the difference between $V^*(s)$ and $V_k(s)$ in the context of Value Iteration.",
+        "keywords": [
+            "optimal",
+            "iteration",
+            "time-limited",
+            "estimate"
+        ],
+        "sample_answer": "V*(s) is the true optimal value of state s. V_k(s) is the value estimated at iteration k, which can be interpreted as the optimal value if the game ended in k steps.",
+        "hint": "One is the final answer, the other is an intermediate step.",
+        "explanation": "$V^*(s)$ is the expected utility acting optimally. $V_k(s)$ represents the value at iteration k, often interpretable as time-limited values (k steps left)[cite: 196, 210].",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 117,
+        "type": "multiple-choice",
+        "question": "Which Search algorithm uses a FIFO queue?",
+        "options": [
+            "DFS",
+            "BFS",
+            "Best-First",
+            "Iterative Deepening"
+        ],
+        "correct_option_index": 1,
+        "hint": "Breadth implies queue.",
+        "explanation": "BFS uses a first-in first-out (FIFO) queue for the frontier[cite: 35].",
+        "category": "Uninformed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 118,
+        "type": "true-false",
+        "question": "In the decision tree example, 'Humidity' is a class label.",
+        "correct_answer": false,
+        "hint": "Is it the final answer or a feature?",
+        "explanation": "Humidity is an attribute (feature), not the class label. The class label is 'Play Tennis?'[cite: 182].",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 119,
+        "type": "short-answer",
+        "question": "The time complexity of BFS is O(______).",
+        "correct_answer": "b^d",
+        "keywords": [
+            "b^d",
+            "b to the power of d"
+        ],
+        "hint": "Exponential in depth.",
+        "explanation": "Time complexity of BFS is $O(b^d)$[cite: 74].",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 120,
+        "type": "explain",
+        "question": "What is the 'Bellman Equation' used for in MDPs?",
+        "keywords": [
+            "characterize",
+            "optimal",
+            "values",
+            "update"
+        ],
+        "sample_answer": "The Bellman equation characterizes the relationship between the value of a state and the values of its successor states, used to define and compute optimal values.",
+        "hint": "It links V(s) to V(s').",
+        "explanation": "Bellman equations characterize the optimal values and are used in value iteration to compute them[cite: 210].",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 121,
+        "type": "explain",
+        "question": "In the context of the Bellman Equation for $V^*(s)$, why is the $\\max_a$ operation necessary?",
+        "keywords": [
+            "optimal",
+            "best",
+            "action",
+            "utility",
+            "maximize"
+        ],
+        "sample_answer": "The $\\max_a$ operation is necessary because $V^*(s)$ represents the optimal expected utility of state s, which is achieved by selecting the best possible action $a$ available in that state.",
+        "hint": "Think about what $V^*$ represents—it's the best possible value.",
+        "explanation": "$V^*(s)$ is the value of the optimal policy. The optimal policy selects the action that maximizes the expected sum of discounted future rewards, hence the maximization over all possible actions $a$.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 122,
+        "type": "multiple-choice",
+        "question": "Which criterion is used in a Decision Tree algorithm to select the best attribute to split on?",
+        "options": [
+            "Maximum Path Cost $g(n)$",
+            "Minimum Entropy",
+            "Maximum Information Gain",
+            "Minimum Discount Factor $\\gamma$"
+        ],
+        "correct_option_index": 2,
+        "hint": "We are looking for the largest reduction in disorder.",
+        "explanation": "The algorithm maximizes Information Gain, which corresponds to minimizing the weighted average entropy of the resulting child nodes.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 123,
+        "type": "short-answer",
+        "question": "In the context of Informed Search, what does the heuristic function $h(n)$ estimate?",
+        "correct_answer": "Cost to the goal",
+        "keywords": [
+            "cost to the goal",
+            "estimated cost",
+            "distance to goal"
+        ],
+        "hint": "It's a guess about the remaining distance.",
+        "explanation": "The heuristic $h(n)$ estimates the cost of the cheapest path from the state $n$ to a goal state.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 124,
+        "type": "true-false",
+        "question": "In Policy Iteration, the policy evaluation step can be stopped early, as long as the policy improvement step is performed.",
+        "correct_answer": false,
+        "hint": "Policy Evaluation must run until convergence for the 'fixed' policy.",
+        "explanation": "Policy evaluation must calculate utilities for a *fixed* policy until convergence before policy improvement can safely update the policy.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 125,
+        "type": "explain",
+        "question": "In the MDP/RL formulation, explain why the immediate reward $R(s,a,s')$ is factored into the value calculation alongside the discounted future value $\\gamma V^*(s')$.",
+        "keywords": [
+            "immediate",
+            "future",
+            "total utility",
+            "sum of rewards"
+        ],
+        "sample_answer": "The total expected utility from a state is the sum of the immediate reward $R(s,a,s')$ received for the transition plus the discounted expected utility of the state reached, $\\gamma V^*(s')$.",
+        "hint": "The agent receives a reward now and then continues to act optimally from the next state.",
+        "explanation": "The Bellman equation defines the expected utility as the sum of the immediate reward from the current action/transition and the discounted value of the resulting future state, reflecting the definition of utility as the sum of discounted rewards.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 126,
+        "type": "multiple-choice",
+        "question": "What is the primary characteristic that differentiates Informed Search from Uninformed Search?",
+        "options": [
+            "Use of a LIFO queue",
+            "Guaranteed optimality",
+            "Use of a heuristic function $h(n)$",
+            "Guaranteed completeness"
+        ],
+        "correct_option_index": 2,
+        "hint": "The 'knowledge' or 'guess' about the distance to the goal.",
+        "explanation": "Informed Search methods (A*, Greedy) use a heuristic function $h(n)$ to estimate the cost to the goal, guiding the search.",
+        "category": "Informed Search",
+        "difficulty": "easy"
+    },
+    {
+        "id": 127,
+        "type": "short-answer",
+        "question": "What is the definition of **Absolute Independence** for two variables $a$ and $b$ in probability theory?",
+        "correct_answer": "P(a \u2227 b) = P(a)P(b)",
+        "keywords": [
+            "P(a \u2227 b) = P(a)P(b)",
+            "P(a and b) = P(a)P(b)"
+        ],
+        "hint": "The joint probability is the product of the marginal probabilities.",
+        "explanation": "Absolute Independence is defined as $P(a \\wedge b) = P(a)P(b)$.",
+        "category": "Probability",
+        "difficulty": "medium"
+    },
+    {
+        "id": 128,
+        "type": "explain",
+        "question": "In the context of MDPs, explain what a **Policy** $\\pi$ is.",
+        "keywords": [
+            "action",
+            "state",
+            "map",
+            "rule"
+        ],
+        "sample_answer": "A policy $\\pi$ is a choice of action for every possible state. It is a complete rule that dictates the agent's behavior.",
+        "hint": "It tells the agent 'what to do' in any given state.",
+        "explanation": "A policy $\\pi$ is defined as the choice of action for each state, $\\pi(s)$.",
+        "category": "MDP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 129,
+        "type": "multiple-choice",
+        "question": "If the discount factor $\\gamma$ in an MDP is set to 0, what does $V^*(s)$ approximately represent?",
+        "options": [
+            "The sum of all future rewards",
+            "Only the immediate reward of the first action",
+            "The value of the state in an infinite horizon problem",
+            "The shortest path length to the goal"
+        ],
+        "correct_option_index": 1,
+        "hint": "A $\\gamma$ of 0 means no future rewards are considered.",
+        "explanation": "If $\\gamma = 0$, the Bellman equation simplifies to $V^*(s) = \\max_a \\sum_{s'} T(s,a,s') [R(s,a,s')]$. This means the value only depends on the immediate reward from the best next step.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 130,
+        "type": "true-false",
+        "question": "Decision trees use a non-greedy algorithm to ensure global optimality in the attribute selection process.",
+        "correct_answer": false,
+        "hint": "The selection is based on Information Gain, which is a local metric.",
+        "explanation": "Decision trees typically use a **greedy** algorithm based on maximizing local Information Gain, which does not guarantee a globally optimal (smallest) tree.",
+        "category": "Machine Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 131,
+        "type": "short-answer",
+        "question": "What kind of problem is the Map Coloring task an example of?",
+        "correct_answer": "Constraint Satisfaction Problem",
+        "keywords": [
+            "CSP",
+            "Constraint Satisfaction Problem"
+        ],
+        "hint": "The regions are variables, and the color restrictions are the rules.",
+        "explanation": "Map Coloring is a classic example of a Constraint Satisfaction Problem (CSP).",
+        "category": "CSP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 132,
+        "type": "explain",
+        "question": "What is the key difference between **Policy Iteration** and **Value Iteration**?",
+        "keywords": [
+            "intermediate policy",
+            "fixed policy",
+            "convergence"
+        ],
+        "sample_answer": "Value Iteration updates state values V(s) iteratively until they converge, deriving the policy at the end. Policy Iteration alternates between two steps: evaluating a fixed policy until its values converge, and then improving that policy.",
+        "hint": "One alternates between policy and value; the other focuses only on value updates.",
+        "explanation": "Value Iteration iteratively computes the optimal utility $V^*(s)$. Policy Iteration interleaves policy evaluation (finding $V^{\\pi}(s)$ for a fixed $\\pi$) and policy improvement (finding a new $\\pi'$ from $V^{\\pi}$) until the policy itself converges.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 133,
+        "type": "multiple-choice",
+        "question": "In the Map Coloring CSP, what does the **Domain** component represent?",
+        "options": [
+            "The regions to be colored",
+            "The available colors {red, green, blue}",
+            "The rule that adjacent regions must be different",
+            "The final solution"
+        ],
+        "correct_option_index": 1,
+        "hint": "It is the set of possible values for the variables.",
+        "explanation": "The Domain is the set of possible values for each variable (region), e.g., $D = \\{\\text{red, green, blue}\\}$.",
+        "category": "CSP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 134,
+        "type": "true-false",
+        "question": "Breadth-First Search (BFS) is complete and optimal if step costs are non-decreasing.",
+        "correct_answer": true,
+        "hint": "BFS always finds the shortest path in terms of number of steps.",
+        "explanation": "BFS is complete and optimal if the step cost is a constant, or if step costs are non-decreasing along the path (e.g., all costs are 1).",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 135,
+        "type": "explain",
+        "question": "Write the generalized formula for the **Information Gain** of an attribute $A$ in a set of examples $S$.",
+        "keywords": [
+            "Entropy(S)",
+            "sum",
+            "weighted",
+            "split"
+        ],
+        "sample_answer": "Gain(S, A) = Entropy(S) - \u2211_{v \u2208 Values(A)} (|S_v|/|S|) * Entropy(S_v)",
+        "hint": "The formula involves the original entropy minus the sum of the weighted entropies of the subsets.",
+        "explanation": "Information Gain is $Gain(S, A) = Entropy(S) - \\sum_{v \\in Values(A)} \\frac{|S_v|}{|S|} Entropy(S_v)$, where $S_v$ is the subset of $S$ for which attribute $A$ has value $v$.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    },
+    {
+        "id": 136,
+        "type": "multiple-choice",
+        "question": "The time complexity of Depth-First Search (DFS) is often given as $O(b^m)$. What does $m$ represent?",
+        "options": [
+            "Depth of the shallowest solution",
+            "Maximum depth of the state space",
+            "Branching factor",
+            "Number of states"
+        ],
+        "correct_option_index": 1,
+        "hint": "It is the longest possible path length.",
+        "explanation": "The time complexity of DFS is $O(b^m)$ where $m$ is the maximum depth of the state space, indicating it may explore the entire tree in the worst case.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 137,
+        "type": "short-answer",
+        "question": "What is the term for the process of computing a desired probability $P(Q|e)$ using a probability model?",
+        "correct_answer": "Probabilistic Inference",
+        "keywords": [
+            "Inference",
+            "Probabilistic Inference"
+        ],
+        "hint": "Drawing conclusions from evidence using the model.",
+        "explanation": "Probabilistic inference is the computation of probabilities of query variables given evidence.",
+        "category": "Probability",
+        "difficulty": "easy"
+    },
+    {
+        "id": 138,
+        "type": "explain",
+        "question": "Explain the formula $V^*(s) = \\max_{a} Q^*(s,a)$.",
+        "keywords": [
+            "optimal value",
+            "optimal Q-value",
+            "choose",
+            "best action"
+        ],
+        "sample_answer": "The optimal value of a state $V^*(s)$ is obtained by maximizing over all available actions $a$ the optimal Q-value $Q^*(s,a)$, which is the expected utility of taking that action and acting optimally thereafter.",
+        "hint": "The value of a state is the value of the best action you can take from it.",
+        "explanation": "This is a recursive definition. The optimal utility $V^*(s)$ is the utility achieved by taking the best action $a$, which is the action that yields the highest optimal Q-value.",
+        "category": "MDP",
+        "difficulty": "medium"
+    },
+    {
+        "id": 139,
+        "type": "multiple-choice",
+        "question": "Which component in an MDP is a value between 0 and 1 that scales down future rewards?",
+        "options": [
+            "Transition $T$",
+            "Reward $R$",
+            "Policy $\\pi$",
+            "Discount factor $\\gamma$"
+        ],
+        "correct_option_index": 3,
+        "hint": "It makes future rewards 'less important'.",
+        "explanation": "The discount factor $\\gamma$ is used to discount future rewards, typically $0 \\le \\gamma \\le 1$.",
+        "category": "MDP",
+        "difficulty": "easy"
+    },
+    {
+        "id": 140,
+        "type": "true-false",
+        "question": "If a heuristic $h(n)$ is admissible, A* search is guaranteed to be optimal.",
+        "correct_answer": true,
+        "hint": "Admissible means $h(n)$ never overestimates the true cost.",
+        "explanation": "A* search is guaranteed to be optimal (find the lowest-cost path) if the heuristic $h(n)$ is admissible ($h(n) \\le h^*(n)$ for all $n$).",
+        "category": "Informed Search",
+        "difficulty": "hard"
+    },
+    {
+        "id": 141,
+        "type": "short-answer",
+        "question": "What is the primary goal of Reinforcement Learning?",
+        "correct_answer": "Find the optimal policy",
+        "keywords": [
+            "Optimal policy",
+            "Maximize rewards",
+            "Optimal behavior"
+        ],
+        "hint": "It's about finding the best way to act.",
+        "explanation": "The goal is to find an optimal policy $\\pi^*$ that maximizes the long-term expected sum of rewards.",
+        "category": "Reinforcement Learning",
+        "difficulty": "medium"
+    },
+    {
+        "id": 142,
+        "type": "explain",
+        "question": "Explain the concept of **Conditional Independence** using the variables $A, B, C$.",
+        "keywords": [
+            "independence",
+            "given",
+            "product rule",
+            "knowledge"
+        ],
+        "sample_answer": "A and B are conditionally independent given C if knowledge of C makes A and B independent of each other. Mathematically, $P(A \\wedge B | C) = P(A|C) P(B|C)$.",
+        "hint": "Knowing C 'blocks' the influence between A and B.",
+        "explanation": "Conditional independence means $P(A \\wedge B | C) = P(A|C) P(B|C)$. It is a crucial concept that allows Bayes Nets to be compact representations.",
+        "category": "Probability",
+        "difficulty": "medium"
+    },
+    {
+        "id": 143,
+        "type": "multiple-choice",
+        "question": "Which learning type is characterized by grouping similar inputs together without predefined labels?",
+        "options": [
+            "Supervised",
+            "Semi-supervised",
+            "Reinforcement",
+            "Unsupervised"
+        ],
+        "correct_option_index": 3,
+        "hint": "Think 'clustering'.",
+        "explanation": "Unsupervised learning involves finding hidden patterns or groupings in unlabeled data.",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 144,
+        "type": "true-false",
+        "question": "A* Search using an admissible heuristic is guaranteed to be complete if the path costs are non-negative.",
+        "correct_answer": true,
+        "hint": "A* completeness relies on costs being positive, preventing infinite loops near the start.",
+        "explanation": "A* search is complete as long as the branching factor is finite and the step costs are greater than some positive $\\epsilon$.",
+        "category": "Informed Search",
+        "difficulty": "hard"
+    },
+    {
+        "id": 145,
+        "type": "short-answer",
+        "question": "What does the Bellman equation for $Q^*(s,a)$ maximize over?",
+        "correct_answer": "Nothing (it is a sum)",
+        "keywords": [
+            "sum",
+            "nothing"
+        ],
+        "hint": "Only $V^*(s)$ maximizes over actions, $Q^*(s,a)$ is determined by the action $a$.",
+        "explanation": "The Q-value equation $Q^*(s,a) = \\sum_{s'} T(s,a,s') [R(s,a,s') + \\gamma V^*(s')]$ is a sum over next states $s'$, as the action $a$ is already chosen.",
+        "category": "MDP",
+        "difficulty": "hard"
+    },
+    {
+        "id": 146,
+        "type": "explain",
+        "question": "Describe the main drawback of Breadth-First Search (BFS) in terms of its complexity.",
+        "keywords": [
+            "space",
+            "exponential",
+            "memory",
+            "O(b^d)"
+        ],
+        "sample_answer": "The main drawback is its exponential space complexity, $O(b^d)$, which means the memory required to store the frontier grows exponentially with the depth of the solution.",
+        "hint": "It relates to the size of the frontier.",
+        "explanation": "BFS has exponential space complexity $O(b^d)$, which quickly exhausts available memory for deep solutions.",
+        "category": "Uninformed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 147,
+        "type": "multiple-choice",
+        "question": "What is the primary input data for Supervised Learning?",
+        "options": [
+            "Rewards only",
+            "Unlabeled data only",
+            "Labeled data (input-output pairs)",
+            "A set of constraints"
+        ],
+        "correct_option_index": 2,
+        "hint": "Think about what the 'supervisor' provides.",
+        "explanation": "Supervised learning uses labeled training data: $X_i, Y_i$ pairs, where $Y_i$ are the desired outputs (labels).",
+        "category": "Machine Learning",
+        "difficulty": "easy"
+    },
+    {
+        "id": 148,
+        "type": "true-false",
+        "question": "If $P(A|B) = P(A)$, then $A$ and $B$ are independent.",
+        "correct_answer": true,
+        "hint": "Knowledge of B does not change the probability of A.",
+        "explanation": "This is the definition of statistical independence. If $P(A|B) = P(A)$, then $P(B|A)=P(B)$ and $P(A \\wedge B) = P(A)P(B)$ follow.",
+        "category": "Probability",
+        "difficulty": "medium"
+    },
+    {
+        "id": 149,
+        "type": "short-answer",
+        "question": "What kind of search strategy is defined by $f(n) = g(n)$?",
+        "correct_answer": "Uniform-Cost Search",
+        "keywords": [
+            "Uniform Cost Search",
+            "UCS"
+        ],
+        "hint": "It orders by the cost from the start.",
+        "explanation": "$f(n) = g(n)$ means the search orders nodes solely by the accumulated path cost from the start, which is Uniform-Cost Search.",
+        "category": "Informed Search",
+        "difficulty": "medium"
+    },
+    {
+        "id": 150,
+        "type": "explain",
+        "question": "Write the general formula for the **Entropy** of a set $S$ that is partitioned into classes $C_1, C_2, ..., C_k$. Use double backslashes for LaTeX.",
+        "keywords": [
+            "sum",
+            "log",
+            "probability",
+            "negative"
+        ],
+        "sample_answer": "Entropy(S) = - \u2211_{i=1}^{k} P(C_i) log_2 P(C_i), where P(C_i) is the proportion of examples in class C_i.",
+        "hint": "It's the negative sum of $P \\log P$.",
+        "explanation": "The entropy formula is $Entropy(S) = - \\sum_{i=1}^{k} P(C_i) \\log_2 P(C_i)$.",
+        "category": "Machine Learning",
+        "difficulty": "hard"
+    }
+]
